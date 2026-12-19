@@ -1,6 +1,14 @@
 ===========================================================================================================
 * qt-fsarchiver: Graphical interface for fsarchiver fsarchiver [http://wiki.ubuntuusers.de/qt-fsarchiver] 
 ===========================================================================================================
+* qt-fsarchiver-2.8.9-3 November 30, 2026.
+     -You can use a tick box to select whether GPT or MBR partitions are included in the backup.
+    - The font size of the menus can be set between 9 pt and 16 pt.
+    - The option to split backup files into 4 GB chunks (for DVDs) has been removed.
+    - The option to write back a partition via a job has been removed
+    - Minor corrections
+* qt-fsarchiver-2.8.9-2 17. Juli 2026
+    - Corrections within the scope of the task.   
 * qt-fsarchiver-2.8.9-1 May 15, 2026.
     - minor corrections .
 * qt-fsarchiver-2.8.9-0 February 16, 2026.

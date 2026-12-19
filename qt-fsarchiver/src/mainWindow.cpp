@@ -43,7 +43,6 @@ extern "C" {
 #include <dirent.h>
 
 using namespace std;
-
 //QString Datum_akt("");
 QString partition_;
 QString UUID;
@@ -52,6 +51,7 @@ QString folder;
 QString folder1;
 QString _Datum;
 QString DateiName("") ;
+QString mount_point1;
 extern int btrfs_flag;
 extern QString list_;
 extern int dialog_auswertung;
@@ -67,6 +67,8 @@ int endeThread;
 int sekunde_elapsed;
 int minute_elapsed;
 int sekunde_summe;
+int mountflag = 0;
+QString partition_mount;
 QStringList items_kerne_;
 QStringList items_GB;
 QStringList items_zstd;
@@ -100,6 +102,11 @@ QString size_folder;
 int esc_ = 0;
 int live_save = 0;
 int end_mediafolder = 0;
+QString part_size_;
+QString free_part_size_;
+float prozent_state;
+float part_size;
+float free_part_size;
 
 extern "C"
 {
@@ -170,26 +177,40 @@ int fsarchiver_aufruf(int argc, char *anlage0=NULL, char *anlage1=NULL, char *an
 
 MWindow::MWindow()
 {
+QString filename;
+QString tmp;
+int pos = 0, pos1 = 0;
+int temp = 0;
+QStringList dummy;
+QStringList partition_kurz;
+QString partition1_;
+QStringList items; 
+QString rootpath = QDir::rootPath();
+QString homepath = QDir::homePath(); 
+QString befehl; 
+QStringList tmp_;
+QString user; 
+QString text[100];
+int i = 0, j = 0;
+   filename = "/root/.config/qt5-fsarchiver/qt5-fsarchiver.conf";
+   QFile file6(filename);
+   QTextStream ds6(&file6);
+   QThread::msleep(10 * sleepfaktor);
+   if( file6.open(QIODevice::ReadOnly|QIODevice::Text)) 
+       {
+        while (!ds6.atEnd())
+    	  {
+      	  tmp= ds6.readLine();
+      	  pos = tmp.indexOf("big=11"); // Standardfont festlegen
+      	  if(pos > -1)
+             qt6ct();
+     	  }
+       }
    if(list_ != "")
       make_direct();
    if (dialog_auswertung == 6 or dialog_auswertung == 7)
         return;
    questionLabel = new QLabel;
-   QStringList dummy;
-   QStringList partition_kurz;
-   QString partition1_;
-   QStringList items; 
-   int pos = 0, pos1 = 0;
-   int i = 0, j = 0;
-   QString tmp;
-   int temp = 0;
-   QString filename;
-   QString rootpath = QDir::rootPath();
-   QString homepath = QDir::homePath(); 
-   QString befehl; 
-   QStringList tmp_;
-   QString user; 
-   QString text[100];
    setupUi(this);
    rdBt_saveFsArchiv->setChecked(true);
    dirModel = new QFileSystemModel;
@@ -230,7 +251,7 @@ MWindow::MWindow()
    connect( rdBt_restoreFsArchiv, SIGNAL( clicked() ), this, SLOT(rdButton_auslesen()));
    connect( chk_key, SIGNAL( clicked() ), this, SLOT(chkkey()));
    connect( chk_hidden, SIGNAL( clicked() ), this, SLOT(chkhidden()));
-   connect( chk_split, SIGNAL( clicked() ), this, SLOT(chkGB()));
+   //connect( chk_gpt, SIGNAL( clicked() ), this, SLOT(chkgpt()));
    connect( cmd_zstd, SIGNAL( clicked() ), this, SLOT(zip_einlesen()));
    // Zeitgeber für Berechnung remainingTime
    timer = new QTimer(this);
@@ -243,9 +264,6 @@ MWindow::MWindow()
    items_kerne_ << "1" << "2" << "3" << "4" <<  "5" << "6" << "7" << "8" << "9" << "10" << "11" << "12"<<  "13" << "14" << "15" << "16" <<  "17" << "18" << "19" << "20";
    cmb_kerne->addItems (items_kerne_);
    items_kerne_.clear();
-   items_GB << "2" << "4" << "4,7";
-   cmb_GB->addItems (items_GB);
-   items_GB.clear();
    items_zstd << "1" << "2" << "3" << "4" <<  "5" << "6" << "7" << "8" << "9" << "10" << "11" << "12" << "13" << "14" << "15" << "16" <<  "17" << "18" << "19" << "20" << "21" << "22";
    cmb_zstd->addItems (items_zstd);
    items_zstd.clear();
@@ -286,8 +304,8 @@ MWindow::MWindow()
        if(system (befehl.toLatin1().data()))
           befehl = "";
        }
-   // Datei /etc/environment ergänzen
-file_exist();
+   // Datei /etc/environment ergänzen 
+   file_exist();
    // eventuell vorhandene Dateien  aus Vorinstallationen entfernen, die nicht mehr benötigt werde   
    // zunächst den User ermitteln 
 if (live_flag == 0)
@@ -416,6 +434,9 @@ if (live_flag == 0)
         auswertung = setting.value("pbr").toInt();
         if (auswertung ==1)
            chk_pbr->setChecked(true); 
+        auswertung = setting.value("gpt").toInt();
+        if (auswertung ==1)
+           chk_gpt->setChecked(true);    
         auswertung = setting.value("tip").toInt();
         if (auswertung ==1)
            chk_Beschreibung->setChecked(true);  
@@ -450,7 +471,6 @@ if (live_flag == 0)
    label_4->setEnabled(false);
    chk_overwrite->setEnabled(true);
    cmb_zip->setEnabled(false);
-   cmb_GB->setEnabled(false);
    chk_Beschreibung->setEnabled(true);
    chk_Beschreibung->setChecked(true);
    label->setEnabled(false);
@@ -538,24 +558,148 @@ void MWindow::chkkey(){
 
 void MWindow::chkhidden(){
      if (rdBt_saveFsArchiv->isChecked())
-        starteinstellung();   
+         starteinstellung();   
      else
         rdButton_auslesen();
 }
 
+int MWindow::chkgpt(QString disk, QString folder)
+{
+QString homepath = QDir::homePath();
+QMessageBox msgBox;
+int art;
+QString text;
+QString filename; 
+QString dummy;
+int ret = 0; 
+int pos = 0;   
+     //Disk ermitteln
+     int found = disk.indexOf("nvm");
+     if (found > -1)
+         disk =  disk.left(7);
+     found = disk.indexOf("sd");
+     if (found > -1)
+         disk =  disk.left(3);    
+     QString partition = "/dev/" + disk;
+     QString befehl = "parted -l  1 >" + homepath + "/.config/qt5-fsarchiver/efi.txt";
+     if(system (befehl.toLatin1().data()))
+            befehl = "";
+     filename = homepath + "/.config/qt5-fsarchiver/efi.txt";       
+     QFile file(filename);
+     if( file.open(QIODevice::ReadOnly|QIODevice::Text)) 
+        {
+	QTextStream ds(&file);
+        while (!ds.atEnd()){
+           	text = ds.readLine(); 
+           	if (text.indexOf(partition) > -1) 
+		   {
+                   text = ds.readLine(); 
+                   text = ds.readLine(); 
+                    if (text.indexOf("gpt") > -1) 
+                      art = 1;
+                   else
+                      art = 0;
+                   } 
+            }
+        } 
+        QDir dir1(folder);
+        pos = folder.indexOf("media");
+       // USB Festplatte oder USB-Stick
+           if(pos > -1)
+              {
+              befehl = "cp /etc/hosts " +folder;
+              if(system (befehl.toLatin1().data()))
+                  befehl = "";
+              filename = folder + "/hosts";    
+              QFile file(filename);
+              if(!file.exists()) 
+                  {   
+                  QMessageBox::critical(this, tr("Note", "Hinweis"), 
+                  tr("The USB hard drive/flash drive  ", "Die USB Festplatte/Stick ") + folder + 
+                  tr(" is not available. You must select a new backup directory.", " ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.")); 
+                  return 1;
+                   }
+               else
+                   { 
+                   //Datei löschen
+                   befehl = "rm " + folder + "/hosts 2>/dev/null"; 
+                   if(system (befehl.toLatin1().data()))
+                      befehl = "";
+                   }
+              } 
+        // GPT sichern 
+        if(art == 1)
+           {
+           filename = folder + "/_gpt_" + disk;
+           QFile f(filename);
+           befehl = "sgdisk -b '" +folder + "/_gpt_" + disk + "' " + partition;
+           if(system (befehl.toLatin1().data()))
+           befehl = "";
+           dummy = folder + "/_gpt_" + disk;
+           QFileInfo resourceInfo(dummy);
+           dummy = resourceInfo.lastModified().toString("yyyy-MM-dd");
+           qint64 fileSize = f.size();
+           if  (dummy == _Datum && fileSize == 17920)
+             {
+             msgBox.setText(tr("GPT was successfully backed", "GPT wurde erfolgreich gesichert"));  
+             msgBox.setStandardButtons(QMessageBox::NoButton);
+             QTimer::singleShot(5000, &msgBox, &QMessageBox::accept);  
+             msgBox.exec(); 
+             return 0;
+             }  
+           else
+             {
+             ret = questionMessage(tr("GPT was not backed. Do you wish to continue backing up the partition?", "GPT wurde nicht gesichert. Wollen Sie die Sicherung der Partition weiterführen?"));
+             if (ret==1)
+                return 0;
+             if (ret == 2)
+                 {  //nein
+                msgBox.setText(tr("GPT was not backed", "GPT wurde nicht gesichert"));  
+                QMessageBox::critical(this,tr("Note", "Hinweis"),
+       	        tr("GPT was not backed. The backup was cancelled by the user\n", "GPT wurde nicht gesichert. Die Sicherung wurde durch den Nutzer abgebrochen\n"));
+       	        return 1;
+                }  
+              } 
+           }
+// MBR sichern 
+          if(art == 0)
+           {
+           befehl = "dd if=" + partition + " of='" + folder + "/_mbr_"  + disk + "' bs=1048576 count=1";
+           if(system (befehl.toLatin1().data()))
+             befehl = "";
+           dummy = folder + "/_mbr_"  + disk;
+           QFileInfo resourceInfo(dummy);
+           dummy = resourceInfo.lastModified().toString("yyyy-MM-dd");
+           filename = folder + "/_mbr_"  + disk;
+           QFile f2(filename);
+           qint64 fileSize = f2.size();
+           if  (dummy == _Datum && fileSize == 1048576)
+             {
+             msgBox.setText(tr("MBR was successfully backed", "GMBR wurde erfolgreich gesichert"));  
+             msgBox.setStandardButtons(QMessageBox::NoButton);
+             QTimer::singleShot(5000, &msgBox, &QMessageBox::accept);  
+             msgBox.exec(); 
+             return 0;
+             }
+           else
+             ret = questionMessage(tr("MBR was not backed. Do you wish to continue backing up the partition?", "GPT wurde nicht gesichert. Wollen Sie die Sicherung der Partition weiterführen?"));
+             if(ret == 1)
+               return 0;
+             if (ret == 2)
+                 {  //nein
+                msgBox.setText(tr("MBR was not backed", "MBR wurde nicht gesichert"));  
+                QMessageBox::critical(this,tr("Note", "Hinweis"),
+       	        tr("MBR was not backed. The backup was cancelled by the user\n", "MBR wurde nicht gesichert. Die Sicherung wurde durch den Nutzer abgebrochen\n"));
+       	        return 1;
+                }       
+           }   
 
-void MWindow::chkGB(){
-     Qt::CheckState state;
-     state = chk_split->checkState();
-     if (state == Qt::Checked)
-        cmb_GB->setEnabled(true);
-     else 
-        cmb_GB->setEnabled(false);
-}
+} 
 
-void MWindow::save_button(){
-     rdBt_saveFsArchiv->setChecked(true);
-     rdButton_auslesen();
+void MWindow::save_button()
+{
+    rdBt_saveFsArchiv->setChecked(true);
+    rdButton_auslesen();
 }
 
 void MWindow::restore_button(){
@@ -565,7 +709,6 @@ void MWindow::restore_button(){
 
 void MWindow::rdButton_auslesen()
      {
-     order = 0;
      Qt::CheckState state;
      state= chk_hidden->checkState();
      QStringList filters;
@@ -574,7 +717,7 @@ void MWindow::rdButton_auslesen()
         {
 	starteinstellung();
         }
-     if (rdBt_restoreFsArchiv->isChecked())
+     if (rdBt_restoreFsArchiv->isChecked()) 
         {
  		label_folder->setText (tr("Backup File", "Sicherungsdatei"));
       		pushButton_restore->setText (tr("Partition restore", "Partition zurückschreiben"));
@@ -582,6 +725,14 @@ void MWindow::rdButton_auslesen()
                 pushButton_save->setEnabled(false);
                 lineEdit_DateiName->setEnabled(false);
                 label_4->setEnabled(false);
+                label ->setEnabled(true);
+                label_11 ->setEnabled(true);
+                AnzahlsaveFile->setEnabled(true);
+                AnzahlgesicherteFile->setEnabled(true);
+                chk_key->setEnabled(true);
+                cmb_kerne->setEnabled(true);
+                cmb_zip->setEnabled(true);
+                cmb_zstd->setEnabled(true);
                 chk_overwrite->setEnabled(false);
                 cmb_zip->setEnabled(false);
                 cmb_zstd->setEnabled(false);
@@ -593,7 +744,7 @@ void MWindow::rdButton_auslesen()
                 AnzahlgesicherteFile->setEnabled(false);
                 chk_key->setText (tr("Decrypt\nbackup. key:",
 		 "Sicherung\nentschlüsseln. Schlüssel")); 
-                chk_split->setEnabled(false); 
+                chk_gpt->setEnabled(false); 
 		chk_pbr->setEnabled(false); 
                 filters << "*.fsa";
                 if (state == Qt::Checked)
@@ -622,11 +773,17 @@ void MWindow::starteinstellung()
             label->setEnabled(true);
             label_2->setEnabled(true);
             label_3->setEnabled(true);
+            label ->setEnabled(true);
+            label_11 ->setEnabled(true);
             AnzahlsaveFile->setEnabled(true);
             AnzahlgesicherteFile->setEnabled(true);
             chk_key->setText (tr("Encrypt\nbackup. key:", "Sicherung\nverschlüsseln. Schlüssel"));
-            chk_split->setEnabled(true); 
-            chk_pbr->setEnabled(true);  
+            chk_gpt->setEnabled(true); 
+            chk_pbr->setEnabled(true); 
+            chk_key->setEnabled(true);
+            cmb_kerne->setEnabled(true);
+            cmb_zip->setEnabled(true);
+            cmb_zstd->setEnabled(true);
             chkkey(); 
             filters << "*.*";
             listWidget_2->setHidden(true);
@@ -652,7 +809,7 @@ if(order == 1)
 {
    save_restorePartiiton_list();
    return 1;
-}  
+} 
      QFile file(folder);
      QString befehl;
      QString text;
@@ -660,7 +817,9 @@ if(order == 1)
      Qt::CheckState state;
      Qt::CheckState state1;
      Qt::CheckState state3;
+     QString filename;
      int err = 0;
+     int pos = 0;
      char * part_;
      QString keyText = "";
      QString compress = "";
@@ -672,6 +831,7 @@ if(order == 1)
      int len = 0;
      int result = 0;
      indicator_reset();
+     int ret = 0;
      if (rdBt_saveFsArchiv->isChecked())
      {
       	if (folder == "")
@@ -680,12 +840,39 @@ if(order == 1)
          	tr("Please select from the backup directory.\n", "Bitte wählen Sie das Sicherungsverzeichnis aus.\n"));
 		return 0 ;
            }
+        QDir dir1(folder);
+        pos = folder.indexOf("media");
+        // USB Festplatte oder USB-Stick
+        if(pos > -1)
+           {
+           befehl = "cp /etc/hosts " +folder;
+           if(system (befehl.toLatin1().data()))
+               befehl = "";
+           filename = folder + "/hosts";    
+           QFile file(filename);
+           if(!file.exists()) 
+                {   
+                QMessageBox::critical(this, tr("Note", "Hinweis"), 
+                tr("The USB hard drive/flash drive  ", "Die USB Festplatte/Stick ") + folder + 
+                tr(" is not available. You must select a new backup directory.", " ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.")); 
+                return 0;
+                }
+           else
+               { 
+               //Datei löschen
+               befehl = "rm " + folder + "/hosts 2>/dev/null"; 
+               if(system (befehl.toLatin1().data()))
+                  befehl = "";
+               }
+           }      
         if (partition_ == "")
            {
           	QMessageBox::about(this,tr("Note", "Hinweis"),
          	tr("Please select the partition you want to back up.", "Bitte wählen Sie die zu sichernde Partition aus.\n"));
-		return 0 ;
            }
+        ret = state_ermitteln(partition_); 
+        if (ret == 1)
+           return 1;
         state = chk_key->checkState();
         if (state == Qt::Checked)
            {
@@ -721,14 +908,13 @@ if(order == 1)
           if (found > -1)
              	DateiName.replace(found, 1, "-"); 
         }
-                //Überprüfen ob im Dateinamen "+" enthalten ist. Wird durch "-" ersetzt
+        //Überprüfen ob im Dateinamen "+" enthalten ist. Wird durch "-" ersetzt
         found = DateiName.indexOf("+");
         while (found > -1){
           found = DateiName.indexOf("+");
           if (found > -1)
              	DateiName.replace(found, 1, "-"); 
         }
-
         //Überprüfen ob im Dateinamen " " enthalten ist. Wird durch "-" ersetzt
         found = DateiName.indexOf(" ");
         while (found > -1){
@@ -736,6 +922,7 @@ if(order == 1)
           if (found > -1)
              	DateiName.replace(found, 1, "-"); 
         }
+        
         if (file.open(QIODevice::ReadOnly))
         	  {
                 QMessageBox::about(this, tr("Note", "Hinweis"),
@@ -744,16 +931,16 @@ if(order == 1)
 		file.close();
 		return 0 ;
  	        }
- 	 Zeit_auslesen();
+  	 Zeit_auslesen();
          state= chk_Beschreibung->checkState();
          //Überprüfung ob gemounted
          part_ = partition_.toLatin1().data();
          char  dev_[50] = "/dev/";
 	 strcat (dev_ , part_);  // String zusammenfügen: dev_  = dev_ + part_
-         int liveFlag = 0;
+	 int liveFlag = 0;
          zip = cmb_zip->currentIndex();
          QString dummy = partition_;
-	 // Werte sammeln und nach file_dialog übergeben, Partition ist eingehängt
+         // Werte sammeln und nach file_dialog übergeben, Partition ist eingehängt
          part_art = mtab_einlesen("/dev/" + partition_);
          int row = listWidget->currentRow();
          // freien Speicherplatz ermitteln
@@ -763,7 +950,7 @@ if(order == 1)
          partition_ = dummy;
          if (is_mounted(dev_)) 
          {
-                   part_art = mtab_einlesen("/dev/" + partition_);
+                    part_art = mtab_einlesen("/dev/" + partition_);
                    //Überprüfung on LVM vorhanden und ob gemounted
                    if(part_art == "system" or part_art == "home")
                       liveFlag = 1;
@@ -785,7 +972,7 @@ if(order == 1)
                         if (ret == 1)
                            liveFlag = 1;
                 	}
-                   if (part_art != "system" || part_art != "home")
+                if (part_art != "system" || part_art != "home")
                 	{
                            if (liveFlag == 0)
                             {
@@ -808,15 +995,14 @@ if(order == 1)
                                 }  
                  	}
                 }
-
-                        for(i=0; i<15; i++)
+                    for(i=0; i<15; i++)
                            parameter[i] = "";
-                        if (rdBt_saveFsArchiv->isChecked())
+                    if (rdBt_saveFsArchiv->isChecked())
            		{
                                 int indizierung;
                                 state = chk_overwrite->checkState();
                                 state1 = chk_key->checkState(); 
-                                state3 = chk_split->checkState();
+                                state3 = chk_gpt->checkState();
                                 keyText = lineKey->text();
                                 parameter[0] = "fsarchiver";
        				parameter[1] = "savefs"; 
@@ -877,31 +1063,9 @@ if(order == 1)
                				}
                                      indizierung = indizierung + 2;  
 				     }
-				 QString save_part_art = identify_save_part(folder);
-                                 int GB = cmb_GB->currentIndex()+1;
-                                 QString splitsize = "1900"; 
-                                 if (GB == 1 )
-                                    splitsize = "1900";
-                                 if (GB == 2) 
-                                    splitsize = "3800"; 
-				 if (GB == 3) 
-                                    splitsize = "4400";
-				 if (state3 == Qt::Checked)   //Archiv splitten 
-                                     {
-                                      parameter[indizierung] = "-s" + splitsize;
-                                      indizierung = indizierung + 1;
-                                      }
-	                         // wenn Archiv splitten gewählt wurde und eine FAT-Partition entdeckt wird, hat der nachfolgende Code Vorrang
-				 if (save_part_art == "vfat")   //Archivdatei auf 4 GB begrenzen splitten 
-                                     {
-                                      if (state3 == Qt::Checked)
-					 indizierung = indizierung - 1;
-                                      if (splitsize == "4400")
-                                         splitsize = "3800"; 
-              			      parameter[indizierung] = "-s " + splitsize;
-                                      indizierung = indizierung + 1;
-				      }
-                                 if (liveFlag == 1)
+ 				 QString save_part_art = identify_save_part(folder);
+                                 // wenn Archiv splitten gewählt wurde und eine FAT-Partition entdeckt wird, hat der nachfolgende Code Vorrang
+				 if (liveFlag == 1)
                                       {
                                       parameter[indizierung] = "-A";
 	    			      parameter[indizierung + 1] = "-a";
@@ -925,7 +1089,6 @@ if(order == 1)
                                  // indizierung = indizierung + 1;
 				     }
                                  parameter[indizierung] = (folder + "/" + DateiName + "-" + _Datum + ".fsa");
-				// Vorbereitung für pbr
                                 befehl_pbr = ""; 
 				state = chk_pbr->checkState();
 				if (state == Qt::Checked)
@@ -949,15 +1112,14 @@ if(order == 1)
              			  folder_file();
              			  FileDialog Filedialog;
      	     			  FileDialog *dlg = new FileDialog;
-     	     			 // dlg->show(); nicht modal
+       	     			 // dlg->show(); nicht modal
              			 int wert = dlg->exec();
-             			 if (wert == 0 && dialog_auswertung == 2)
+              			 if (wert == 0 && dialog_auswertung == 2)
                 		  {
                 		  QMessageBox::warning(this,tr("Note", "Hinweis"),
          			  tr("The backup was aborted by the user\n", "Die Sicherung wurde vom Benutzer abgebrochen\n"));
 				  pushButton_save->setEnabled(true);
-                                  chk_pbr->setEnabled(true);
-                		  return 0;
+                                   return 0;
                 		  }
              			}
 //qDebug() << "Befehl" << parameter[0] << parameter[1] << parameter[2] << parameter[3] << parameter[4] << parameter[5] << parameter[6] << parameter[7] << parameter[8] << parameter[9] << parameter[10] << indizierung + 2;
@@ -966,9 +1128,13 @@ if(order == 1)
                                 result = size_determine(part_size_compress, folder);
                                 if(result == 2)  
               			   {
-                			QMessageBox::about(this,tr("Note", "Hinweis"),
+                			QMessageBox::warning(this,tr("Note", "Hinweis"),
          				tr("There is not enough space on the hard disk for the backup. The backup is canceled.", "Auf der festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.\n"));
-					return 1 ;
+					// txt-Datei muss gelöscht werden
+					befehl = "rm "  + folder_file_;
+                                            if(system (befehl.toLatin1().data()))
+                                                befehl = "";
+					return 0;
                			   }
 
                                 // Argumente in txt-Datei schreiben
@@ -987,15 +1153,32 @@ if(order == 1)
 				   }
 				else 
 				   attribute = QString::number(indizierung + 2)  + attribute;  //ohne PBR
-	         		state = chk_key->checkState(); // mit Verschlüsselung wird kein Auftrag gespeichert
+		        	state = chk_key->checkState(); // mit Verschlüsselung wird kein Auftrag gespeichert
 	         		if (state == Qt::Checked) 
 		                    save_attribut(attribute,0);
 		                else 
 		                    save_attribut(attribute,1); 
-		                thread1.setValues(ind,"0");     
+		                 state = chk_gpt->checkState();  // GPT/MBR sichern   
+		                 if (state == Qt::Checked)
+                                   {
+                                   ret = chkgpt(dummy, folder);
+                                    if(ret==1)
+                                       {
+                                       // txt-Datei wird gelölscht
+                                        QFile f2(folder_file_);
+                                        // Prüfen ob text-Datei vorhanden 
+    		                        if (f2.exists())
+    		                           {
+    		                            befehl = "rm "  + folder_file_ + "2>/dev/null";
+                                            if(system (befehl.toLatin1().data()))
+                                                befehl = "";
+    		                           }  
+                                       return 0;
+                                       }  
+                                   }
+                                thread1.setValues(ind,"0");     
 		              	pushButton_end->setEnabled(false);  
                                 pushButton_save->setEnabled(false);
-                                chk_pbr->setEnabled(true); 
                                 flag_View = 1;
                                 werte_reset();
   				timer->singleShot(1000, this , SLOT(ViewProzent( ))) ;
@@ -1006,6 +1189,64 @@ if(order == 1)
         		        }
                     }
            return 0;
+}
+
+int MWindow::state_ermitteln(QString partition)
+ {
+QString partitiontext;
+QString fileName;
+QString text;
+QStringList items;
+QString mount_point;
+QFile file("/etc/mtab");
+QTextStream ds(&file);
+int pos;
+int state = 0;
+   QThread::msleep(10 * sleepfaktor);
+   if (file.open(QIODevice::ReadOnly | QIODevice::Text)) 
+        {
+        text = ds.readLine();
+        while (!ds.atEnd())
+        {
+        pos = text.indexOf(partition); 
+      	if (pos > -1)  // Partitionsname gefunden
+      	     { 
+             items = text.split(" ");  //Einhängepunkt ermitteln
+             mount_point = items[1];
+             state = 1;
+    	     }
+      	text = ds.readLine();
+      	}
+      	pos = text.indexOf(partition); //letzte Zeile auswerten
+ 	if (pos > -1)  // Partitionsname gefunden
+      	     { 
+      	     items = text.split(" ");  //Einhängepunkt ermitteln
+             mount_point = items[1];
+             state = 1;
+     	     }
+    	file.close();
+    	if(state == 1)
+    	   { 
+    	   partitiontext =  "/dev/" + partition;
+     	 //prozentuale Belegung
+	   prozent_state = freesize(partitiontext.toLatin1().data(), mount_point.toLatin1().data(), 1); 
+	   // freier Bereich der Partition
+	   free_part_size = freesize(partitiontext.toLatin1().data(), mount_point.toLatin1().data(), 3);
+           free_part_size_ =  format(free_part_size);
+       	   // Gesamter Bereich der Partition
+       	   part_size = freesize(partitiontext.toLatin1().data(), mount_point.toLatin1().data(), 2);
+       	   part_size_ =  format(part_size); 
+       	   return 0; 
+       	   }
+       	if(state == 0)
+    	    {
+    	     partitiontext =  "/dev/" + partition;
+    	     QMessageBox::critical(this, tr("Note", "Hinweis"), 
+            tr("The partition ", "Die Partition ") + partitiontext + 
+        tr(" cannot be backed up. To back up this partition, you will need to restart the programme.", " kann nicht gesichert werden. Für die Sicherung dieser Partition müssen Sie das Programm neu starten.")); 
+            return 1;
+    	    }  
+       }
 }
 
 int MWindow::size_determine(QString part_size_compress, QString folder)
@@ -1141,11 +1382,6 @@ if (flag_View == 1)
 int MWindow::restorePartition()
 {
 QString homepath = QDir::homePath();
-if(order == 1)
-{
-   save_restorePartiiton_list();
-   return 1;
-}
 Qt::CheckState state1;
 Qt::CheckState state;
 QFile file(folder);
@@ -1453,8 +1689,7 @@ void MWindow::listWidget_auslesen() {
     partition_typ = part[row][1];
     if (partition_typ == "ntfs" || partition_typ == "vfat")
         chk_pbr->setEnabled(false);
-    else 
-       chk_pbr->setEnabled(true);
+   
     
 }
 
@@ -1484,8 +1719,8 @@ void MWindow::folder_file() {
 void MWindow::info() {
    QMessageBox::information(
       0, tr("qt-fsarchiver"),
-      tr("Backup and restore partitions, directory and MBR.\nversion 2.8.9-2, August 8, 2026",
-         "Sichern und Wiederherstellen von Partitionen, Verzeichnissen und MBR \nVersion 2.8.9-2, 15.Mai8. August 2026"));
+      tr("Backup and restore partitions, directory and MBR.\nversion 2.8.9-3, November 30, 2026",
+         "Sichern und Wiederherstellen von Partitionen, Verzeichnissen und MBR \nVersion 2.8.9-3, 30. November 2026"));
       }
 
 int MWindow::Root_Auswertung(){
@@ -1625,7 +1860,7 @@ void MWindow::format() {
   int aa, bb, cc, dd;
   int i = 0;
   int j = 0;
-  if (add_part[0] == "") //verhindert Änderungen durch Aufruf in net.cpp listWidget_auslesen() MWindow window
+  if (add_part[0] == "") //verhindert Änderungen durch Aufruf in net.cpp listWidget_auslesen() 
      {
      //zunächst prüfen ob Label Einträge vorhanden sind
      partition1[i][0] = "xx";  // bei Mint wird ansonsten die while Schleife nicht ausgeführt
@@ -1774,7 +2009,7 @@ QString befehl;
            //Rückmeldung von fsarchiver: Sicherung nicht erfolgreich Kein ausreichender Platz auf der Festplatte
            // Ausgabe progressBar durch Timer unterbinden
            stopFlag = 1; 
-           QMessageBox::about(this, tr("Note", "Hinweis"), 
+           QMessageBox::warning(this, tr("Note", "Hinweis"), 
             tr("The partition was not backed up successfully. The free space on the hard drive to be backed up was not sufficient or The file is too large. do not use a FAT partition.\n", "Die Partition wurde nicht erfolgreich gesichert. Der freie Speicherplatz auf der Festplatte auf die gesichert werden sollte war nicht ausreichend oder die Datei ist zu groß. Benutzen Sie keine FAT Partition.\n")); 
           QString filename1 = folder_file_;
           QFile f1(filename1);
@@ -2060,13 +2295,8 @@ void MWindow::keyPressEvent(QKeyEvent *event) {
 QString MWindow::beschreibungstext(QString partitiontext, QString text, int zip, int row, QString size_folder, QString folder)  
 {
 FileDialog filedialog; //Create the main widget; 
-float prozent;
 float compress_[11];
 float compress_zstd[23];
-QString part_size_;
-float part_size;
-QString free_part_size_;
-float free_part_size;
 QString Linuxversion;
 QString ubuntu_root;
 QString ubuntu_home;
@@ -2077,9 +2307,6 @@ QString foldertext;
 QString foldertext1;
 int zstd = 0; 
 int zip_zstd = 0; 
-if(zip > 10)
-   {
-   }
 QString zip_zstd_ = "";
 compress_[0] = 0.46;  //lz4
 compress_[1] = 0.46;  //lzo
@@ -2130,23 +2357,13 @@ if (dialog_auswertung == 6 or dialog_auswertung == 7) // wird aufgerufen werden 
        zip = 10;
        zstd = 10;
        }
-    } 
-compress = zip_[zip];
+    }
+       compress = zip_[zip];
        if(order == 1)
            zstd = zip;
        if(zstd == 10)
            compress = compress + " level:" + zip_zstd_;
         SicherungsDateiName = text;
-        //partition_ = widget[row];
-	mount_point = mountpoint(partitiontext);
-	//prozentuale Belegung
-	prozent = freesize(partitiontext.toLatin1().data(), mount_point.toLatin1().data(), 1); 
-	// freier Bereich der Partition
-        free_part_size = freesize(partitiontext.toLatin1().data(), mount_point.toLatin1().data(), 3);
-       	free_part_size_ =  format(free_part_size);
-       	// Gesamter Bereich der Partition
-       	part_size = freesize(partitiontext.toLatin1().data(), mount_point.toLatin1().data(), 2);
-       	part_size_ =  format(part_size);
         if  (zstd == 10)
             free_part_size = free_part_size * compress_zstd[zip_zstd];
         else
@@ -2159,7 +2376,7 @@ compress = zip_[zip];
 	+ PartitionString(row+1,0) + "\n" + tr("Partition type: ", "Partitionsart: ") 
        	+ PartitionString(row+1,1) + "\n" + tr("UUID: ") +  PartitionString(row+1,3) + "\n" + tr("Description: ", "Bezeichnung: ") + PartitionString(row+1,4) + "\n" + 
        	tr("Partition size: ", "Partitionsgröße: ") + part_size_ + "\n" + tr("Assignment of the partition: ", "Belegung der Partition: ") + 
-       	free_part_size_ + "\n" + tr("Assignment of the partition: ", "Belegung der Partition: ") + QString::number(prozent)+ " %" + "\n" + tr("Compression: ", "Kompression: ") + compress + "\n" + 
+       	free_part_size_ + "\n" + tr("Assignment of the partition: ", "Belegung der Partition: ") + QString::number(prozent_state)+ " %" + "\n" + tr("Compression: ", "Kompression: ") + compress + "\n" + 
        	tr("Approximate image file sizes: ", "ungefähre Sicherungsdateigröße: ") + part_size_compress + "\n"; 
         ubuntu_root = tr("to be protected/secured partition: / (root system directory) ", "zu sichernde / gesicherte Partition: / (Wurzel-Systemverzeichnis) ");
         part_art = mtab_einlesen(partitiontext);
@@ -2351,51 +2568,7 @@ QString MWindow::mtab_einlesen(QString partition_if_home)
   return "";
 }
 
-//Mountpoint ermitteln
-QString MWindow::mountpoint(QString partition)
-{
-   QString fileName;
-   QString text;
-   QStringList items;
-   QString mount_dir;
-   QFile file("/etc/mtab");
-   QTextStream ds(&file);
-   string text_str;
-   int i,j,pos;
-   int line = 0;
-   QThread::msleep(10 * sleepfaktor);
-   text_str = partition.toLatin1().data();
-   if (file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        text = ds.readLine();
-        // hier wird die ersten Zeile der mtab überprüft
-	pos = text.indexOf(partition); 
-        if (pos > -1)  // Partitionsname gefunden
-      	     { 
-                items = text.split(" ");  //Einhängepunkt ermitteln
-                i = items[0].size();
-                j =  text_str.size();
-                if (i == j)
-    	      	   mount_dir = items[1];
-       	     }
-   	while (!ds.atEnd())
-      	{
-	     // hier wird auch die letzte Zeile der mtab überprüft	   	     
-	     line++;
-             text = ds.readLine();
-             pos = text.indexOf(partition); 
-             if (pos > -1)  // Partitionsname gefunden
-      	     { 
-                items = text.split(" ");  //Einhängepunkt ermitteln
-                i = items[0].size();
-                j =  text_str.size();
-                if (i == j)
-    	      	   mount_dir = items[1];
-       	    }
-      	} 
-   	file.close();
-     }
-  return mount_dir;
-}
+
 
 void MWindow::esc_end()
 {
@@ -2409,7 +2582,7 @@ int pos = 0;
       del_mediafolder();
       if(good == 0)
          {
-         befehl = "rm "  + SicherungsFolderFileName;   //fsa-Datei wird gelöscht
+         befehl = "rm "  + SicherungsFolderFileName + " 2>/dev/null";   //fsa-Datei wird gelöscht
          if(system (befehl.toLatin1().data()))
             befehl = "";
          pos = SicherungsFolderFileName.indexOf("fsa");
@@ -2484,7 +2657,7 @@ QString foldername[100];
            befehl = "rm " + filename + " 2>/dev/null";
            if(system (befehl.toLatin1().data()))
                befehl = ""; 
-           filename = homepath + "/.config/qt5-fsarchiver/UUID.txt";    
+           filename = homepath + "/.config/qt5-fsarchiver/UUID.txt";  
            befehl = "rm " + filename + " 2>/dev/null";
            if(system (befehl.toLatin1().data()))
                befehl = "";     
@@ -2530,6 +2703,14 @@ int zip = cmb_zip->currentIndex();
 void MWindow::make_order() 
 {
 QString homepath = QDir::homePath();
+label ->setEnabled(false);
+label_11 ->setEnabled(false);
+chk_gpt->setEnabled(false); 
+chk_pbr->setEnabled(false); 
+chk_key->setEnabled(false);
+cmb_kerne->setEnabled(false);
+cmb_zip->setEnabled(false);
+cmb_zstd->setEnabled(false);
 QString filename = homepath + "/.config/qt5-fsarchiver/auftrag.db";
 QFile file(filename);
 QString attribute;
@@ -2559,8 +2740,8 @@ int size_ = 0;
                found = attribute.indexOf("savefs"); 
                if(order_name != "" && found > -1 )
                     listWidget_2->addItem ("Save: " + order_name);
-               if(order_name != "" && found == -1 )
-                     listWidget_2->addItem ("Restore: " + order_name); 
+           //    if(order_name != "" && found == -1 )
+           //          listWidget_2->addItem ("Restore: " + order_name); 
                widget_2_[j]= order_name;
                widget_2[j]= attribute;
                if(j > 98)
@@ -2618,6 +2799,7 @@ int i = 0;
 int j = 0;
 int indizierung = 0;
 int result = 0;
+int row1;
 QString datum = Zeit_auslesen();
      indicator_reset(); 
      row = listWidget_2->currentRow();
@@ -2625,8 +2807,51 @@ QString datum = Zeit_auslesen();
        row = 0;
      attribute = widget_2[row]; 
      attribute = attribute.trimmed();
+     found = attribute.indexOf("savefs");
+     if(found == -1)
+         save = 2; //Restore partition
+     else
+         save = 1;  //Save  partition
+      // Partition ermitteln
+        found = attribute.indexOf("/dev");
+        partition_ = attribute.right(attribute.size() -found -5);
+        partition_ = partition_.trimmed(); 
+      //Anzahl der vorhandenen Partitionen ermitteln
+      row1 = 0; 
+      row = 0;
+      while (part[row][0] != "")
+         row ++;
+      row1 = row;  
+      row = 0;
+      while (part[row][0] != "")
+	   {
+            partition_ = part[row][0]; // z.B. sda1
+            if(partition_ == part_list)
+               break;
+            row ++;
+           } 
+      //Prüfen ob Partition vorhanden ist  
+      if(row == row1) //Partition nicht vorhanden 
+         {
+         QMessageBox::warning(this,tr("Note", "Hinweis"),
+         	tr("The partition specified in the command /dev/", "Die im Auftrag genannte Partition /dev/") + part_list + tr(" does not exist. The program is aborted.", " ist nicht vorhanden. Das Programm wird abgebrochen\n"));
+         return;
+        }  
      auftrag = attribute.split(QRegularExpression("\\s+"));
      size_ = auftrag.size();
+     for(i=1; i <size_; i++) 
+         {
+         dummy = auftrag[i];
+         dummy = dummy.trimmed(); 
+         found = dummy.indexOf("/dev/");
+         if(found > -1 && save ==1)
+            { 
+            dummy = dummy.right(dummy.size() -5);
+            ret = state_ermitteln(dummy); 
+            if (ret == 1)
+               return;
+            }
+          }
      AnzahlKerne = auftrag[3];
      size1_ = AnzahlKerne.size();
      auftrag_datei_name_fsa = auftrag[size_ -2];
@@ -2686,38 +2911,7 @@ QString datum = Zeit_auslesen();
          found=auftrag_datei_name.indexOf(".fsa");
          if (found > 0)
              auftrag_datei_name.replace(found, 4, ".txt");  
-         // auftrag_datei_name = Name der txt-Datei   
-     found = attribute.indexOf("savefs");
-     if(found == -1)
-         save = 2; //Restore partition
-     else
-         save = 1;  //Save  partition
-      // Partition ermitteln
-        found = attribute.indexOf("/dev");
-        partition_ = attribute.right(attribute.size() -found -5);
-        partition_ = partition_.trimmed(); 
-      //Anzahl der vorhandenen Partitionen ermitteln
-      int row1 = 0; 
-      row = 0;
-      while (part[row][0] != "")
-         row ++;
-      row1 = row;  
-      row = 0;
-      while (part[row][0] != "")
-	   {
-            partition_ = part[row][0]; // z.B. sda1
-            if(partition_ == part_list)
-               break;
-            row ++;
-           } 
-      //Prüfen ob Partition vorhanden ist  
-      if(row == row1) //Partition nicht vorhanden 
-         {
-         QMessageBox::warning(this,tr("Note", "Hinweis"),
-         	tr("The partition specified in the command /dev/", "Die im Auftrag genannte Partition /dev/") + part_list + tr(" does not exist. The program is aborted.", " ist nicht vorhanden. Das Programm wird abgebrochen\n"));
-         return;
-        }  
-      //Prüfen ob System oder Home Partiti}
+       //Prüfen ob System oder Home Partiti}
       part_art = mtab_einlesen("/dev/" + partition_);
       if (part_art == "system" && save == 1)
             {
@@ -2909,7 +3103,6 @@ QString datum = Zeit_auslesen();
                 QMessageBox::warning(this,tr("Note", "Hinweis"),
          	tr("The backup was aborted by the user\n", "Die Sicherung wurde vom Benutzer abgebrochen\n"));
 		pushButton_save->setEnabled(true);
-                chk_pbr->setEnabled(true);
                 return;
                 }
          } 
@@ -2933,16 +3126,38 @@ QString datum = Zeit_auslesen();
             result = size_determine(part_size_compress, folder);
                                 if(result == 2)  
               			   {
-                			QMessageBox::about(this,tr("Note", "Hinweis"),
+                			QMessageBox::warning(this,tr("Note", "Hinweis"),
          				tr("There is not enough space on the hard disk for the backup. The backup is canceled.", "Auf der Festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.\n"));
+					// txt-Datei muss gelöscht werden
+					befehl = "rm "  + folder_file_;
+                                            if(system (befehl.toLatin1().data()))
+                                                befehl = "";
 					return;
-               			   }   
+               			   } 
+        Qt::CheckState state;        			   
+        state = chk_gpt->checkState();  // GPT/MBR sichern  
+        if (state == Qt::Checked)
+           {
+           ret = chkgpt(partition_, folder);
+           if(ret == 1)
+              {
+              // txt-Datei löschebn
+              QFile f2(folder_file_);
+              // Prüfen ob text-Datei vorhanden 
+    	      if (f2.exists())
+    		   {
+    		   befehl = "rm "  + folder_file_ + "2>/dev/null";
+                   if(system (befehl.toLatin1().data()))
+                      befehl = "";
+    		   }
+             return;
+              } 
+           } 
         thread1.setValues(indizierung,"0");            
         pushButton_end->setEnabled(false);  
         pushButton_save->setEnabled(false);
         pushButton_restore->setEnabled(false);
         listWidget_2->setEnabled(false);
-        chk_pbr->setEnabled(true); 
         flag_View = 1;
         ViewProzent();
         werte_reset();
@@ -3100,8 +3315,6 @@ QString attribute;
 QString datum;
 QString str;
 int row = 0;
-int monat_ = 0;
-int tag_ = 0;
 int place[50];
 int found = 0;
 int j = 0;
@@ -3163,26 +3376,12 @@ int size_ = 0;
     i = 0;
     j = 0;
     attribute = attribute.trimmed();
-        datum = Zeit_auslesen();
-        str = attribute;
-        while ((j = str.indexOf("-", j)) != -1) {
-           if( j >= 0)
-              {
-              place[i]= j;
-              i++;
-              }
-        ++j;
-        } 
-        monat_ = place[i-1] - place[i-2];
-        tag_ = place[i-2] - place[i-3];
-        attribute.replace(place[i-3], tag_ + monat_ + 5, "-" + datum);
-        attribute = attribute.trimmed();
-        widget_2_[0]= order_name;
-        widget_2[0]= attribute;
-        save_attribut(attribute,0);
-        // zu sichernde Partition ermitteln
-        found = attribute.indexOf("/dev");
-        part_list = attribute.right(attribute.size() -found -5);
+    widget_2_[0]= order_name;
+    widget_2[0]= attribute;
+    save_attribut(attribute,0);
+    // zu sichernde Partition ermitteln
+    found = attribute.indexOf("/dev");
+    part_list = attribute.right(attribute.size() -found -5);
 }
 
 void MWindow::kill_end()
@@ -3435,19 +3634,31 @@ return;
 
 void MWindow::file_exist()
 {
-if(live_flag == 1)
+if (live_flag == 1)
   return;
+  QString befehl;
 QString text[100];
 int i= 0;
 int j = 0;
 int pos = 0;
 QString filename = "/etc/environment";
-//QString filename = "/root/.config/qt6ct/qt6ct.conf";
 QFile file(filename);
 QTextStream ds(&file); 
-     if (file.open(QIODevice::ReadOnly|QIODevice::Text)) 
-	   {
-            while (!ds.atEnd())
+     if(!file.exists())
+        {
+        befehl= "touch /etc/environment";
+        if(system (befehl.toLatin1().data()))
+           befehl = ""; 
+        QThread::msleep(10 * sleepfaktor);
+        if (file.open(QIODevice::ReadWrite)) 
+            ds << "QT_QPA_PLATFORMTHEME=qt6ct\n";
+        file.close();
+        }
+      if(file.exists())  
+          {
+          if (file.open(QIODevice::ReadOnly|QIODevice::Text)) 
+	    {
+	    while (!ds.atEnd())
       	       {
 	       text[i] = ds.readLine();
 	       pos = text[i].indexOf("QT_QPA_PLATFORMTHEME=qt6ct");
@@ -3462,13 +3673,17 @@ QTextStream ds(&file);
                }
            file.close();
            } 
-        // Datei löschen, Inhalt wird somit gelöscht
-       file.remove();
-        // leere Datei neu öffnen
-       file.open(QIODevice::ReadWrite|QIODevice::Text);
-        for(j=0; j < i +1; j++)
-          ds << text[j] + "\n";
-       file.close();
+        if(pos == -1)   //QT_QPA_PLATFORMTHEME=qt6ct war nicht vorhanden
+          { 
+          // Datei löschen, Inhalt wird somit gelöscht
+          file.remove();
+          // leere Datei neu öffnen
+          file.open(QIODevice::ReadWrite|QIODevice::Text);
+          for(j=0; j < i +1; j++)
+             ds << text[j] + "\n";
+          file.close();
+          } 
+        }   
 QString filename1 = "/root/.config/qt6ct/qt6ct.conf";
 QFile file1(filename1);  
 if(file1.exists())
@@ -3478,7 +3693,7 @@ qt6ct();
 
 void MWindow::qt6ct()
 {
-QString text[100];
+QString text[50];
 text[0] =  "[Appearance]";
 text[1] =  "color_scheme_path=/usr/share/qt6ct/colors/airy.conf";
 text[2] =  "custom_palette=false";
@@ -3510,12 +3725,13 @@ text[27]="";
 text[28]="[Troubleshooting]";
 text[29]="force_raster_widgets=1";
 text[30]="ignored_applications=@Invalid()";
+
 int i = 0;
 QString befehl;
-QDir dir1("/root/.config/qt6ct");
-   if (!dir1.exists())
+QDir dir1("/root/.config/qt6ct/qt6ct.conf");
+if (!dir1.exists())
       {
-      befehl = "mkdir /root/.config/qt6ct";
+      befehl = "rm /root/.config/qt6ct/qt6ct.conf";
       if(system (befehl.toLatin1().data()))
          befehl = ""; 
       }   
@@ -3526,13 +3742,12 @@ QTextStream ds(&file);
         { 
         if(file.open(QIODevice::ReadWrite | QIODevice::Text))
 	   {
-           for(i=0; i < 31 +1; i++)
+	   for(i=0; i < 32; i++)
               ds << text[i] + "\n";
            file.close();
            } 
         }           
 }
-
 
 
 

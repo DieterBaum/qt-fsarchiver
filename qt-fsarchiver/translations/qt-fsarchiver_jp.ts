@@ -5,197 +5,199 @@
     <name>DialogClone</name>
     <message>
         <location filename="../src/clone.cpp" line="112"/>
-        <location filename="../src/clone.cpp" line="754"/>
+        <location filename="../src/clone.cpp" line="808"/>
         <source>Clone Harddrive</source>
         <comment>Festplatte klonen</comment>
         <translation>クローンハードディスクドライブ</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="293"/>
-        <location filename="../src/clone.cpp" line="510"/>
-        <location filename="../src/clone.cpp" line="571"/>
+        <location filename="../src/clone.cpp" line="295"/>
+        <location filename="../src/clone.cpp" line="537"/>
+        <location filename="../src/clone.cpp" line="600"/>
         <source>already saved</source>
         <comment>bereits gesichert</comment>
         <translation> すでに保存</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="297"/>
-        <location filename="../src/clone.cpp" line="301"/>
+        <location filename="../src/clone.cpp" line="299"/>
+        <location filename="../src/clone.cpp" line="303"/>
         <location filename="../src/clone.cpp" line="352"/>
         <location filename="../src/clone.cpp" line="361"/>
-        <location filename="../src/clone.cpp" line="377"/>
-        <location filename="../src/clone.cpp" line="406"/>
-        <location filename="../src/clone.cpp" line="410"/>
-        <location filename="../src/clone.cpp" line="440"/>
-        <location filename="../src/clone.cpp" line="464"/>
-        <location filename="../src/clone.cpp" line="524"/>
-        <location filename="../src/clone.cpp" line="529"/>
-        <location filename="../src/clone.cpp" line="581"/>
-        <location filename="../src/clone.cpp" line="585"/>
-        <location filename="../src/clone.cpp" line="615"/>
-        <location filename="../src/clone.cpp" line="634"/>
-        <location filename="../src/clone.cpp" line="669"/>
-        <location filename="../src/clone.cpp" line="673"/>
-        <location filename="../src/clone.cpp" line="709"/>
-        <location filename="../src/clone.cpp" line="741"/>
-        <location filename="../src/clone.cpp" line="926"/>
-        <location filename="../src/clone.cpp" line="1121"/>
-        <location filename="../src/clone.cpp" line="1126"/>
-        <location filename="../src/clone.cpp" line="1131"/>
-        <location filename="../src/clone.cpp" line="1138"/>
-        <location filename="../src/clone.cpp" line="1145"/>
-        <location filename="../src/clone.cpp" line="1152"/>
-        <location filename="../src/clone.cpp" line="1200"/>
-        <location filename="../src/clone.cpp" line="1205"/>
-        <location filename="../src/clone.cpp" line="1212"/>
-        <location filename="../src/clone.cpp" line="1218"/>
-        <location filename="../src/clone.cpp" line="2008"/>
-        <location filename="../src/clone.cpp" line="2021"/>
+        <location filename="../src/clone.cpp" line="378"/>
+        <location filename="../src/clone.cpp" line="404"/>
+        <location filename="../src/clone.cpp" line="433"/>
+        <location filename="../src/clone.cpp" line="437"/>
+        <location filename="../src/clone.cpp" line="467"/>
+        <location filename="../src/clone.cpp" line="491"/>
+        <location filename="../src/clone.cpp" line="551"/>
+        <location filename="../src/clone.cpp" line="556"/>
+        <location filename="../src/clone.cpp" line="610"/>
+        <location filename="../src/clone.cpp" line="614"/>
+        <location filename="../src/clone.cpp" line="644"/>
+        <location filename="../src/clone.cpp" line="661"/>
+        <location filename="../src/clone.cpp" line="688"/>
+        <location filename="../src/clone.cpp" line="723"/>
+        <location filename="../src/clone.cpp" line="727"/>
+        <location filename="../src/clone.cpp" line="763"/>
+        <location filename="../src/clone.cpp" line="795"/>
+        <location filename="../src/clone.cpp" line="980"/>
+        <location filename="../src/clone.cpp" line="1175"/>
+        <location filename="../src/clone.cpp" line="1180"/>
+        <location filename="../src/clone.cpp" line="1185"/>
+        <location filename="../src/clone.cpp" line="1192"/>
+        <location filename="../src/clone.cpp" line="1199"/>
+        <location filename="../src/clone.cpp" line="1206"/>
+        <location filename="../src/clone.cpp" line="1254"/>
+        <location filename="../src/clone.cpp" line="1259"/>
+        <location filename="../src/clone.cpp" line="1266"/>
+        <location filename="../src/clone.cpp" line="1272"/>
+        <location filename="../src/clone.cpp" line="2068"/>
+        <location filename="../src/clone.cpp" line="2081"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>ノート</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="524"/>
-        <location filename="../src/clone.cpp" line="581"/>
-        <location filename="../src/clone.cpp" line="669"/>
+        <location filename="../src/clone.cpp" line="551"/>
+        <location filename="../src/clone.cpp" line="610"/>
+        <location filename="../src/clone.cpp" line="723"/>
         <source>You must select a hard drive.</source>
         <comment>Sie müssen eine Festplatte auswählen.
 </comment>
         <translation>あなたは、ハードドライブを選択する必要があります。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="529"/>
+        <location filename="../src/clone.cpp" line="556"/>
         <source>The selected hard drive is too small.</source>
         <comment>Die gewählte Festplatte ist zu klein.
 </comment>
         <translation> 選択したハードドライブ が小さすぎます。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="440"/>
-        <location filename="../src/clone.cpp" line="709"/>
+        <location filename="../src/clone.cpp" line="467"/>
+        <location filename="../src/clone.cpp" line="763"/>
         <source>There is a root or home partition on the hard disk. You must use a live DVD.</source>
         <comment>Auf der Festplatte ist eine root- oder home Partition. Sie müssen eine Live-CD benutzen.
 </comment>
         <translation>ハード ディスクにルートまたはホーム パーティションがあります。ライブ DVD を使用する必要があります。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="543"/>
+        <location filename="../src/clone.cpp" line="570"/>
         <source> Do you want really clone the hard drive? All dates on  </source>
         <comment> Wollen Sie wirklich die Festplatte klonen? Alle Daten auf der Festplatte </comment>
         <translation>本当にハード ドライブのクローンを作成しますか。すべての日付</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="543"/>
+        <location filename="../src/clone.cpp" line="570"/>
         <source> are deleted!</source>
         <comment> werden gelöscht!</comment>
         <translation> 削除された！</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="301"/>
-        <location filename="../src/clone.cpp" line="585"/>
+        <location filename="../src/clone.cpp" line="303"/>
+        <location filename="../src/clone.cpp" line="614"/>
         <source>You must select a folder.</source>
         <comment>Sie müssen ein Verzeichnis auswählen.
 </comment>
         <translation>あなたは、フォルダを選択する必要があります。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="606"/>
+        <location filename="../src/clone.cpp" line="635"/>
         <source>Do you really want to create an image of the hard disk?</source>
         <comment> Wollen Sie wirklich ein Abbild der Festplatte erstellen? </comment>
         <translation>か本当に内蔵ハード ドライブから画像？</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="659"/>
+        <location filename="../src/clone.cpp" line="713"/>
         <source>already written back.</source>
         <comment>bereits zurückgeschrieben</comment>
         <translation> すでにリストア</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="297"/>
+        <location filename="../src/clone.cpp" line="299"/>
         <source>You must select a partition.</source>
         <comment>Sie müssen eine Partition auswählen.
 </comment>
         <translation>パーティションを選択する必要があります。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="332"/>
+        <location filename="../src/clone.cpp" line="334"/>
         <source>Do you really want to create an image of a partition?  </source>
         <comment> Wollen Sie wirklich ein Abbild einer Partition erstellen? </comment>
         <translation>パーティションのイメージを作成してもよろしいですか?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="406"/>
+        <location filename="../src/clone.cpp" line="433"/>
         <source>You must select a partition.</source>
         <comment>Sie müssen eine Partitiom auswählen.
 </comment>
         <translation>パーティションを選択する必要があります。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="410"/>
+        <location filename="../src/clone.cpp" line="437"/>
         <source>You must select a part.fsa file or an part.fsa.gz file.</source>
         <comment>Sie müssen eine part.fsa- oder eine part.fsa.gz-Datei auswählen.
 </comment>
         <translation>part.fsa ファイルまたは part.fsa.gz ファイルを選択する必要があります。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="433"/>
+        <location filename="../src/clone.cpp" line="460"/>
         <source>Partition to restore </source>
         <comment>Die wiederherzustellende Partition </comment>
         <translation>復元するパーティション</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="434"/>
+        <location filename="../src/clone.cpp" line="461"/>
         <source> does not match the backed up partition.</source>
         <comment> stimmt nicht mit der gesicherten </comment>
-        <translation>non corrisponde al salvati</translation>
+        <translation>バックアップされたパーティションと一致しません。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="470"/>
+        <location filename="../src/clone.cpp" line="497"/>
         <source>Do you really want to write back an image of a partition? </source>
         <comment> Wollen Sie wirklich ein Abbild einer Partition zurückschreiben? </comment>
         <translation>パーティションのイメージを本当に書き戻しますか?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="673"/>
+        <location filename="../src/clone.cpp" line="727"/>
         <source>You must select a gz.fsa file or an img.fsa file.</source>
         <comment>Sie müssen eine gz.fsa- oder eine img.fsa-Datei auswählen.
 </comment>
-        <translation>È necessario selezionare un file gz.fsa o un file img.fsa.</translation>
+        <translation>gz.fsa ファイルまたは img.fsa ファイルを選択する必要があります。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="721"/>
+        <location filename="../src/clone.cpp" line="775"/>
         <source>Do you really want to write back an image of the hard disk? </source>
         <comment> Wollen Sie wirklich ein Abbild der Festplatte zurückschreiben? </comment>
         <translation>あなたは本当にハードドライブからイメージを構築したいですか？</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="742"/>
-        <location filename="../src/clone.cpp" line="2010"/>
-        <location filename="../src/clone.cpp" line="2023"/>
+        <location filename="../src/clone.cpp" line="796"/>
+        <location filename="../src/clone.cpp" line="2070"/>
+        <location filename="../src/clone.cpp" line="2083"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>はい</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="743"/>
-        <location filename="../src/clone.cpp" line="2009"/>
-        <location filename="../src/clone.cpp" line="2022"/>
+        <location filename="../src/clone.cpp" line="797"/>
+        <location filename="../src/clone.cpp" line="2069"/>
+        <location filename="../src/clone.cpp" line="2082"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>いいえ</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="773"/>
+        <location filename="../src/clone.cpp" line="827"/>
         <source>Save Harddrive Image</source>
         <comment>Festplatten Abbild erstellen</comment>
         <translation>保存ハードドライブイメージ</translation>
     </message>
     <message>
         <location filename="../src/clone.cpp" line="126"/>
-        <location filename="../src/clone.cpp" line="759"/>
-        <location filename="../src/clone.cpp" line="778"/>
-        <location filename="../src/clone.cpp" line="800"/>
+        <location filename="../src/clone.cpp" line="813"/>
+        <location filename="../src/clone.cpp" line="832"/>
+        <location filename="../src/clone.cpp" line="854"/>
         <source>Exist harddrive</source>
         <comment>Existierende Festplatte</comment>
         <translation>ハード ドライブが存在します</translation>
@@ -209,29 +211,29 @@
         <translation>バックアップはユーザーによって中止されました</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="401"/>
+        <location filename="../src/clone.cpp" line="428"/>
         <source>already restored</source>
         <comment>bereits zurückgeschrieben</comment>
         <translation>すでに復元済み</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="434"/>
-        <location filename="../src/clone.cpp" line="703"/>
+        <location filename="../src/clone.cpp" line="461"/>
+        <location filename="../src/clone.cpp" line="757"/>
         <source> Do you want to continue restore?</source>
         <comment> überein. Wollen Sie trotzdem die Wiederherstellung durchführen?</comment>
         <translation>復元を続行しますか?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="465"/>
+        <location filename="../src/clone.cpp" line="492"/>
         <source>The write back was aborted by the user.
 </source>
         <comment>Das Zurückschreiben wurde vom Benutzer abgebrochen
 </comment>
-        <translation>The restore was canceled by user
+        <translation>書き込みの復元処理がユーザーによって中止されました。
 </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="591"/>
+        <location filename="../src/clone.cpp" line="620"/>
         <source>There is a root or home partition on the hard disk. Do you want to continue?</source>
         <comment>Auf der Festplatte ist eine root- oder home Partition. Wollen Sie fortfahren?
 </comment>
@@ -239,279 +241,293 @@
     </message>
     <message>
         <location filename="../src/clone.cpp" line="362"/>
-        <location filename="../src/clone.cpp" line="616"/>
+        <location filename="../src/clone.cpp" line="645"/>
         <source>There is not enough space on the hard disk for the backup. The backup is canceled.</source>
         <comment>Auf der Festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.
 </comment>
         <translation>ハードドライブにバックアップ用の十分なスペースがありません。バックアップはキャンセルされます。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="702"/>
+        <location filename="../src/clone.cpp" line="379"/>
+        <location filename="../src/clone.cpp" line="662"/>
+        <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >USBハードディスク／USBメモリ </translation>
+    </message>
+    <message>
+        <location filename="../src/clone.cpp" line="380"/>
+        <location filename="../src/clone.cpp" line="663"/>
+        <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation >  利用できません。新しいバックアップディレクトリを選択する必要があります。</translation>
+    </message>
+    <message>
+        <location filename="../src/clone.cpp" line="756"/>
         <source>The disk to be recovered </source>
         <comment>Die wiederherzustellende Festplatte </comment>
         <translation>復元するディスク</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="703"/>
+        <location filename="../src/clone.cpp" line="757"/>
         <source> does not coincide with the saved </source>
         <comment> stimmt nicht mit der gesicherten </comment>
         <translation>保存したものと一致しません</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="794"/>
+        <location filename="../src/clone.cpp" line="848"/>
         <source>Write hard disk image back</source>
         <comment>Festplatten Abbild zurückschreiben</comment>
         <translation>ハードドライブイメージを復元</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="818"/>
+        <location filename="../src/clone.cpp" line="872"/>
         <source>Save Partition Image</source>
         <comment>Image einer Partition erstellen</comment>
         <translation>パーティション イメージの保存</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="820"/>
+        <location filename="../src/clone.cpp" line="874"/>
         <source>Save Partition Image</source>
         <comment>Partition Abbild erstellen</comment>
         <translation>パーティション イメージの保存</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="834"/>
+        <location filename="../src/clone.cpp" line="888"/>
         <source>Writing back the image of a partition</source>
         <comment>Image einer Partition zurückschreiben</comment>
         <translation>パーティションのイメージを書き戻しています</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="836"/>
+        <location filename="../src/clone.cpp" line="890"/>
         <source>Writing back the image of a partition</source>
         <comment>Partition Abbild zurückschreiben</comment>
         <translation>パーティションのイメージを書き戻しています</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="927"/>
+        <location filename="../src/clone.cpp" line="981"/>
         <source>You have selected a directory. You must select a gz.fsa file.
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen eine gz.fsa Datei auswählen
 </comment>
-        <translation>You have selected a folder. You must select a gz.fsa file.
+        <translation>ディレクトリが選択されました。gz.fsa ファイルを選択する必要があります。
 </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1121"/>
+        <location filename="../src/clone.cpp" line="1175"/>
         <source>The cloning of the hard disk was successful.</source>
         <comment>Das Klonen der Festplatte war erfolgreich.
 </comment>
         <translation>ハードドライブのクローンに成功した。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1126"/>
+        <location filename="../src/clone.cpp" line="1180"/>
         <source>The backup of the hard disk image was successful.</source>
         <comment>Das Sichern des Abbildes der Festplatte war erfolgreich.</comment>
         <translation>ハード ディスク イメージのバックアップは成功しました。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1131"/>
+        <location filename="../src/clone.cpp" line="1185"/>
         <source>The backup of the image of the partition was successful.</source>
         <comment>Die Sichern des Abbildes der Partition war erfolgreich.</comment>
         <translation>パーティションのイメージのバックアップは成功しました。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1145"/>
+        <location filename="../src/clone.cpp" line="1199"/>
         <source>The backup of the hard disk image was not successful.</source>
         <comment>Die Sichern des Abbildes der Festplatte war nicht erfolgreich.</comment>
         <translation>ハード ディスク イメージのバックアップは成功しませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1152"/>
+        <location filename="../src/clone.cpp" line="1206"/>
         <source>Saving the image of the partition was not successful.</source>
         <comment>Die Sichern des Abbildes der Partition war nicht erfolgreich.</comment>
         <translation>パーティションのイメージの保存は成功しませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1200"/>
+        <location filename="../src/clone.cpp" line="1254"/>
         <source>The hard disk image recovery was successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Festplatte war erfolgreich</comment>
         <translation>ハード ディスク イメージの復元は成功しました。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1286"/>
-        <location filename="../src/clone.cpp" line="1311"/>
+        <location filename="../src/clone.cpp" line="1340"/>
+        <location filename="../src/clone.cpp" line="1365"/>
         <source>Warning: This is a live backup. Do not exit the program. The system could be destroyed. Do you want to quit anyway?</source>
         <comment>Warnung: Das ist eine Live-Sicherung. Beenden Sie nicht das Programm. Das System könnte zerstört werden. Wollen Sie trotzdem beenden?</comment>
         <translation>警告 これはライブバックアップです。プログラムを終了しないでください。システムが破壊される可能性があります。とにかく終了しますか？</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1772"/>
+        <location filename="../src/clone.cpp" line="1826"/>
         <source>gzip-standard</source>
         <comment>gzip-standard</comment>
-        <translation>gzip-standard</translation>
+        <translation>gzip-標準</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1776"/>
+        <location filename="../src/clone.cpp" line="1830"/>
         <source>No compression</source>
         <comment>keine Kompressiom</comment>
         <translation>圧縮なし</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1779"/>
+        <location filename="../src/clone.cpp" line="1833"/>
         <source>Backup file name: </source>
         <comment>Sicherungsdateiname: </comment>
         <translation>バックアップ ファイル名:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1780"/>
+        <location filename="../src/clone.cpp" line="1834"/>
         <source>Partition  name: </source>
         <comment>Partitionsname: </comment>
-        <translation>Nome</translation>
+        <translation>パーティション名：</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1781"/>
+        <location filename="../src/clone.cpp" line="1835"/>
         <source>Partition type: </source>
         <comment>Partitionsart: </comment>
         <translation>パーティション タイプ:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1782"/>
+        <location filename="../src/clone.cpp" line="1836"/>
         <source>UUID: </source>
         <translation>UUID:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1782"/>
+        <location filename="../src/clone.cpp" line="1836"/>
         <source>Description: </source>
         <comment>Bezeichnung: </comment>
         <translation>説明:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1783"/>
+        <location filename="../src/clone.cpp" line="1837"/>
         <source>Partition size: </source>
         <comment>Partitionsgröße: </comment>
         <translation>サイズ</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1783"/>
-        <location filename="../src/clone.cpp" line="1784"/>
+        <location filename="../src/clone.cpp" line="1837"/>
+        <location filename="../src/clone.cpp" line="1838"/>
         <source>Assignment of the partition: </source>
         <comment>Belegung der Partition: </comment>
         <translation>パーティションの割り当て:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1784"/>
+        <location filename="../src/clone.cpp" line="1838"/>
         <source>Compression: </source>
         <comment>Kompression: </comment>
         <translation>圧縮：</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1785"/>
+        <location filename="../src/clone.cpp" line="1839"/>
         <source>Approximate image file sizes: </source>
         <comment>ungefähre Sicherungsdateigröße: </comment>
-        <translation>Immagine Dimensioni file approssimative:</translation>
+        <translation>画像ファイルのおおよそのサイズ：</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1797"/>
+        <location filename="../src/clone.cpp" line="1851"/>
         <source>Path of the backup file: </source>
         <comment>Pfad der Sicherungsdatei: </comment>
         <translation>バックアップファイルのパス:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1798"/>
+        <location filename="../src/clone.cpp" line="1852"/>
         <source>Free space on the hard disk to be backed up to: </source>
         <comment>Freier Speicherplatz auf der Festplatte auf die gesichert wird: </comment>
         <translation>バックアップ先のハードディスクの空き容量：</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1801"/>
+        <location filename="../src/clone.cpp" line="1855"/>
         <source>Other notes: </source>
         <comment>weitere Hinweise:</comment>
         <translation>詳細情報：</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1786"/>
+        <location filename="../src/clone.cpp" line="1840"/>
         <source>to be protected/secured partition: / (root system directory) </source>
         <comment>zu sichernde / gesicherte Partition: / (Wurzel-Systemverzeichnis) </comment>
-        <translation>essere protetto partizione/assicurato: / (directory di sistema root)</translation>
+        <translation>保護／セキュリティ対策の対象となるパーティション：/（システムのルートディレクトリ）</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1288"/>
-        <location filename="../src/clone.cpp" line="1313"/>
+        <location filename="../src/clone.cpp" line="1342"/>
+        <location filename="../src/clone.cpp" line="1367"/>
         <source>Do you really want to stop the backup or restore of the partition or a hard disk?</source>
         <comment>Wollen Sie wirklich die Sicherung oder Wiederherstellung der Partition oder der Festplatte beenden?</comment>
         <translation>パーティションまたはハードディスクのバックアップまたは復元を本当に停止しますか?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1791"/>
+        <location filename="../src/clone.cpp" line="1845"/>
         <source>Operating system: </source>
         <comment>Betriebsystem: </comment>
         <translation>オペレーティングシステム：</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1791"/>
+        <location filename="../src/clone.cpp" line="1845"/>
         <source>Kernel: </source>
         <translation>カーネル:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1793"/>
+        <location filename="../src/clone.cpp" line="1847"/>
         <source>to be protected/secured partition: /home</source>
         <comment>zu sichernde/gesicherte Partition: /home</comment>
         <translation>保護/セキュリティ保護対象のパーティション: /home</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1852"/>
+        <location filename="../src/clone.cpp" line="1906"/>
         <source> MB</source>
         <translation> MB</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1863"/>
+        <location filename="../src/clone.cpp" line="1917"/>
         <source> TB</source>
         <translation> TB</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1874"/>
+        <location filename="../src/clone.cpp" line="1928"/>
         <source> GB</source>
         <translation>GB</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="308"/>
+        <location filename="../src/clone.cpp" line="310"/>
         <source>There is a root or home partition. Do you want to continue?</source>
         <comment>Es ist eine root- oder home Partition vorhanden. Wollen Sie fortfahren?
 </comment>
         <translation>ルートまたはホーム パーティションがあります。続行しますか?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="537"/>
+        <location filename="../src/clone.cpp" line="564"/>
         <source>There is a root or home partition on the hard disk. Do you want to continue?</source>
         <comment>Auf der Festplatte ist eine root- oder home Partition. Wollen Sie fortfahren.
 </comment>
         <translation>ハード ディスクにルートまたはホーム パーティションがあります。続行しますか?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1138"/>
+        <location filename="../src/clone.cpp" line="1192"/>
         <source>The cloning of the hard disk was not successful.</source>
         <comment>Das Klonen der Festplatte war nicht erfolgreich.
 </comment>
-        <translation>Il clone del disco rigido non è stato correttamente.</translation>
+        <translation>ハードディスクのクローン作成は失敗しました。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="377"/>
-        <location filename="../src/clone.cpp" line="634"/>
+        <location filename="../src/clone.cpp" line="404"/>
+        <location filename="../src/clone.cpp" line="688"/>
         <source>The backup of the hard disk image was not successful.</source>
         <comment>Das Sichern des Abbildes der Festplatte war nicht erfolgreich.
 </comment>
         <translation>ハード ディスク イメージのバックアップは成功しませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1205"/>
+        <location filename="../src/clone.cpp" line="1259"/>
         <source>The recovery of the partition image was successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Partition war erfolgreich.</comment>
         <translation>パーティション イメージの復元は成功しました。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1212"/>
+        <location filename="../src/clone.cpp" line="1266"/>
         <source>Hard disk image recovery was not successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Festplatte war nicht erfolgreich.</comment>
         <translation>ハード ディスク イメージの復元は成功しませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1218"/>
+        <location filename="../src/clone.cpp" line="1272"/>
         <source>The recovery of the partition image was not successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Partition war nicht erfolgreich.</comment>
         <translation>パーティション イメージの復元は成功しませんでした。</translation>
@@ -598,19 +614,19 @@ backup. key:</translation>
         <location filename="../src/dir.cpp" line="164"/>
         <source>Backup directory</source>
         <comment>Verzeichnis sichern</comment>
-        <translation>salvare direttorio</translation>
+        <translation>バックアップディレクトリ</translation>
     </message>
     <message>
         <location filename="../src/dir.cpp" line="165"/>
         <source>Directory to backup</source>
         <comment>zu sicherndes Verzeichnis</comment>
-        <translation>a Directory salvato</translation>
+        <translation>バックアップ先のディレクトリ</translation>
     </message>
     <message>
         <location filename="../src/dir.cpp" line="166"/>
         <source>Location (path) of the backup</source>
         <comment>Ort (Pfad) der Sicherung</comment>
-        <translation>Posizione (percorso) della riserva:</translation>
+        <translation>バックアップの保存場所（パス）</translation>
     </message>
     <message>
         <location filename="../src/dir.cpp" line="177"/>
@@ -625,7 +641,7 @@ backup. key:</translation>
         <location filename="../src/dir.cpp" line="178"/>
         <source>Write directory back</source>
         <comment>Verzeichnis zurückschreiben</comment>
-        <translation>Ripristinare direttorio</translation>
+        <translation>ディレクトリを元に戻す</translation>
     </message>
     <message>
         <location filename="../src/dir.cpp" line="179"/>
@@ -640,45 +656,46 @@ backup. key:</translation>
         <translation>場所（パス）を復元する</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="244"/>
-        <location filename="../src/dir.cpp" line="250"/>
-        <location filename="../src/dir.cpp" line="256"/>
-        <location filename="../src/dir.cpp" line="262"/>
-        <location filename="../src/dir.cpp" line="302"/>
-        <location filename="../src/dir.cpp" line="318"/>
-        <location filename="../src/dir.cpp" line="341"/>
+        <location filename="../src/dir.cpp" line="245"/>
+        <location filename="../src/dir.cpp" line="251"/>
+        <location filename="../src/dir.cpp" line="257"/>
+        <location filename="../src/dir.cpp" line="263"/>
+        <location filename="../src/dir.cpp" line="303"/>
+        <location filename="../src/dir.cpp" line="319"/>
+        <location filename="../src/dir.cpp" line="342"/>
         <location filename="../src/dir.cpp" line="363"/>
-        <location filename="../src/dir.cpp" line="370"/>
-        <location filename="../src/dir.cpp" line="376"/>
-        <location filename="../src/dir.cpp" line="382"/>
         <location filename="../src/dir.cpp" line="389"/>
-        <location filename="../src/dir.cpp" line="403"/>
-        <location filename="../src/dir.cpp" line="414"/>
-        <location filename="../src/dir.cpp" line="421"/>
-        <location filename="../src/dir.cpp" line="541"/>
-        <location filename="../src/dir.cpp" line="546"/>
-        <location filename="../src/dir.cpp" line="560"/>
-        <location filename="../src/dir.cpp" line="599"/>
-        <location filename="../src/dir.cpp" line="603"/>
-        <location filename="../src/dir.cpp" line="616"/>
-        <location filename="../src/dir.cpp" line="622"/>
-        <location filename="../src/dir.cpp" line="628"/>
-        <location filename="../src/dir.cpp" line="632"/>
-        <location filename="../src/dir.cpp" line="636"/>
-        <location filename="../src/dir.cpp" line="802"/>
+        <location filename="../src/dir.cpp" line="396"/>
+        <location filename="../src/dir.cpp" line="402"/>
+        <location filename="../src/dir.cpp" line="408"/>
+        <location filename="../src/dir.cpp" line="415"/>
+        <location filename="../src/dir.cpp" line="429"/>
+        <location filename="../src/dir.cpp" line="440"/>
+        <location filename="../src/dir.cpp" line="447"/>
+        <location filename="../src/dir.cpp" line="567"/>
+        <location filename="../src/dir.cpp" line="572"/>
+        <location filename="../src/dir.cpp" line="586"/>
+        <location filename="../src/dir.cpp" line="625"/>
+        <location filename="../src/dir.cpp" line="629"/>
+        <location filename="../src/dir.cpp" line="642"/>
+        <location filename="../src/dir.cpp" line="648"/>
+        <location filename="../src/dir.cpp" line="654"/>
+        <location filename="../src/dir.cpp" line="658"/>
+        <location filename="../src/dir.cpp" line="662"/>
+        <location filename="../src/dir.cpp" line="828"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>ノート</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="619"/>
+        <location filename="../src/dir.cpp" line="645"/>
         <source> links were not correctly restored. The restoring of the lists was only partially successful</source>
         <comment> Links wurden nicht korrekt wiederhergestellt. Die Wiederherstellung der Verzeichnisse war nur teilweise erfolgreich
 </comment>
         <translation>リンクは正しく復元されませんでした。リストの復元は部分的にしか成功しませんでした</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="245"/>
+        <location filename="../src/dir.cpp" line="246"/>
         <source>No encryption key was specified.
 </source>
         <comment>Es wurde kein Schlüssel für die Verschlüsselung angegeben.
@@ -687,7 +704,7 @@ backup. key:</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="251"/>
+        <location filename="../src/dir.cpp" line="252"/>
         <source>Please select the directory in which the directory or file to be backed up is to be written.
 </source>
         <comment>Bitte wählen Sie das Verzeichnis aus, in das das zu sichernde Verzeichnis bzw die zu sichernde Datei geschrieben werden soll.
@@ -695,16 +712,16 @@ backup. key:</translation>
         <translation>バックアップするディレクトリまたはファイルを書き込むディレクトリを選択してください。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="257"/>
+        <location filename="../src/dir.cpp" line="258"/>
         <source>Please select the directory or file to be backed up.
 </source>
         <comment>Bitte wählen Sie das zu sichernde Verzeichnis bzw. die zu sichernde Datei aus.
 </comment>
-        <translation>Please select the to be directory or file to be saved.
+        <translation>バックアップするディレクトリまたはファイルを選択してください。
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="263"/>
+        <location filename="../src/dir.cpp" line="264"/>
         <source>You have selected a file. You must select a directory
 </source>
         <comment>Sie haben eine Datei ausgewählt. Sie müssen ein Verzeichnis auswählen
@@ -712,8 +729,8 @@ backup. key:</translation>
         <translation>ファイルを選択しました。ディレクトリを選択してください</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="303"/>
-        <location filename="../src/dir.cpp" line="415"/>
+        <location filename="../src/dir.cpp" line="304"/>
+        <location filename="../src/dir.cpp" line="441"/>
         <source>The key length must be between 6 and 64 characters
 </source>
         <comment>Die Schlüssellänge muss zwischen 6 und 64 Zeichen sein
@@ -721,21 +738,21 @@ backup. key:</translation>
         <translation>キーの長さは 6 文字から 64 文字までです</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="309"/>
-        <location filename="../src/dir.cpp" line="312"/>
+        <location filename="../src/dir.cpp" line="310"/>
+        <location filename="../src/dir.cpp" line="313"/>
         <source>Enter password again</source>
         <comment>Passwort nochmals eingeben</comment>
         <translation>パスワードをもう一度入力してください</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="310"/>
-        <location filename="../src/dir.cpp" line="313"/>
+        <location filename="../src/dir.cpp" line="311"/>
+        <location filename="../src/dir.cpp" line="314"/>
         <source>Password:</source>
         <comment>Passwort</comment>
         <translation>パスワード</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="319"/>
+        <location filename="../src/dir.cpp" line="320"/>
         <source>The passwords do not match.
 </source>
         <comment>Die Passwörter stimmen nicht überein.
@@ -743,13 +760,13 @@ backup. key:</translation>
         <translation>パスワードが一致しません。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="342"/>
+        <location filename="../src/dir.cpp" line="343"/>
         <source>The partition file </source>
         <comment>Die Partitionsdatei </comment>
         <translation>パーティションファイル</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="343"/>
+        <location filename="../src/dir.cpp" line="344"/>
         <source>already exists. The backup is not performed
 </source>
         <comment> ist bereits vorhanden. Die Sicherung wird nicht durchgeführt
@@ -757,7 +774,7 @@ backup. key:</translation>
         <translation>すでに存在します。バックアップは実行されません</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="364"/>
+        <location filename="../src/dir.cpp" line="390"/>
         <source>No decryption key was specified..
 </source>
         <comment>Es wurde kein Schlüssel für die Entschlüsselung angegeben.
@@ -765,23 +782,35 @@ backup. key:</translation>
         <translation>復号化キーが指定されていません。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="494"/>
-        <location filename="../src/dir.cpp" line="784"/>
+        <location filename="../src/dir.cpp" line="520"/>
+        <location filename="../src/dir.cpp" line="810"/>
         <source>Do you really want to finish the backup or restore of the directory?</source>
         <comment>Wollen Sie wirklich die Sicherung oder Wiederherstellung des Verzeichmisses beenden?</comment>
         <translation>本当にディレクトリのバックアップや復元を終了しますか？</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="371"/>
+        <location filename="../src/dir.cpp" line="397"/>
         <source>Please select the directory in which the saved directory is to be written back.
 </source>
         <comment>Bitte wählen Sie das Verzeichnis aus, in das das das gesicherte Verzeichnis zurück geschrieben werden soll.
 </comment>
-        <translation>Select the directory in which the saved image will be recovered.
+        <translation>保存先のディレクトリを指定してください。
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="377"/>
+        <location filename="../src/dir.cpp" line="364"/>
+        <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >USBハードディスク／USBメモリ </translation>
+    </message>
+    <message>
+        <location filename="../src/dir.cpp" line="365"/>
+        <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation >  利用できません。新しいバックアップディレクトリを選択する必要があります。</translation>
+    </message>
+    <message>
+        <location filename="../src/dir.cpp" line="403"/>
         <source>Please select the existing backup file.
 </source>
         <comment>Bitte wählen Sie die vorhandene Sicherungsdatei aus.
@@ -789,16 +818,16 @@ backup. key:</translation>
         <translation>既存のバックアップ ファイルを選択してください。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="383"/>
+        <location filename="../src/dir.cpp" line="409"/>
         <source>You have selected a directory. You must select a backup file with the file extension .fsa.
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen eine Sicherungsdatei mit der Dateiendung .fsa auswählen
 </comment>
-        <translation>You have selected a directory. You need a backup file with the extension .fsa select
+        <translation>ディレクトリを選択しました。ファイル拡張子が .fsa のバックアップファイルを選択する必要があります。
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="390"/>
+        <location filename="../src/dir.cpp" line="416"/>
         <source>You have selected an incorrect recovery file.
 The file extension must be .fsa.
 </source>
@@ -808,21 +837,21 @@ Die Dateiendung muss .fsa sein</comment>
 ファイル拡張子は .fsa である必要があります。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="404"/>
+        <location filename="../src/dir.cpp" line="430"/>
         <source>The partition is encrypted. Please enter the key</source>
         <comment>Die Partition ist verschlüsselt. Bitte geben Sie den Schlüssel ein
 </comment>
-        <translation>La partizione è crittografato. Si prega di inserire la chiave</translation>
+        <translation>パーティションは暗号化されています。キーを入力してください</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="421"/>
+        <location filename="../src/dir.cpp" line="447"/>
         <source>You have entered an incorrect password.</source>
         <comment>Sie haben ein falsches Passwort eingegeben. 
 </comment>
         <translation>あなたが間違ったパスワードを入力しました。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="541"/>
+        <location filename="../src/dir.cpp" line="567"/>
         <source>The backup of the directory was successful.
 </source>
         <comment>Die Sicherung des Verzeichnisses war erfolgreich.
@@ -830,32 +859,32 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>ディレクトリのバックアップは成功しました。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="568"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> files, </source>
         <comment> Dateien, </comment>
         <translation>ファイル</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
+        <location filename="../src/dir.cpp" line="568"/>
         <source>  directories, </source>
         <comment> Verzeichnisse, </comment>
         <translation> ディレクトリ, </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
+        <location filename="../src/dir.cpp" line="568"/>
         <source>  links and </source>
         <comment> Links und </comment>
-        <translation>  link e</translation>
+        <translation>  リンクと </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
+        <location filename="../src/dir.cpp" line="568"/>
         <source> specials have been backed up.</source>
         <comment> spezielle Daten wurden gesichert.</comment>
-        <translation>dati specifico è stato eseguito il backup.</translation>
+        <translation>スペシャルが蓄積されています。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="547"/>
+        <location filename="../src/dir.cpp" line="573"/>
         <source>The backup of the folder was aborted by the user!
 </source>
         <comment>Die Sicherung des Verzeichnisses wurde vom Benutzer abgebrochen!
@@ -863,29 +892,29 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>フォルダのバックアップはユーザーによって中止されました!</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="561"/>
+        <location filename="../src/dir.cpp" line="587"/>
         <source> Files, </source>
         <comment> Dateien, </comment>
         <translation>ファイル、</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="562"/>
-        <location filename="../src/dir.cpp" line="618"/>
+        <location filename="../src/dir.cpp" line="588"/>
+        <location filename="../src/dir.cpp" line="644"/>
         <source> directories, and </source>
         <comment> Verzeichnisse und </comment>
         <translation> directory, e</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="563"/>
+        <location filename="../src/dir.cpp" line="589"/>
         <source> Links were not saved correctly. The backup of the directories was only partially successful.
 </source>
         <comment> Links wurden nicht korrekt gesichert. Die Sicherung der Verzeichnisse war nur teilweise erfolgreich
 </comment>
-        <translation> Links were not backed properly. The backup of the directories was only partially successful
+        <translation> リンクが正しく保存されませんでした。ディレクトリのバックアップは一部のみ成功しました。
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="599"/>
+        <location filename="../src/dir.cpp" line="625"/>
         <source>The restoring of the directory was successful.
 </source>
         <comment>Die Wiederherstellung des Verzeichnisses war erfolgreich.
@@ -893,25 +922,25 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>ディレクトリの復元は成功しました。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> directories, </source>
         <comment> Verzeichnisse, </comment>
         <translation> ディレクトリ, </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> links and </source>
         <comment> Links und </comment>
-        <translation>  link e</translation>
+        <translation>  リンクと </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> special data has been restored.</source>
         <comment> spezielle Daten wurden wieder hergestellt.</comment>
-        <translation>dati specifici è stato restaurato</translation>
+        <translation>特別なデータが復元されました。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="604"/>
+        <location filename="../src/dir.cpp" line="630"/>
         <source>The restore of the folder was break by user!
 </source>
         <comment>Die Wiederherstellung des Verzeichnisses wurde vom Benutzer abgebrochen!
@@ -919,13 +948,13 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>フォルダの復元はユーザーによって中断されました!</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="617"/>
+        <location filename="../src/dir.cpp" line="643"/>
         <source> files,</source>
         <comment> Dateien, </comment>
         <translation>ファイル</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="622"/>
+        <location filename="../src/dir.cpp" line="648"/>
         <source>You have entered an incorrect password.
 </source>
         <comment>Sie haben ein falsches Passwort eingegeben.
@@ -933,7 +962,7 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>間違ったパスワードを入力しました。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="629"/>
+        <location filename="../src/dir.cpp" line="655"/>
         <source>You have tried to restore a directory. The selected file can only restore partitions.
 </source>
         <comment>Sie haben versucht ein Verzeichnis wiederherzustellen. Die gewählte Datei kann nur Partitionen wiederherstellen.
@@ -941,27 +970,27 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>ディレクトリを復元しようとしました。 選択したファイルはパーティションのみを復元できます。</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="632"/>
+        <location filename="../src/dir.cpp" line="658"/>
         <source>Error in fsarchiver. The directory can not be restored!</source>
         <comment>Fehler in fsarchiver. Das Verzeichnis kann nicht wiederhergestellt werden!!
 </comment>
-        <translation>Errore in FSArchiver. La directory non può essere ripristinato!</translation>
+        <translation>fsarchiver でエラーが発生しました。ディレクトリを復元できません！</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="636"/>
+        <location filename="../src/dir.cpp" line="662"/>
         <source>Error! The directory was only partially restored.</source>
         <comment>Fehler! Das Verzeichnis wurde nur teilweise wiederhergestellt. 
 </comment>
         <translation>エラー！フォルダーの復元は部分的にしか成功しました！</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="803"/>
+        <location filename="../src/dir.cpp" line="829"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>はい</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="804"/>
+        <location filename="../src/dir.cpp" line="830"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>いいえ</translation>
@@ -970,65 +999,66 @@ Die Dateiendung muss .fsa sein</comment>
 <context>
     <name>DialogMBR</name>
     <message>
-        <location filename="../src/mbr.cpp" line="53"/>
+        <location filename="../src/mbr.cpp" line="54"/>
         <source>MBR/GPT save</source>
         <comment>MBR/GPT sichern</comment>
-        <translation>Salva MBR/GPT</translation>
+        <translation>MBR/GPTの保存</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="58"/>
+        <location filename="../src/mbr.cpp" line="59"/>
         <source>MBR/GPT restore</source>
         <comment>MBR/GPT zurückschreiben</comment>
-        <translation>Ripristinare MBR/GPT</translation>
+        <translation>MBR/GPTの復元</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="161"/>
-        <location filename="../src/mbr.cpp" line="167"/>
-        <location filename="../src/mbr.cpp" line="194"/>
-        <location filename="../src/mbr.cpp" line="196"/>
-        <location filename="../src/mbr.cpp" line="198"/>
-        <location filename="../src/mbr.cpp" line="200"/>
-        <location filename="../src/mbr.cpp" line="220"/>
-        <location filename="../src/mbr.cpp" line="222"/>
-        <location filename="../src/mbr.cpp" line="244"/>
-        <location filename="../src/mbr.cpp" line="246"/>
-        <location filename="../src/mbr.cpp" line="261"/>
-        <location filename="../src/mbr.cpp" line="263"/>
-        <location filename="../src/mbr.cpp" line="271"/>
-        <location filename="../src/mbr.cpp" line="273"/>
+        <location filename="../src/mbr.cpp" line="166"/>
+        <location filename="../src/mbr.cpp" line="172"/>
+        <location filename="../src/mbr.cpp" line="199"/>
+        <location filename="../src/mbr.cpp" line="225"/>
+        <location filename="../src/mbr.cpp" line="227"/>
+        <location filename="../src/mbr.cpp" line="236"/>
+        <location filename="../src/mbr.cpp" line="238"/>
+        <location filename="../src/mbr.cpp" line="258"/>
+        <location filename="../src/mbr.cpp" line="260"/>
+        <location filename="../src/mbr.cpp" line="282"/>
+        <location filename="../src/mbr.cpp" line="284"/>
+        <location filename="../src/mbr.cpp" line="299"/>
         <location filename="../src/mbr.cpp" line="301"/>
-        <location filename="../src/mbr.cpp" line="303"/>
-        <location filename="../src/mbr.cpp" line="334"/>
-        <location filename="../src/mbr.cpp" line="360"/>
-        <location filename="../src/mbr.cpp" line="413"/>
-        <location filename="../src/mbr.cpp" line="419"/>
-        <location filename="../src/mbr.cpp" line="425"/>
-        <location filename="../src/mbr.cpp" line="431"/>
-        <location filename="../src/mbr.cpp" line="464"/>
+        <location filename="../src/mbr.cpp" line="309"/>
+        <location filename="../src/mbr.cpp" line="311"/>
+        <location filename="../src/mbr.cpp" line="339"/>
+        <location filename="../src/mbr.cpp" line="341"/>
+        <location filename="../src/mbr.cpp" line="404"/>
+        <location filename="../src/mbr.cpp" line="430"/>
+        <location filename="../src/mbr.cpp" line="483"/>
+        <location filename="../src/mbr.cpp" line="489"/>
+        <location filename="../src/mbr.cpp" line="495"/>
+        <location filename="../src/mbr.cpp" line="501"/>
+        <location filename="../src/mbr.cpp" line="534"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>ノート</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="162"/>
+        <location filename="../src/mbr.cpp" line="167"/>
         <source>You must select an MBR backup file.
 </source>
         <comment>Sie müssen eine MBR Sicherungsdatei auswählen.
 </comment>
-        <translation>You must choose the MBR file
+        <translation>MBRのバックアップファイルを選択する必要があります。
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="168"/>
+        <location filename="../src/mbr.cpp" line="173"/>
         <source>You must select a GPT backup file.
 </source>
         <comment>Sie müssen eine GPT Sicherungsdatei auswählen.
 </comment>
-        <translation>You must choose the GPT file
+        <translation>GPTバックアップファイルを選択する必要があります。
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="194"/>
+        <location filename="../src/mbr.cpp" line="225"/>
         <source>The MBR was successfully saved.
 </source>
         <comment>MBR wurde erfolgreich gesichert.
@@ -1036,7 +1066,7 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>MBR は正常に保存されました。</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="198"/>
+        <location filename="../src/mbr.cpp" line="236"/>
         <source>GPT was successfully saved.
 </source>
         <comment>GPT wurde erfolgreich gesichert.
@@ -1044,7 +1074,7 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>GPT は正常に保存されました。</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="196"/>
+        <location filename="../src/mbr.cpp" line="227"/>
         <source>The MBR was not saved. If the backup path 
 </source>
         <comment>MBR wurde nicht gesichert.
@@ -1053,6 +1083,18 @@ Die Dateiendung muss .fsa sein</comment>
     </message>
     <message>
         <location filename="../src/mbr.cpp" line="200"/>
+        <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >USBハードディスク／USBメモリ </translation>
+    </message>
+    <message>
+        <location filename="../src/mbr.cpp" line="201"/>
+        <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation >  利用できません。新しいバックアップディレクトリを選択する必要があります。</translation>
+    </message>
+    <message>
+        <location filename="../src/mbr.cpp" line="238"/>
         <source>GPT was not saved. If the backup path 
 </source>
         <comment>GPT wurde nicht gesichert.
@@ -1060,25 +1102,25 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>GPT は保存されませんでした。 バックアップ パスの場合</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="210"/>
+        <location filename="../src/mbr.cpp" line="248"/>
         <source>Caution: Do you really want to write back the GUID partition table?
 </source>
         <comment>Vorsicht: Wollen Sie wirklich die GUID Partitionstabelle zurückschreiben?
 </comment>
-        <translation>Caution: If you really want to to write back the GUID partition table?
+        <translation>Caution: 注意：GUIDパーティションテーブルを本当に上書きしてもよろしいですか？
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="220"/>
+        <location filename="../src/mbr.cpp" line="258"/>
         <source>The GUID partition table was successfully restored.
 </source>
         <comment>Die GUID Partitionstabelle wurde erfolgreich wieder hergestellt.
 </comment>
-        <translation>The GUID partition table is successful return.
+        <translation>注意：GUIDパーティションテーブルを本当に上書きしてもよろしいですか？
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="222"/>
+        <location filename="../src/mbr.cpp" line="260"/>
         <source>The GUID partition table was not restored.
 </source>
         <comment>Die GUID Partitionstabelle wurde nicht wieder hergestellt.
@@ -1086,25 +1128,25 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>GUID パーティション テーブルは復元されませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="234"/>
+        <location filename="../src/mbr.cpp" line="272"/>
         <source>Caution: Do you really want to write the MBR back completely or partially?
 </source>
         <comment>Vorsicht: Wollen Sie wirklich den MBR komplett beziehungsweise teilweise zurückschreiben?
 </comment>
-        <translation>Caution: If you really want to to write back the MBR completely or partially?
+        <translation>注意：MBRを完全に、あるいは部分的に書き戻してもよろしいですか？
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="244"/>
+        <location filename="../src/mbr.cpp" line="282"/>
         <source>The bootloader area was successfully restored.
 </source>
         <comment>Der Bootloaderbereich wurde erfolgreich wieder hergestellt.
 </comment>
-        <translation>The Boot Loader section is successful return.
+        <translation>ブートローダー領域の復元は正常に完了しました。
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="246"/>
+        <location filename="../src/mbr.cpp" line="284"/>
         <source>The boot loader area was not restored.
 </source>
         <comment>Der Bootloaderbereich wurde nicht wieder hergestellt.
@@ -1112,14 +1154,14 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>ブートローダー領域は復元されませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="261"/>
+        <location filename="../src/mbr.cpp" line="299"/>
         <source>The partition table was successfully restored.</source>
         <comment>Die Partitionstabelle wurde erfolgreich wieder hergestellt.
 </comment>
         <translation>パーティションテーブルは正常に復元されました</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="263"/>
+        <location filename="../src/mbr.cpp" line="301"/>
         <source>The partition table was not restored.
 </source>
         <comment>Die Partitionstabelle wurde nicht wieder hergestellt.
@@ -1127,7 +1169,7 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>パーティション テーブルは復元されませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="271"/>
+        <location filename="../src/mbr.cpp" line="309"/>
         <source>The MBR was successfully restored.
 </source>
         <comment>Der MBR wurde erfolgreich wieder hergestellt.
@@ -1136,7 +1178,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="273"/>
+        <location filename="../src/mbr.cpp" line="311"/>
         <source>The MBR is not restored.
 </source>
         <comment>Der MBR wurde nicht wieder hergestellt.
@@ -1144,16 +1186,16 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>MBR は復元されません。</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="284"/>
+        <location filename="../src/mbr.cpp" line="322"/>
         <source>Caution: Do you really want to write back the hidden area?
 </source>
         <comment>Vorsicht: Wollen Sie wirklich den verborgenen Bereich zurückschreiben? 
 </comment>
-        <translation>Caution: If you really want to to write back the secret field?
+        <translation>注意：非表示領域を本当に上書きしてもよろしいですか？
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="301"/>
+        <location filename="../src/mbr.cpp" line="339"/>
         <source>The hidden area was successfully restored.
 </source>
         <comment>Der verborgene Bereich wurde erfolgreich wieder hergestellt.
@@ -1162,7 +1204,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="303"/>
+        <location filename="../src/mbr.cpp" line="341"/>
         <source>The hidden area was not restored.
 </source>
         <comment>Der verborgene Bereich wurde nicht wieder hergestellt.
@@ -1170,37 +1212,37 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>隠し領域は復元されませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="334"/>
+        <location filename="../src/mbr.cpp" line="404"/>
         <source>Error. The partition table cannot be read. The partition table cannot be read out. The program is aborted.</source>
         <comment>Fehler. Die Partitionstabelle kann nicht ausgelesen werden. Das Programm wird abgebrochen.
 </comment>
         <translation>エラー。パーティション テーブルを読み取れません。パーティション テーブルを読み取れません。プログラムは中止されました。</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="360"/>
+        <location filename="../src/mbr.cpp" line="430"/>
         <source>The end of hidden area of the 1st Partition could not be read. Only 512 bytes are saved.</source>
         <comment>Das Ende des verborgenen Bereiches der 1. Partition konnte nicht ausgelesen werden. Es werden nur 512 Bytes gesichert.
 </comment>
-        <translation>La fine della zona nascosta della prima partizione non potrebbe essere letta. Solo 512 byte vengono salvate.</translation>
+        <translation>第1パーティションの隠し領域の末尾を読み取ることができませんでした。保存されているのは512バイトのみです。</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="414"/>
+        <location filename="../src/mbr.cpp" line="484"/>
         <source>You must select a directory</source>
         <comment>Sie müssen ein Verzeichnis auswählen
 </comment>
         <translation>ディレクトリを選択する必要があります</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="420"/>
+        <location filename="../src/mbr.cpp" line="490"/>
         <source>You have selected a file. You must select a directory.
 </source>
         <comment>Sie haben eine Datei ausgewählt. Sie müssen ein Verzeichnis auswählen
 </comment>
-        <translation>You have selected a file. You must select a directory
+        <translation>ファイルが選択されています。ディレクトリを選択する必要があります。
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="426"/>
+        <location filename="../src/mbr.cpp" line="496"/>
         <source>You must choose the MBR/GPT file
 </source>
         <comment>Sie müssen die MBR/GPT Sicherungsdatei auswählen.
@@ -1208,64 +1250,64 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>MBR/GPT ファイルを選択する必要があります</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="432"/>
+        <location filename="../src/mbr.cpp" line="502"/>
         <source>You have selected a directory. You must select an MBR/GPT backup file.
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen die MBR/GPT Sicherungsdatei auswählen
 </comment>
-        <translation>You have selected a directory. You must select the MBR/GPT backup file
+        <translation>ディレクトリを選択しました。MBR/GPTバックアップファイルを選択する必要があります。
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="450"/>
+        <location filename="../src/mbr.cpp" line="520"/>
         <source> bytes. Do you want to continue?</source>
         <comment> Byte. Wollen Sie fortfahren?</comment>
         <translation>バイトです。続行しますか?</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="441"/>
+        <location filename="../src/mbr.cpp" line="511"/>
         <source>, but the backed up hard drive is </source>
         <comment>,  die gesicherte Festplatte ist aber </comment>
-        <translation>, Il disco rigido salvato è</translation>
+        <translation>、しかしバックアップされたハードドライブは</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="441"/>
+        <location filename="../src/mbr.cpp" line="511"/>
         <source> Do you want to continue?</source>
         <comment> Wollen Sie fortfahren?</comment>
-        <translation>Sei sicuro?</translation>
+        <translation>続行しますか？</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="441"/>
+        <location filename="../src/mbr.cpp" line="511"/>
         <source>You may have selected the wrong hard disk. The hard disk to be restored is </source>
         <comment>Sie haben eventuell eine falsche Festplatte ausgewählt. Die wiederherzustellende Festplatte ist </comment>
         <translation>間違ったハードディスクを選択した可能性があります。復元するハードディスクは</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="449"/>
+        <location filename="../src/mbr.cpp" line="519"/>
         <source>You may have selected an incorrect file. The hidden area to be restored has a size of </source>
         <comment>Sie haben eventuell eine falsche Datei ausgewählt. Der wiederherzustellende verborgene Bereich hat eine Größe von</comment>
-        <translation>Si può avere un file sbagliato selezionato. Ripristinare il campo nascosto ha una dimensione di</translation>
+        <translation>間違ったファイルを選択した可能性があります。復元対象の非表示領域のサイズは</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="450"/>
+        <location filename="../src/mbr.cpp" line="520"/>
         <source> bytes. The hidden area of the disk </source>
         <comment> Byte. Der verborgene Bereich von der Festplatte </comment>
         <translation>バイト数です。ディスクの隠された領域</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="450"/>
+        <location filename="../src/mbr.cpp" line="520"/>
         <source> has a size of </source>
         <comment> hat eine Größe von </comment>
         <translation> のサイズを有する</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="465"/>
+        <location filename="../src/mbr.cpp" line="535"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>はい</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="466"/>
+        <location filename="../src/mbr.cpp" line="536"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>いいえ</translation>
@@ -1580,13 +1622,13 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>zstd</translation>
     </message>
     <message>
-        <location filename="../src/setting.cpp" line="184"/>
+        <location filename="../src/setting.cpp" line="195"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>ノート</translation>
     </message>
     <message>
-        <location filename="../src/setting.cpp" line="185"/>
+        <location filename="../src/setting.cpp" line="196"/>
         <source>The settings have been saved. If the language setting is changed, the program must be restarted.</source>
         <comment>Die Einstellungen wurden gespeichert. Bei geänderter Spracheinstellung muss das Programm neu gestartet werden.
 </comment>
@@ -1617,19 +1659,9 @@ Die Dateiendung muss .fsa sein</comment>
         <location filename="../src/ui/filedialog.ui" line="52"/>
         <source>Save partition</source>
         <extracomment>Partition sichern</extracomment>
-        <translation>Back partition</translation>
+        <translation>パーティションを保存</translation>
     </message>
-    <message>
-        <location filename="../src/ui/filedialog.ui" line="80"/>
-        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
-    </message>
-    <message>
+   <message>
         <location filename="../src/filedialog.cpp" line="43"/>
         <source>Partition restore</source>
         <comment>Partition zurückschreiben</comment>
@@ -1651,7 +1683,7 @@ p, li { white-space: pre-wrap; }
         <location filename="../src/filedialog.cpp" line="82"/>
         <source>Save partition</source>
         <comment>Partition sichern</comment>
-        <translation>salvare partizione</translation>
+        <translation>パーティションを保存</translation>
     </message>
     <message>
         <location filename="../src/filedialog.cpp" line="98"/>
@@ -1665,74 +1697,74 @@ p, li { white-space: pre-wrap; }
 </source>
         <comment>Die Hinweise zur Partition wurden nicht in eine Datei geschrieben.
 </comment>
-        <translation>Instructions for partition were not recorded written to the file.
+        <translation>パーティション上のメモはファイルに書き込まれませんでした。
 </translation>
     </message>
 </context>
 <context>
     <name>MWindow</name>
     <message>
-        <location filename="../src/mainWindow.cpp" line="253"/>
+        <location filename="../src/mainWindow.cpp" line="273"/>
         <source>lzo</source>
         <comment>lzo</comment>
         <translation>lzo</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="254"/>
+        <location filename="../src/mainWindow.cpp" line="274"/>
         <source>gzip fast</source>
         <comment>gzip fast</comment>
         <translation>速いGZIP</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="255"/>
+        <location filename="../src/mainWindow.cpp" line="275"/>
         <source>gzip standard</source>
         <comment>gzip standard</comment>
         <translation>GZIPの標準</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="257"/>
+        <location filename="../src/mainWindow.cpp" line="277"/>
         <source>bzip2 fast</source>
         <comment>bzip2 fast</comment>
         <translation>速いBZIP2</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="258"/>
+        <location filename="../src/mainWindow.cpp" line="278"/>
         <source>bzip2 good</source>
         <comment> bzip2 good</comment>
         <translation>bzip2 buono</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="259"/>
+        <location filename="../src/mainWindow.cpp" line="279"/>
         <source>lzma fast</source>
         <comment>lzma fast</comment>
         <translation>LZMA 速い</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="260"/>
+        <location filename="../src/mainWindow.cpp" line="280"/>
         <source>lzma medium</source>
         <comment>lzma medium</comment>
         <translation>LZMA 媒体</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="261"/>
+        <location filename="../src/mainWindow.cpp" line="281"/>
         <source>lzma best</source>
         <comment>lzma best</comment>
         <translation>LZMA のベスト</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="579"/>
+        <location filename="../src/mainWindow.cpp" line="724"/>
         <source>Backup File</source>
         <comment>Sicherungsdatei</comment>
         <translation>バックアップファイル</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="580"/>
+        <location filename="../src/mainWindow.cpp" line="725"/>
         <source>Partition restore</source>
         <comment>Partition zurückschreiben</comment>
         <translation>パーティションを復元</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="594"/>
+        <location filename="../src/mainWindow.cpp" line="747"/>
         <source>Decrypt
 backup. key:</source>
         <comment>Sicherung
@@ -1741,19 +1773,19 @@ entschlüsseln. Schlüssel</comment>
 backup. key:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="613"/>
+        <location filename="../src/mainWindow.cpp" line="766"/>
         <source>Backup directory</source>
         <comment>Sicherungsverzeichnis</comment>
         <translation>バックアップディレクトリ：</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="517"/>
+        <location filename="../src/mainWindow.cpp" line="539"/>
         <source>The file /usr/share/doc/qt-fsarchiver/doc/Readme contains instructions for using the program. Do you still want to see this note? You can change this in the basic settings.</source>
         <comment>In der Datei /usr/share/doc/qt-fsarchiver/doc/Liesmich sind Hinweise zur Nutzung des Programms enthalten. Wollen Sie diesen Hinweis weiterhin sehen? Sie können dies in den Basiseinstellungen ändern.</comment>
         <translation>ファイルの/usr/share/doc/qt-fsarchiver/doc 私を読む プログラム の使用方法 が含まれていた。 これは 表示 され続けます か？ あなたは、基本設定 で変更できます。はじめにお読みください</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="627"/>
+        <location filename="../src/mainWindow.cpp" line="782"/>
         <source>Encrypt
 backup. key:</source>
         <comment>Sicherung
@@ -1762,85 +1794,90 @@ verschlüsseln. Schlüssel</comment>
 backup. key:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="393"/>
-        <location filename="../src/mainWindow.cpp" line="679"/>
-        <location filename="../src/mainWindow.cpp" line="685"/>
-        <location filename="../src/mainWindow.cpp" line="696"/>
-        <location filename="../src/mainWindow.cpp" line="704"/>
-        <location filename="../src/mainWindow.cpp" line="741"/>
-        <location filename="../src/mainWindow.cpp" line="805"/>
-        <location filename="../src/mainWindow.cpp" line="865"/>
-        <location filename="../src/mainWindow.cpp" line="874"/>
-        <location filename="../src/mainWindow.cpp" line="941"/>
-        <location filename="../src/mainWindow.cpp" line="956"/>
+        <location filename="../src/mainWindow.cpp" line="413"/>
+        <location filename="../src/mainWindow.cpp" line="619"/>
+        <location filename="../src/mainWindow.cpp" line="660"/>
+        <location filename="../src/mainWindow.cpp" line="693"/>
+        <location filename="../src/mainWindow.cpp" line="841"/>
+        <location filename="../src/mainWindow.cpp" line="847"/>
+        <location filename="../src/mainWindow.cpp" line="860"/>
+        <location filename="../src/mainWindow.cpp" line="868"/>
+        <location filename="../src/mainWindow.cpp" line="905"/>
         <location filename="../src/mainWindow.cpp" line="969"/>
-        <location filename="../src/mainWindow.cpp" line="1170"/>
-        <location filename="../src/mainWindow.cpp" line="1176"/>
-        <location filename="../src/mainWindow.cpp" line="1182"/>
-        <location filename="../src/mainWindow.cpp" line="1194"/>
-        <location filename="../src/mainWindow.cpp" line="1202"/>
-        <location filename="../src/mainWindow.cpp" line="1226"/>
-        <location filename="../src/mainWindow.cpp" line="1236"/>
-        <location filename="../src/mainWindow.cpp" line="1245"/>
-        <location filename="../src/mainWindow.cpp" line="1286"/>
-        <location filename="../src/mainWindow.cpp" line="1315"/>
-        <location filename="../src/mainWindow.cpp" line="1322"/>
-        <location filename="../src/mainWindow.cpp" line="1338"/>
-        <location filename="../src/mainWindow.cpp" line="1377"/>
-        <location filename="../src/mainWindow.cpp" line="1494"/>
-        <location filename="../src/mainWindow.cpp" line="1540"/>
-        <location filename="../src/mainWindow.cpp" line="1554"/>
-        <location filename="../src/mainWindow.cpp" line="1567"/>
-        <location filename="../src/mainWindow.cpp" line="1777"/>
-        <location filename="../src/mainWindow.cpp" line="1813"/>
-        <location filename="../src/mainWindow.cpp" line="1825"/>
-        <location filename="../src/mainWindow.cpp" line="1846"/>
-        <location filename="../src/mainWindow.cpp" line="1853"/>
-        <location filename="../src/mainWindow.cpp" line="1860"/>
-        <location filename="../src/mainWindow.cpp" line="1874"/>
-        <location filename="../src/mainWindow.cpp" line="1895"/>
-        <location filename="../src/mainWindow.cpp" line="1925"/>
-        <location filename="../src/mainWindow.cpp" line="1929"/>
-        <location filename="../src/mainWindow.cpp" line="1934"/>
-        <location filename="../src/mainWindow.cpp" line="1952"/>
-        <location filename="../src/mainWindow.cpp" line="1961"/>
-        <location filename="../src/mainWindow.cpp" line="1972"/>
-        <location filename="../src/mainWindow.cpp" line="1975"/>
-        <location filename="../src/mainWindow.cpp" line="1980"/>
-        <location filename="../src/mainWindow.cpp" line="2573"/>
-        <location filename="../src/mainWindow.cpp" line="2667"/>
-        <location filename="../src/mainWindow.cpp" line="2718"/>
-        <location filename="../src/mainWindow.cpp" line="2743"/>
-        <location filename="../src/mainWindow.cpp" line="2750"/>
-        <location filename="../src/mainWindow.cpp" line="2780"/>
-        <location filename="../src/mainWindow.cpp" line="2811"/>
-        <location filename="../src/mainWindow.cpp" line="2912"/>
-        <location filename="../src/mainWindow.cpp" line="2939"/>
+        <location filename="../src/mainWindow.cpp" line="1028"/>
+        <location filename="../src/mainWindow.cpp" line="1037"/>
+        <location filename="../src/mainWindow.cpp" line="1081"/>
+        <location filename="../src/mainWindow.cpp" line="1096"/>
+        <location filename="../src/mainWindow.cpp" line="1108"/>
+        <location filename="../src/mainWindow.cpp" line="1168"/>
+        <location filename="../src/mainWindow.cpp" line="1246"/>
+        <location filename="../src/mainWindow.cpp" line="1413"/>
+        <location filename="../src/mainWindow.cpp" line="1419"/>
+        <location filename="../src/mainWindow.cpp" line="1425"/>
+        <location filename="../src/mainWindow.cpp" line="1437"/>
+        <location filename="../src/mainWindow.cpp" line="1445"/>
+        <location filename="../src/mainWindow.cpp" line="1469"/>
+        <location filename="../src/mainWindow.cpp" line="1479"/>
+        <location filename="../src/mainWindow.cpp" line="1488"/>
+        <location filename="../src/mainWindow.cpp" line="1529"/>
+        <location filename="../src/mainWindow.cpp" line="1558"/>
+        <location filename="../src/mainWindow.cpp" line="1565"/>
+        <location filename="../src/mainWindow.cpp" line="1581"/>
+        <location filename="../src/mainWindow.cpp" line="1620"/>
+        <location filename="../src/mainWindow.cpp" line="1736"/>
+        <location filename="../src/mainWindow.cpp" line="1782"/>
+        <location filename="../src/mainWindow.cpp" line="1796"/>
+        <location filename="../src/mainWindow.cpp" line="1809"/>
+        <location filename="../src/mainWindow.cpp" line="2019"/>
+        <location filename="../src/mainWindow.cpp" line="2055"/>
+        <location filename="../src/mainWindow.cpp" line="2067"/>
+        <location filename="../src/mainWindow.cpp" line="2088"/>
+        <location filename="../src/mainWindow.cpp" line="2095"/>
+        <location filename="../src/mainWindow.cpp" line="2102"/>
+        <location filename="../src/mainWindow.cpp" line="2116"/>
+        <location filename="../src/mainWindow.cpp" line="2137"/>
+        <location filename="../src/mainWindow.cpp" line="2167"/>
+        <location filename="../src/mainWindow.cpp" line="2171"/>
+        <location filename="../src/mainWindow.cpp" line="2176"/>
+        <location filename="../src/mainWindow.cpp" line="2194"/>
+        <location filename="../src/mainWindow.cpp" line="2203"/>
+        <location filename="../src/mainWindow.cpp" line="2214"/>
+        <location filename="../src/mainWindow.cpp" line="2217"/>
+        <location filename="../src/mainWindow.cpp" line="2222"/>
+        <location filename="../src/mainWindow.cpp" line="2761"/>
+        <location filename="../src/mainWindow.cpp" line="2843"/>
+        <location filename="../src/mainWindow.cpp" line="2899"/>
+        <location filename="../src/mainWindow.cpp" line="2941"/>
+        <location filename="../src/mainWindow.cpp" line="2948"/>
+        <location filename="../src/mainWindow.cpp" line="2978"/>
+        <location filename="../src/mainWindow.cpp" line="3009"/>
+        <location filename="../src/mainWindow.cpp" line="3110"/>
+        <location filename="../src/mainWindow.cpp" line="3136"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>ノート</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="252"/>
+        <location filename="../src/mainWindow.cpp" line="272"/>
         <source>lz4</source>
         <comment>lz4</comment>
         <translation>lz4</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="256"/>
+        <location filename="../src/mainWindow.cpp" line="276"/>
         <source>qzip best</source>
         <comment>qzip best</comment>
         <translation>qzip が最適</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="572"/>
-        <location filename="../src/mainWindow.cpp" line="2861"/>
+        <location filename="../src/mainWindow.cpp" line="717"/>
+        <location filename="../src/mainWindow.cpp" line="3059"/>
         <source>Existing partitions:</source>
         <comment>vorhandene Partitionen</comment>
         <translation>既存のパーティション ：</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="680"/>
+        <location filename="../src/mainWindow.cpp" line="842"/>
         <source>Please select from the backup directory.
 </source>
         <comment>Bitte wählen Sie das Sicherungsverzeichnis aus.
@@ -1848,15 +1885,15 @@ backup. key:</translation>
         <translation>バックアップ ディレクトリから選択してください。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="686"/>
+        <location filename="../src/mainWindow.cpp" line="848"/>
         <source>Please select the partition you want to back up.</source>
         <comment>Bitte wählen Sie die zu sichernde Partition aus.
 </comment>
-        <translation>Please select the partition to be</translation>
+        <translation>バックアップしたいパーティションを選択してください。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="705"/>
-        <location filename="../src/mainWindow.cpp" line="1177"/>
+        <location filename="../src/mainWindow.cpp" line="869"/>
+        <location filename="../src/mainWindow.cpp" line="1420"/>
         <source>Please select the file name of the backup.
 </source>
         <comment>Bitte wählen Sie den Dateinamen der Sicherung aus.
@@ -1864,7 +1901,7 @@ backup. key:</translation>
         <translation>バックアップのファイル名を選択してください。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="742"/>
+        <location filename="../src/mainWindow.cpp" line="906"/>
         <source>You have selected a file. You must select a directory
 </source>
         <comment>Sie haben eine Datei ausgewählt. Sie müssen ein Verzeichnis auswählen
@@ -1872,38 +1909,38 @@ backup. key:</translation>
         <translation>ファイルを選択しました。ディレクトリを選択してください</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="774"/>
-        <location filename="../src/mainWindow.cpp" line="2727"/>
+        <location filename="../src/mainWindow.cpp" line="938"/>
+        <location filename="../src/mainWindow.cpp" line="2925"/>
         <source>The system partition to be backed up is mounted. Do you want to perform a live backup?</source>
         <comment>Die zu sichernde Systempartition ist eingehängt. Wollen Sie eine Live-Sicherung durchführen?</comment>
-        <translation>To back up the system partition is mounted. Do you want to do a live backup?</translation>
+        <translation>Tバックアップ対象のシステムパーティションがマウントされています。ライブバックアップを実行しますか？</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="782"/>
-        <location filename="../src/mainWindow.cpp" line="2735"/>
+        <location filename="../src/mainWindow.cpp" line="946"/>
+        <location filename="../src/mainWindow.cpp" line="2933"/>
         <source>The home partition to be backed up is mounted. Do you want to perform a live backup?</source>
         <comment>Die zu sichernde Homepartition ist eingehängt. Wollen Sie eine Live-Sicherung durchführen?</comment>
-        <translation>To back up home partition is mounted. Do you want to do a live backup?</translation>
+        <translation>Tバックアップ対象のホームパーティションがマウントされています。ライブバックアップを実行しますか？</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="806"/>
+        <location filename="../src/mainWindow.cpp" line="970"/>
         <source>The partition</source>
         <comment>Die Partition </comment>
         <translation> パーティション</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="806"/>
+        <location filename="../src/mainWindow.cpp" line="970"/>
         <source>cannot be unmounted. The program is aborted.
 </source>
         <comment> kann nicht ausgehängt werden. Das Programm wird abgebrochen
 </comment>
-        <translation>can not be unmounted. The program is terminated
+        <translation>マウントを解除できません。プログラムは異常終了します。
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="697"/>
-        <location filename="../src/mainWindow.cpp" line="875"/>
-        <location filename="../src/mainWindow.cpp" line="1237"/>
+        <location filename="../src/mainWindow.cpp" line="861"/>
+        <location filename="../src/mainWindow.cpp" line="1038"/>
+        <location filename="../src/mainWindow.cpp" line="1480"/>
         <source>The key length must be between 6 and 64 characters
 </source>
         <comment>Die Schlüssellänge muss zwischen 6 und 64 Zeichen sein
@@ -1911,13 +1948,19 @@ backup. key:</translation>
         <translation>キーの長さは 6 文字から 64 文字までです</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="942"/>
+        <location filename="../src/mainWindow.cpp" line="687"/>
+        <source>MBR was not backed. Do you wish to continue backing up the partition?</source>
+        <comment>GPT wurde nicht gesichert. Wollen Sie die Sicherung der Partition weiterführen?</comment>
+        <translation>MBRのバックアップは実行されませんでした。このパーティションのバックアップを続行しますか？</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="1082"/>
         <source>The partition file</source>
         <comment>Die Partitionsdatei</comment>
         <translation>パーティションファイル</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="942"/>
+        <location filename="../src/mainWindow.cpp" line="1082"/>
         <source> already exists. The backup is not performed
 </source>
         <comment> ist bereits vorhanden. Die Sicherung wird nicht durchgeführt
@@ -1925,8 +1968,8 @@ backup. key:</translation>
         <translation>すでに存在します。バックアップは実行されません</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="957"/>
-        <location filename="../src/mainWindow.cpp" line="2913"/>
+        <location filename="../src/mainWindow.cpp" line="1097"/>
+        <location filename="../src/mainWindow.cpp" line="3111"/>
         <source>The backup was aborted by the user
 </source>
         <comment>Die Sicherung wurde vom Benutzer abgebrochen
@@ -1934,30 +1977,43 @@ backup. key:</translation>
         <translation>バックアップはユーザーによって中止されました</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1005"/>
-        <location filename="../src/mainWindow.cpp" line="2954"/>
+        <location filename="../src/mainWindow.cpp" line="1190"/>
+        <location filename="../src/mainWindow.cpp" line="3173"/>
         <source>The backup is performed</source>
         <comment>Die Sicherung wird durchgeführt</comment>
         <translation>バックアップが実行されます</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1171"/>
+        <location filename="../src/mainWindow.cpp" line="1247"/>
+        <location filename="../src/mainWindow.cpp" line="1582"/>
+        <source>The partition </source>
+        <comment>Die Partition </comment>
+        <translation>パーティション </translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="1248"/>
+        <source> cannot be backed up. To back up this partition, you will need to restart the programme.</source>
+        <comment> kann nicht gesichert werden. Für die Sicherung dieser Partition müssen Sie das Programm neu starten.</comment>
+        <translation> バックアップできません。このパーティションをバックアップするには、プログラムを再起動する必要があります。</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="1414"/>
         <source>No decryption key was specified.</source>
         <comment>Es wurde kein Schlüssel für die Entschlüsselung angegeben.
 </comment>
-        <translation>There was no key to decrypt specified.</translation>
+        <translation>復号鍵が指定されていません。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1183"/>
+        <location filename="../src/mainWindow.cpp" line="1426"/>
         <source>Please select the partition you want to write back.
 </source>
         <comment>Bitte wählen Sie die zurück zu schreibende Partition aus.
 </comment>
-        <translation>Please select from the writing back to partition.
+        <translation>書き戻したいパーティションを選択してください。
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1203"/>
+        <location filename="../src/mainWindow.cpp" line="1446"/>
         <source>You have selected a directory. You must select a file
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen eine Datei auswählen
@@ -1965,96 +2021,92 @@ backup. key:</translation>
         <translation>ディレクトリを選択しました。ファイルを選択する必要があります</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1227"/>
+        <location filename="../src/mainWindow.cpp" line="1470"/>
         <source>The partition is encrypted. Please enter the key</source>
         <comment>Die Partition ist verschlüsselt. Bitte geben Sie den Schlüssel ein
 </comment>
-        <translation>La partizione è crittografato. Si prega di inserire la chiave</translation>
+        <translation>パーティションは暗号化されています。キーを入力してください</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1245"/>
+        <location filename="../src/mainWindow.cpp" line="1488"/>
         <source>You have entered an incorrect password.</source>
         <comment>Sie haben ein falsches Passwort eingegeben. 
 </comment>
         <translation>あなたが間違ったパスワードを入力しました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1263"/>
+        <location filename="../src/mainWindow.cpp" line="1506"/>
         <source> does not coincide with the saved  </source>
         <comment> stimmt nicht mit der gesicherten </comment>
         <translation>保存したものと一致しません</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1263"/>
-        <location filename="../src/mainWindow.cpp" line="2842"/>
+        <location filename="../src/mainWindow.cpp" line="1506"/>
+        <location filename="../src/mainWindow.cpp" line="3040"/>
         <source>Do you want to continue restore?</source>
         <comment> überein. Wollen Sie trotzdem die Wiederherstellung durchführen?</comment>
         <translation>復元を続行しますか?</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1287"/>
-        <location filename="../src/mainWindow.cpp" line="2781"/>
+        <location filename="../src/mainWindow.cpp" line="1530"/>
+        <location filename="../src/mainWindow.cpp" line="2979"/>
         <source>The restore was aborted by the user</source>
         <comment>Das Zurückschreiben wurde vom Benutzer abgebrochen
 </comment>
-        <translation>Il ripristino è stato interrotto dall&apos;utente</translation>
+        <translation>復元はユーザーによって中止されました</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1299"/>
+        <location filename="../src/mainWindow.cpp" line="1542"/>
         <source>There is a file with the contents of the partition boot sector. Do you want to restore the PBR?</source>
         <comment>Es ist eine Datei mit dem Inhalt des Partition Boot Sektors vorhanden. Wollen Sie die Wiederherstellung des PBR durchführen?</comment>
-        <translation>C&apos;è un file con il contenuto del settore di avvio della partizione attuale. Vuoi eseguire il ripristino della PBR?</translation>
+        <translation>パーティションのブートセクタの内容が記録されたファイルがあります。PBRを復元しますか？</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1316"/>
-        <location filename="../src/mainWindow.cpp" line="2744"/>
+        <location filename="../src/mainWindow.cpp" line="1559"/>
+        <location filename="../src/mainWindow.cpp" line="2942"/>
         <source>The system partition to be recovered is mounted and cannot be written back. Please use a Live-CD.</source>
         <comment>Die wiederherzustellende Systempartition ist eingehängt und kann nicht zurückgeschrieben werden. Benutzen Sie bitte eine Live-CD
 </comment>
-        <translation>La partizione casa restaurata è montata e non può da ristrutturare. Si prega di utilizzare un Live CD</translation>
+        <translation>復元対象のシステムパーティションはマウントされており、書き込みを行うことはできません。Live-CD をご利用ください。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1323"/>
-        <location filename="../src/mainWindow.cpp" line="2751"/>
+        <location filename="../src/mainWindow.cpp" line="1566"/>
+        <location filename="../src/mainWindow.cpp" line="2949"/>
         <source>The home partition to be restored is mounted and cannot be written back. Please use a live CD.</source>
         <comment>Die wiederherzustellende Homepartition ist eingehängt und kann nicht zurückgeschrieben werden. Benutzen Sie bitte eine Live-CD
 </comment>
-        <translation>La partizione casa restaurata è montata e non può da ristrutturare. Si prega di utilizzare un Live CD</translation>
+        <translation>復元対象のホームパーティションはマウントされており、書き込みを行うことはできません。ライブCDをご利用ください。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1339"/>
-        <source>The partition </source>
-        <comment>Die Partition </comment>
-        <translation> パーティション</translation>
-    </message>
-    <message>
-        <location filename="../src/mainWindow.cpp" line="1378"/>
+        <location filename="../src/mainWindow.cpp" line="1621"/>
         <source>The key length must be between 6 and 64 characters.</source>
         <comment>Die Schlüssellänge muss zwischen 6 und 64 Zeichen sein.
 </comment>
         <translation>キーの長さは6〜64文字 でなければなりません。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1405"/>
-        <location filename="../src/mainWindow.cpp" line="2862"/>
+        <location filename="../src/mainWindow.cpp" line="1648"/>
+        <location filename="../src/mainWindow.cpp" line="3060"/>
         <source>The recovery is performed.</source>
         <comment>Die Wiederherstellung wird durchgeführt</comment>
-        <translation>Il restauro viene eseguita</translation>
+        <translation>復旧処理が実行されます。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1486"/>
+        <location filename="../src/mainWindow.cpp" line="1728"/>
         <source>qt-fsarchiver</source>
         <translation>qt-fsarchiver</translation>
     </message>
     <message>
+        <location filename="../src/mainWindow.cpp" line="1729"/>
         <source>Backup and restore partitions, directory and MBR.
-version 2.8.9-2, August 8, 2026</source>
-<comment>Sichern und Wiederherstellen von Partitionen, Verzeichnissen und MBR  2.8.9-2 8.8 2026</comment>
-        <translation type="vanished">バックアップウント復元するパーティション
-バージョン 2.8.9-2, 8.8月 2026</translation>
+version 2.8.9-3, November 30, 2026</source>
+        <comment>Sichern und Wiederherstellen von Partitionen, Verzeichnissen und MBR 
+Version 2.8.9-3, 30. November 2026</comment>
+        <translation>バックアップウント復元するパーティション
+バージョン 2.8.9-3, 30.11月 2026</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2812"/>
+        <location filename="../src/mainWindow.cpp" line="3010"/>
         <source>
 The write-back is canceled.
  </source>
@@ -2065,13 +2117,13 @@ Das Zurückschreiben  wird abgebrochen.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1495"/>
+        <location filename="../src/mainWindow.cpp" line="1737"/>
         <source>The program must be run with root privileges. The program is terminated.</source>
         <comment>Das Programm muss mit Root-Rechten gestartet werden. Das Programm wird beendet.</comment>
         <translation>プログラムはルート権限で実行する必要があります。プログラムは終了しました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1778"/>
+        <location filename="../src/mainWindow.cpp" line="2020"/>
         <source>The partition was not backed up successfully. The free space on the hard drive to be backed up was not sufficient or The file is too large. do not use a FAT partition.
 </source>
         <comment>Die Partition wurde nicht erfolgreich gesichert. Der freie Speicherplatz auf der Festplatte auf die gesichert werden sollte war nicht ausreichend oder die Datei ist zu groß. Benutzen Sie keine FAT Partition.
@@ -2079,25 +2131,25 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>パーティションが正常にバックアップされなかった。バックアップするハードドライブの空き容量が十分でない。 ファイルが大きすぎる。FATパーティションを使用しないでください。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1930"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
         <source> specials and the Partition Boot Record have been restored.</source>
         <comment> spezielle Daten und der Partition Boot Sektor wurden wieder hergestellt.</comment>
-        <translation>specials とパーティション ブート レコードが復元されました。</translation>
+        <translation>スペシャルセクターとパーティション・ブート・レコードが復元されました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2178"/>
+        <location filename="../src/mainWindow.cpp" line="2402"/>
         <source>Free space on the hard disk to be backed up to: </source>
         <comment>Freier Speicherplatz auf der Festplatte auf die gesichert wird: </comment>
         <translation>バックアップ先のハードディスクの空き容量：</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2544"/>
+        <location filename="../src/mainWindow.cpp" line="2732"/>
         <source>Existing list entries</source>
         <comment>vorhandene Listeinträge</comment>
         <translation>既存のリスト項目</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2574"/>
+        <location filename="../src/mainWindow.cpp" line="2762"/>
         <source>There is no order available
 </source>
         <comment>Es ist kein Autrag vorhanden
@@ -2105,32 +2157,32 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>利用可能なオーダーがない</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="262"/>
+        <location filename="../src/mainWindow.cpp" line="282"/>
         <source>zstd</source>
         <comment>zstd</comment>
         <translation>zstd</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1195"/>
+        <location filename="../src/mainWindow.cpp" line="1438"/>
         <source>You have selected an incorrect recovery file. The file extension must be .fsa</source>
         <comment>Sie haben eine falsche Wiederherstellungsdatei ausgesucht. Die Dateiendung muss .fsa sein.</comment>
         <translation>間違ったリカバリ ファイルを選択しました。ファイル拡張子は .fsa である必要があります。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1262"/>
+        <location filename="../src/mainWindow.cpp" line="1505"/>
         <source>The partition to be recovered  </source>
         <comment>Die wiederherzustellende Partition </comment>
         <translation>回復するパーティションは</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1339"/>
+        <location filename="../src/mainWindow.cpp" line="1582"/>
         <source> cannot be unmounted. The program is aborted.</source>
         <comment> kann nicht ausgehängt werden. Das Programm wird abgebrochen
 </comment>
         <translation>マウント解除できません。プログラムは中止されました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="394"/>
+        <location filename="../src/mainWindow.cpp" line="414"/>
         <source>Qt-fsarchiver can only be started once. The program must be terminated..
 </source>
         <comment>Qt-fsarchiver kann nur einmal gestartet werden. Das Programm muss beendet werden.
@@ -2138,81 +2190,81 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Qt-fsarchiverは一度しか起動できません。プログラムは必ず終了してください。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1541"/>
-        <location filename="../src/mainWindow.cpp" line="1556"/>
-        <location filename="../src/mainWindow.cpp" line="1569"/>
+        <location filename="../src/mainWindow.cpp" line="1783"/>
+        <location filename="../src/mainWindow.cpp" line="1798"/>
+        <location filename="../src/mainWindow.cpp" line="1811"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>はい</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1542"/>
-        <location filename="../src/mainWindow.cpp" line="1555"/>
-        <location filename="../src/mainWindow.cpp" line="1568"/>
+        <location filename="../src/mainWindow.cpp" line="1784"/>
+        <location filename="../src/mainWindow.cpp" line="1797"/>
+        <location filename="../src/mainWindow.cpp" line="1810"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>いいえ</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1814"/>
-        <location filename="../src/mainWindow.cpp" line="1826"/>
+        <location filename="../src/mainWindow.cpp" line="2056"/>
+        <location filename="../src/mainWindow.cpp" line="2068"/>
         <source>The partition was successfully backed up.
 </source>
         <comment>Die Partition wurde erfolgreich gesichert.
 </comment>
-        <translation>The partition has been backed up successfully.
+        <translation>パーティションのバックアップは正常に完了しました。
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
-        <location filename="../src/mainWindow.cpp" line="1827"/>
-        <location filename="../src/mainWindow.cpp" line="1876"/>
-        <location filename="../src/mainWindow.cpp" line="1878"/>
-        <location filename="../src/mainWindow.cpp" line="1926"/>
-        <location filename="../src/mainWindow.cpp" line="1930"/>
-        <location filename="../src/mainWindow.cpp" line="1954"/>
-        <location filename="../src/mainWindow.cpp" line="1956"/>
-        <location filename="../src/mainWindow.cpp" line="1963"/>
-        <location filename="../src/mainWindow.cpp" line="1966"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
+        <location filename="../src/mainWindow.cpp" line="2069"/>
+        <location filename="../src/mainWindow.cpp" line="2118"/>
+        <location filename="../src/mainWindow.cpp" line="2120"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
+        <location filename="../src/mainWindow.cpp" line="2196"/>
+        <location filename="../src/mainWindow.cpp" line="2198"/>
+        <location filename="../src/mainWindow.cpp" line="2205"/>
+        <location filename="../src/mainWindow.cpp" line="2208"/>
         <source> files, </source>
         <comment> Dateien, </comment>
         <translation>ファイル</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
-        <location filename="../src/mainWindow.cpp" line="1827"/>
-        <location filename="../src/mainWindow.cpp" line="1876"/>
-        <location filename="../src/mainWindow.cpp" line="1878"/>
-        <location filename="../src/mainWindow.cpp" line="1926"/>
-        <location filename="../src/mainWindow.cpp" line="1930"/>
-        <location filename="../src/mainWindow.cpp" line="1954"/>
-        <location filename="../src/mainWindow.cpp" line="1963"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
+        <location filename="../src/mainWindow.cpp" line="2069"/>
+        <location filename="../src/mainWindow.cpp" line="2118"/>
+        <location filename="../src/mainWindow.cpp" line="2120"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
+        <location filename="../src/mainWindow.cpp" line="2196"/>
+        <location filename="../src/mainWindow.cpp" line="2205"/>
         <source> directories, </source>
         <comment> Verzeichnisse, </comment>
         <translation> ディレクトリ, </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
-        <location filename="../src/mainWindow.cpp" line="1827"/>
-        <location filename="../src/mainWindow.cpp" line="1876"/>
-        <location filename="../src/mainWindow.cpp" line="1879"/>
-        <location filename="../src/mainWindow.cpp" line="1926"/>
-        <location filename="../src/mainWindow.cpp" line="1954"/>
-        <location filename="../src/mainWindow.cpp" line="1957"/>
-        <location filename="../src/mainWindow.cpp" line="1964"/>
-        <location filename="../src/mainWindow.cpp" line="1967"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
+        <location filename="../src/mainWindow.cpp" line="2069"/>
+        <location filename="../src/mainWindow.cpp" line="2118"/>
+        <location filename="../src/mainWindow.cpp" line="2121"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
+        <location filename="../src/mainWindow.cpp" line="2196"/>
+        <location filename="../src/mainWindow.cpp" line="2199"/>
+        <location filename="../src/mainWindow.cpp" line="2206"/>
+        <location filename="../src/mainWindow.cpp" line="2209"/>
         <source> links and </source>
         <comment> Links und </comment>
-        <translation>  link e</translation>
+        <translation>  リンクと </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1828"/>
+        <location filename="../src/mainWindow.cpp" line="2070"/>
         <source> specials and the Partition Boot Record have been backed.</source>
         <comment> spezielle Daten und der Partition Boot Sektor wurden gesichert.</comment>
         <translation>スペシャルとパーティション ブート レコードがバックアップされました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1847"/>
+        <location filename="../src/mainWindow.cpp" line="2089"/>
         <source>The backup of the partition was aborted by the user!
 </source>
         <comment>Die Sicherung der Partition  wurde vom Benutzer abgebrochen!
@@ -2220,7 +2272,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>パーティションのバックアップはユーザーによって中止されました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1854"/>
+        <location filename="../src/mainWindow.cpp" line="2096"/>
         <source>The partition type is not supported.
 </source>
         <comment>Der Partitionstyp wird nicht unterstützt.
@@ -2228,7 +2280,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>パーティション タイプはサポートされていません。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1861"/>
+        <location filename="../src/mainWindow.cpp" line="2103"/>
         <source>The partition type is not supported. Maybe the partition is encrypted?
 </source>
         <comment>Der Partitionstyp wird nicht unterstützt. Vielleicht ist die Partition verschlüsselt?
@@ -2236,7 +2288,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>パーティション タイプはサポートされていません。 パーティションが暗号化されている可能性がありますか?</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1875"/>
+        <location filename="../src/mainWindow.cpp" line="2117"/>
         <source>The backup of the partition was only partially successful.
 </source>
         <comment>Die Sicherung der Partition war nur teilweise erfolgreich
@@ -2244,27 +2296,87 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>パーティションのバックアップは部分的にしか成功しませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
         <source> specials have been backed.</source>
         <comment> spezielle Daten wurden gesichert.</comment>
         <translation>スペシャルがバックアップされました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="856"/>
-        <location filename="../src/mainWindow.cpp" line="859"/>
+        <location filename="../src/mainWindow.cpp" line="620"/>
+        <location filename="../src/mainWindow.cpp" line="1169"/>
+        <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >USBハードディスク／USBメモリ </translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="621"/>
+        <location filename="../src/mainWindow.cpp" line="1170"/>
+        <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation >  利用できません。新しいバックアップディレクトリを選択する必要があります。</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="646"/>
+        <source>GPT was successfully backed</source>
+        <comment>GPT wurde erfolgreich gesichert</comment>
+        <translation>GPTへの出資が成功裏に完了した</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="654"/>
+        <source>GPT was not backed. Do you wish to continue backing up the partition?</source>
+        <comment>GPT wurde nicht gesichert. Wollen Sie die Sicherung der Partition weiterführen?</comment>
+        <translation>GPTはバックアップされていません。このパーティションのバックアップを続行しますか？</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="659"/>
+        <source>GPT was not backed</source>
+        <comment>GPT wurde nicht gesichert</comment>
+        <translation>GPTには裏付けがありませんでした。</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="661"/>
+        <source>GPT was not backed. The backup was cancelled by the user
+</source>
+        <comment>GPT wurde nicht gesichert. Die Sicherung wurde durch den Nutzer abgebrochen
+</comment>
+        <translation>GPT はバックアップされていませんでした。バックアップはユーザーによってキャンセルされました。</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="680"/>
+        <source>MBR was successfully backed</source>
+        <comment>GMBR wurde erfolgreich gesichert</comment>
+        <translation>MBR のバックアップは正常に完了しました</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="692"/>
+        <source>MBR was not backed</source>
+        <comment>MBR wurde nicht gesichert</comment>
+        <translation>MBRには裏付けがありませんでした。</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="694"/>
+        <source>MBR was not backed. The backup was cancelled by the user
+</source>
+        <comment>MBR wurde nicht gesichert. Die Sicherung wurde durch den Nutzer abgebrochen
+</comment>
+        <translation>MBRはバックアップされていませんでした。バックアップはユーザーによってキャンセルされました。</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="1019"/>
+        <location filename="../src/mainWindow.cpp" line="1022"/>
         <source>Enter password again</source>
         <comment>Passwort nochmals eingeben</comment>
         <translation>パスワードをもう一度入力してください</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="857"/>
-        <location filename="../src/mainWindow.cpp" line="860"/>
+        <location filename="../src/mainWindow.cpp" line="1020"/>
+        <location filename="../src/mainWindow.cpp" line="1023"/>
         <source>Password:</source>
         <comment>Passwort</comment>
         <translation>パスワード</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="866"/>
+        <location filename="../src/mainWindow.cpp" line="1029"/>
         <source>The passwords do not match.
 </source>
         <comment>Die Passwörter stimmen nicht überein.
@@ -2272,28 +2384,20 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>パスワードが一致しません。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="970"/>
+        <location filename="../src/mainWindow.cpp" line="1109"/>
         <source>There is not enough space on the hard disk for the backup. The backup is canceled.</source>
         <comment>Auf der festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.
 </comment>
         <translation>ハードドライブにバックアップ用の十分なスペースがありません。バックアップはキャンセルされます。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1487"/>
-        <source>Backup and restore partitions, directory and MBR.
-version 2.8.9-2, August 8, 2026</source>
-<comment>Sichern und Wiederherstellen von Partitionen, Verzeichnissen und MBR  2.8.9-2 8.8 2026</comment>
-        <translation>バックアップウント復元するパーティション
-バージョン 2.8.9-2, 8.8月 2026</translation>
-    </message>
-    <message>
-        <location filename="../src/mainWindow.cpp" line="1711"/>
+        <location filename="../src/mainWindow.cpp" line="1953"/>
         <source>Warning: This is a live backup. Do not exit the program. The system could be destroyed. Do you want to quit anyway?</source>
         <comment>Warnung: Das ist eine Live-Sicherung. Beenden Sie nicht das Programm. Das System könnte zerstört werden. Wollen Sie trotzdem beenden?</comment>
         <translation>警告 これはライブバックアップです。プログラムを終了しないでください。システムが破壊される可能性があります。とにかく終了しますか？</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1877"/>
+        <location filename="../src/mainWindow.cpp" line="2119"/>
         <source> specials have been backed.
 </source>
         <comment> spezielle Daten wurden gesichert.
@@ -2301,7 +2405,7 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>スペシャルがバックアップされました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1880"/>
+        <location filename="../src/mainWindow.cpp" line="2122"/>
         <source> special data was not saved correctly.
 </source>
         <comment> spezielle Daten wurden nicht korrekt gesichert.
@@ -2309,7 +2413,7 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>スペシャル データが正しく保存されていません。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1895"/>
+        <location filename="../src/mainWindow.cpp" line="2137"/>
         <source>The partition to be restored is mounted. It must be unmounted first! 
 </source>
         <comment>Die Partition die wiederhergestellt werden soll, ist eingehängt. Sie muss zunächst ausgehängt werden!
@@ -2317,29 +2421,29 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>復元するパーティションがマウントされています。まずマウント解除する必要があります。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1925"/>
-        <location filename="../src/mainWindow.cpp" line="1929"/>
+        <location filename="../src/mainWindow.cpp" line="2167"/>
+        <location filename="../src/mainWindow.cpp" line="2171"/>
         <source>The partition was successfully restored.
 </source>
         <comment>Die Partition wurde erfolgreich wieder hergestellt.
 </comment>
-        <translation>The partition is successful back.
+        <translation>パーティションの復元は正常に完了しました。
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1926"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
         <source> special data has been restored.</source>
         <comment> spezielle Daten wurden wieder hergestellt.</comment>
-        <translation>dati specifici è stato restaurato</translation>
+        <translation>特別なデータが復元されました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1930"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
         <source> links </source>
         <comment> Links </comment>
-        <translation>  link e</translation>
+        <translation>  リンク </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1935"/>
+        <location filename="../src/mainWindow.cpp" line="2177"/>
         <source>The restore of the partition was break by user!
 </source>
         <comment>Die Wiederherstellung der Partition  wurde vom Benutzer abgebrochen!
@@ -2347,8 +2451,8 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>パーティションの復元はユーザーによって中断されました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1953"/>
-        <location filename="../src/mainWindow.cpp" line="1962"/>
+        <location filename="../src/mainWindow.cpp" line="2195"/>
+        <location filename="../src/mainWindow.cpp" line="2204"/>
         <source>The restore of the partition was only partially successful.
 </source>
         <comment>Die Wiederherstellung der Partition war nur teilweise erfolgreich
@@ -2356,7 +2460,7 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>パーティションの復元は部分的にしか成功しませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1955"/>
+        <location filename="../src/mainWindow.cpp" line="2197"/>
         <source> specials has been restored.
 </source>
         <comment> spezielle Daten wurden wiederhergestellt.
@@ -2364,14 +2468,14 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>スペシャルが復元されました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1956"/>
-        <location filename="../src/mainWindow.cpp" line="1966"/>
+        <location filename="../src/mainWindow.cpp" line="2198"/>
+        <location filename="../src/mainWindow.cpp" line="2208"/>
         <source> directories and </source>
         <comment> Verzeichnisse und </comment>
-        <translation>   directories, </translation>
+        <translation>   ディレクトリと  </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1972"/>
+        <location filename="../src/mainWindow.cpp" line="2214"/>
         <source>You have tried restore a partition. The selected file can only restore directories. Please restart the program.
 </source>
         <comment>Sie haben versucht eine Partition wiederherzustellen. Die gewählte Datei kann nur Verzeichnisse wiederherstellen. Bitte starten Sie das Programm neu.
@@ -2379,7 +2483,7 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>パーティションを復元しようとしました。選択したファイルはディレクトリのみを復元できます。プログラムを再起動してください。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1975"/>
+        <location filename="../src/mainWindow.cpp" line="2217"/>
         <source>You have entered an incorrect password.
 </source>
         <comment>Sie haben ein falsches Passwort eingegeben.
@@ -2387,7 +2491,7 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>間違ったパスワードを入力しました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1980"/>
+        <location filename="../src/mainWindow.cpp" line="2222"/>
         <source>The partition to be written back to is too small.
 </source>
         <comment>Die Partition in die zurückgeschrieben wird ist zu klein.
@@ -2395,80 +2499,80 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>書き戻す先のパーティションが小さすぎる</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2157"/>
+        <location filename="../src/mainWindow.cpp" line="2381"/>
         <source>Backup file name: </source>
         <comment>Sicherungsdateiname: </comment>
         <translation>バックアップ ファイル名:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2158"/>
+        <location filename="../src/mainWindow.cpp" line="2382"/>
         <source>Partition  name: </source>
         <comment>Partitionsname: </comment>
-        <translation>Nome</translation>
+        <translation>パーティション名：</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2159"/>
+        <location filename="../src/mainWindow.cpp" line="2383"/>
         <source>Partition type: </source>
         <comment>Partitionsart: </comment>
         <translation>パーティション タイプ:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2160"/>
+        <location filename="../src/mainWindow.cpp" line="2384"/>
         <source>UUID: </source>
         <translation>UUID:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2160"/>
+        <location filename="../src/mainWindow.cpp" line="2384"/>
         <source>Description: </source>
         <comment>Bezeichnung: </comment>
         <translation>説明:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2161"/>
+        <location filename="../src/mainWindow.cpp" line="2385"/>
         <source>Partition size: </source>
         <comment>Partitionsgröße: </comment>
         <translation>サイズ</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2161"/>
-        <location filename="../src/mainWindow.cpp" line="2162"/>
+        <location filename="../src/mainWindow.cpp" line="2385"/>
+        <location filename="../src/mainWindow.cpp" line="2386"/>
         <source>Assignment of the partition: </source>
         <comment>Belegung der Partition: </comment>
         <translation>パーティションの割り当て:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2162"/>
+        <location filename="../src/mainWindow.cpp" line="2386"/>
         <source>Compression: </source>
         <comment>Kompression: </comment>
         <translation>圧縮：</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2163"/>
+        <location filename="../src/mainWindow.cpp" line="2387"/>
         <source>Approximate image file sizes: </source>
         <comment>ungefähre Sicherungsdateigröße: </comment>
         <translation>Immagine Dimensioni file approssimative:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2177"/>
+        <location filename="../src/mainWindow.cpp" line="2401"/>
         <source>Path of the backup file: </source>
         <comment>Pfad der Sicherungsdatei: </comment>
         <translation>バックアップファイルのパス:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2719"/>
+        <location filename="../src/mainWindow.cpp" line="2844"/>
         <source>The partition specified in the command /dev/</source>
         <comment>Die im Auftrag genannte Partition /dev/</comment>
         <translation> コマンド /dev/</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2719"/>
+        <location filename="../src/mainWindow.cpp" line="2844"/>
         <source> does not exist. The program is aborted.</source>
         <comment> ist nicht vorhanden. Das Programm wird abgebrochen
 </comment>
         <translation> で指定されたパーティションは存在しません。プログラムは終了します。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2812"/>
+        <location filename="../src/mainWindow.cpp" line="3010"/>
         <source>The file required for the restore is not available:
  </source>
         <comment>Die für die Wiederherstellung erforderliche Datei ist nicht vorhanden:
@@ -2476,33 +2580,33 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>リストアに必要なファイルがありません：</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2841"/>
+        <location filename="../src/mainWindow.cpp" line="3039"/>
         <source>The UUID of the partition to be restored  </source>
         <comment>Die UUID der wiederherzustellende Partition </comment>
         <translation>リストアするパーティションのUUID</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2842"/>
+        <location filename="../src/mainWindow.cpp" line="3040"/>
         <source> does not match the saved UUID  </source>
         <comment> stimmt nicht mit der gesicherten UUID überein</comment>
         <translation>保存されたUUIDと一致しない。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2940"/>
+        <location filename="../src/mainWindow.cpp" line="3137"/>
         <source>There is not enough space on the hard disk for the backup. The backup is canceled.</source>
         <comment>Auf der Festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.
 </comment>
         <translation>ハードドライブにバックアップ用の十分なスペースがありません。バックアップはキャンセルされます。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2181"/>
+        <location filename="../src/mainWindow.cpp" line="2405"/>
         <source>Other notes: </source>
         <comment>weitere Hinweise:</comment>
         <translation>詳細情報：</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1958"/>
-        <location filename="../src/mainWindow.cpp" line="1968"/>
+        <location filename="../src/mainWindow.cpp" line="2200"/>
+        <location filename="../src/mainWindow.cpp" line="2210"/>
         <source> specials were not properly restored.
 </source>
         <comment> spezielle Daten wurden nicht korrekt wiederhergestellt.
@@ -2510,7 +2614,7 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>スペシャルは適切に復元されませんでした。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1965"/>
+        <location filename="../src/mainWindow.cpp" line="2207"/>
         <source> special data and the partition boot sector were restored.
 </source>
         <comment> spezielle Daten und der Partition Boot Sektor wurden wieder hergestellt.
@@ -2518,57 +2622,57 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>スペシャル データとパーティション ブート セクターが復元されました。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2164"/>
+        <location filename="../src/mainWindow.cpp" line="2388"/>
         <source>to be protected/secured partition: / (root system directory) </source>
         <comment>zu sichernde / gesicherte Partition: / (Wurzel-Systemverzeichnis) </comment>
-        <translation>essere protetto partizione/assicurato: / (directory di sistema root)</translation>
+        <translation>保護／セキュリティ対策の対象となるパーティション：/（システムのルートディレクトリ）</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2169"/>
-        <location filename="../src/mainWindow.cpp" line="2175"/>
+        <location filename="../src/mainWindow.cpp" line="2393"/>
+        <location filename="../src/mainWindow.cpp" line="2399"/>
         <source>Operating system: </source>
         <comment>Betriebsystem: </comment>
         <translation>オペレーティングシステム：</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2169"/>
-        <location filename="../src/mainWindow.cpp" line="2175"/>
+        <location filename="../src/mainWindow.cpp" line="2393"/>
+        <location filename="../src/mainWindow.cpp" line="2399"/>
         <source>Kernel: </source>
         <translation>カーネル:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2171"/>
+        <location filename="../src/mainWindow.cpp" line="2395"/>
         <source>to be protected/secured partition: /home</source>
         <comment>zu sichernde/gesicherte Partition: /home</comment>
         <translation>保護/セキュリティ保護対象のパーティション: /home</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2197"/>
+        <location filename="../src/mainWindow.cpp" line="2421"/>
         <source> MB</source>
         <translation> MB</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2208"/>
+        <location filename="../src/mainWindow.cpp" line="2432"/>
         <source> TB</source>
         <translation> TB</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2219"/>
+        <location filename="../src/mainWindow.cpp" line="2443"/>
         <source> GB</source>
         <translation>GB</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2668"/>
+        <location filename="../src/mainWindow.cpp" line="2900"/>
         <source>No USB disk is connected, The program is terminated.</source>
         <comment>Es ist keine USB-Platte angeschlossen, Das Programm wird beendet.
 </comment>
         <translation>USBディスクが接続されていない場合は、プログラムを終了します。</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1713"/>
+        <location filename="../src/mainWindow.cpp" line="1955"/>
         <source>Do you really want to stop backing up or restoring the partition?</source>
         <comment>Wollen Sie wirklich die Sicherung oder Wiederherstellung der Partition beenden?</comment>
-        <translation>Do you really want to break the save or restore from the partition?</translation>
+        <translation>本当にこのパーティションのバックアップや復元を中止してもよろしいですか？</translation>
     </message>
 </context>
 <context>
@@ -2584,49 +2688,49 @@ version 2.8.9-2, August 8, 2026</source>
         <translation>既存のパーティション ：</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="467"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="457"/>
         <source>Backup directory:</source>
         <translation>バックアップディレクトリ：</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="172"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="162"/>
         <source>Start the backup of a partition.</source>
         <translation> パーティションの バックアップを開始します。</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="175"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="165"/>
         <source>Save partition</source>
         <translation>バックアップされたパーティション</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="192"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="182"/>
         <source>Exit</source>
         <translation>エグジット</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="182"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="172"/>
         <source>Start restore a partition.</source>
         <translation>開始パーティションを復元します。</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="185"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="175"/>
         <source>Partition restore</source>
         <translation>パーティションを復元</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="338"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="328"/>
         <source>elapsed time:</source>
         <translation>経過時間 ：</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="348"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="338"/>
         <source>On the number saved
 Files/directories:</source>
         <translation>保存された数
 ファイル/ディレクトリ:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="356"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="346"/>
         <source>already saved 
 files/directories:</source>
         <translation>すでに保存済み
@@ -2648,33 +2752,38 @@ with fsarchi&amp;ver</source>
 fsarchiver を使用</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="231"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="94"/>
+        <source>Save GPT/MBR</source>
+        <translation>GPT/MBRを保存</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/fsarchiverMain.ui" line="221"/>
         <source>.</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="295"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="285"/>
         <source>z</source>
         <translation>z</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="578"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="568"/>
         <source>Se&amp;ttings</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="637"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="627"/>
         <source>&amp;Information qt-fsarchiver</source>
         <translation>情報 qt-fsarchiver</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="714"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="704"/>
         <source>&amp;Clone HD, HD-Image built and restore</source>
         <translation>HD のクローン、HD イメージの構築と復元</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="324"/>
-        <location filename="../src/ui/fsarchiverMain.ui" line="364"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="314"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="354"/>
         <source>seconds</source>
         <translation> すでに保存</translation>
     </message>
@@ -2684,41 +2793,41 @@ fsarchiver を使用</translation>
         <translation>バックアップまたは書き戻すパーティションを選択します。</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="461"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="451"/>
         <source>Directory where the backup file is written or directory where the recovery file is stored.</source>
         <translation>バックアップ ファイルが書き込まれるディレクトリ、またはリカバリ ファイルが保存されるディレクトリ。</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="250"/>
-        <location filename="../src/ui/fsarchiverMain.ui" line="269"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="240"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="259"/>
         <source>1</source>
         <translation>1</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="162"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="152"/>
         <source>Name the backup file:</source>
         <translation>バックアップ ファイルに名前を付ける:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="331"/>
-        <location filename="../src/ui/fsarchiverMain.ui" line="399"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="321"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="389"/>
         <source>minutes</source>
         <translation>分</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="392"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="382"/>
         <source>remaining time:</source>
         <translation>tempo  trascorso:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="128"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="118"/>
         <source>Number of processors
 cores for to be used fsarchiver:</source>
         <translation>プロセッサの数
 farchiver で使用されるコア:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="143"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="133"/>
         <source>Compression
 setting:</source>
         <translation>圧縮
@@ -2732,7 +2841,7 @@ setting:</source>
     <message>
         <location filename="../src/ui/fsarchiverMain.ui" line="67"/>
         <source>overwrite existing backup.</source>
-        <translation>available backup overwrite</translation>
+        <translation>既存のバックアップを上書きします。</translation>
     </message>
     <message>
         <location filename="../src/ui/fsarchiverMain.ui" line="79"/>
@@ -2742,93 +2851,88 @@ backup key</source>
 バックアップ キーの暗号化</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="113"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="103"/>
         <source>PBR is the first block of a bootable partition.</source>
         <translation>PBR は、ブート可能なパーティションの最初のブロックです。</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="116"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="106"/>
         <source>Save PBR</source>
         <extracomment>PBR sichern</extracomment>
         <translation>サルバPBR</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="104"/>
-        <source>GB</source>
-        <translation>GB</translation>
-    </message>
-    <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="308"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="298"/>
         <source>2</source>
         <translation>2</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="560"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="550"/>
         <source>&amp;Actions</source>
         <translation>アクション</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="584"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="574"/>
         <source>&amp;Information</source>
         <translation>情報</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="590"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="580"/>
         <source>&amp;Exit</source>
         <translation>終了</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="610"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="600"/>
         <source>&amp;Backup partition</source>
         <translation>パーティションのバックアップ</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="619"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="609"/>
         <source>&amp;Restore partition</source>
         <translation>パーティションの復元</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="628"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="618"/>
         <source>&amp;Basic Settings</source>
         <translation>基本設定</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="646"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="636"/>
         <source>Save &amp;MBR/GPT</source>
         <translation>MBR/GPT の保存</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="655"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="645"/>
         <source>R&amp;estore MBR/GPT</source>
         <translation>MBR/GPT の復元</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="664"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="654"/>
         <source>Rest&amp;ore directory </source>
         <translation>ディレクトリの復元</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="673"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="663"/>
         <source>Save &amp;directory </source>
         <translation>ディレクトリの保存</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="682"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="672"/>
         <source>&amp;Exit program</source>
         <translation>プログラムの終了</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="723"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="713"/>
         <source>Order</source>
         <translation>注文</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="732"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="722"/>
         <source>Order list edit</source>
         <translation>オーダーリスト編集</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="199"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="189"/>
         <source>Show hidden directories and files</source>
         <translation>パーティションを復元</translation>
     </message>
@@ -2843,22 +2947,17 @@ backup key</source>
         <translation>同じ名前の既存のバックアップ ファイルは、確認なしで上書きされます。</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="94"/>
-        <source>Split archive , specified size:</source>
-        <translation>アーカイブの分割、指定されたサイズ:</translation>
-    </message>
-    <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="601"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="591"/>
         <source>Basic Settings</source>
         <translation>基本設定</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="696"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="686"/>
         <source>breakprocess</source>
         <translation>ブレイク ·プロセス</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="705"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="695"/>
         <source>Clone Drive HD-Image save/restore </source>
         <translation>ドライブのクローン、HD イメージの保存/復元</translation>
     </message>
@@ -2866,22 +2965,22 @@ backup key</source>
 <context>
     <name>OrderDialog</name>
     <message>
-        <location filename="../src/order.cpp" line="301"/>
-        <location filename="../src/order.cpp" line="322"/>
-        <location filename="../src/order.cpp" line="376"/>
+        <location filename="../src/order.cpp" line="304"/>
+        <location filename="../src/order.cpp" line="325"/>
+        <location filename="../src/order.cpp" line="379"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>ノート</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="301"/>
+        <location filename="../src/order.cpp" line="304"/>
         <source>There are no backupfiles to delete.</source>
         <comment>Es sind keine Sicherungdateien zum löschen vorhanden.
 </comment>
         <translation>削除するバックアップファイルがない</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="304"/>
+        <location filename="../src/order.cpp" line="307"/>
         <source>It will delete 
 </source>
         <comment>Es werden 
@@ -2889,7 +2988,7 @@ backup key</source>
         <translation>削除します </translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="304"/>
+        <location filename="../src/order.cpp" line="307"/>
         <source>Do you want to continue?
 </source>
         <comment>Sicherungsdateien gelöscht. Wollen Sie fortfahren?
@@ -2897,7 +2996,7 @@ backup key</source>
         <translation>続けますか？</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="322"/>
+        <location filename="../src/order.cpp" line="325"/>
         <source>The backup files were deleted. 
 </source>
         <comment>Die Sicherungsdateien wurden gelöscht.
@@ -2905,19 +3004,19 @@ backup key</source>
         <translation>バックアップファイルが削除されました。</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="329"/>
+        <location filename="../src/order.cpp" line="332"/>
         <source>Do you really want to delete all orders?</source>
         <comment>Wollen Sie wirklich alle Aufträge löschen?</comment>
         <translation>本当にすべての注文を削除しますか？</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="377"/>
+        <location filename="../src/order.cpp" line="380"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>はい</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="378"/>
+        <location filename="../src/order.cpp" line="381"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>いいえ</translation>
@@ -2932,28 +3031,28 @@ backup key</source>
         <translation>クローン のハードドライブ</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="521"/>
+        <location filename="../src/ui/clone_dialog.ui" line="519"/>
         <source>Image of a &amp;hard disk to create</source>
         <extracomment>sdb</extracomment>
         <translation>作成するハード ディスクのイメージ</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="534"/>
+        <location filename="../src/ui/clone_dialog.ui" line="532"/>
         <source>Image of a partition &amp;to create</source>
         <translation>作成するパーティションのイメージ</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="573"/>
+        <location filename="../src/ui/clone_dialog.ui" line="571"/>
         <source>Notes on the backup</source>
         <translation>バックアップに関する注記</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="587"/>
+        <location filename="../src/ui/clone_dialog.ui" line="585"/>
         <source>p</source>
         <translation>p</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="613"/>
+        <location filename="../src/ui/clone_dialog.ui" line="611"/>
         <source>Exit</source>
         <extracomment>Abbrechen</extracomment>
         <translation>エグジット</translation>
@@ -2965,114 +3064,114 @@ backup key</source>
         <translation>既存のハード ドライブ:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="86"/>
+        <location filename="../src/ui/clone_dialog.ui" line="84"/>
         <source>New harddrive:</source>
         <extracomment>MBR Sicherungsverzeichnis:</extracomment>
         <translation>新しいハードディスクドライブ:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="99"/>
-        <location filename="../src/ui/clone_dialog.ui" line="112"/>
-        <location filename="../src/ui/clone_dialog.ui" line="626"/>
-        <location filename="../src/ui/clone_dialog.ui" line="639"/>
-        <location filename="../src/ui/clone_dialog.ui" line="652"/>
+        <location filename="../src/ui/clone_dialog.ui" line="97"/>
+        <location filename="../src/ui/clone_dialog.ui" line="110"/>
+        <location filename="../src/ui/clone_dialog.ui" line="624"/>
+        <location filename="../src/ui/clone_dialog.ui" line="637"/>
+        <location filename="../src/ui/clone_dialog.ui" line="650"/>
         <source>CommandLinkButton</source>
         <translation>コマンドリンクボタン</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="140"/>
-        <location filename="../src/ui/clone_dialog.ui" line="205"/>
+        <location filename="../src/ui/clone_dialog.ui" line="138"/>
+        <location filename="../src/ui/clone_dialog.ui" line="203"/>
         <source>seconds</source>
         <translation>秒</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="166"/>
-        <location filename="../src/ui/clone_dialog.ui" line="231"/>
+        <location filename="../src/ui/clone_dialog.ui" line="164"/>
+        <location filename="../src/ui/clone_dialog.ui" line="229"/>
         <source>minutes</source>
         <translation>分</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="192"/>
+        <location filename="../src/ui/clone_dialog.ui" line="190"/>
         <source>elapsed time:</source>
         <translation>経過時間 ：</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="257"/>
+        <location filename="../src/ui/clone_dialog.ui" line="255"/>
         <source>remaining time:</source>
         <translation>tempo  trascorso:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="286"/>
+        <location filename="../src/ui/clone_dialog.ui" line="284"/>
         <source>already saved:</source>
         <translation> すでに保存</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="302"/>
+        <location filename="../src/ui/clone_dialog.ui" line="300"/>
         <source>MB</source>
         <translation> MB</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="315"/>
-        <location filename="../src/ui/clone_dialog.ui" line="341"/>
+        <location filename="../src/ui/clone_dialog.ui" line="313"/>
+        <location filename="../src/ui/clone_dialog.ui" line="339"/>
         <source>hours</source>
         <translation>アワー</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="367"/>
+        <location filename="../src/ui/clone_dialog.ui" line="365"/>
         <source>Transmission speed:</source>
         <translation>伝送速度</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="393"/>
+        <location filename="../src/ui/clone_dialog.ui" line="391"/>
         <source>MB/sec</source>
         <translation>MB/秒</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="423"/>
-        <location filename="../src/ui/clone_dialog.ui" line="682"/>
+        <location filename="../src/ui/clone_dialog.ui" line="421"/>
+        <location filename="../src/ui/clone_dialog.ui" line="679"/>
         <source>f</source>
         <translation>f</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="436"/>
+        <location filename="../src/ui/clone_dialog.ui" line="434"/>
         <source>Directory in which the image is written</source>
         <translation>イメージが書き込まれるディレクトリ</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="442"/>
+        <location filename="../src/ui/clone_dialog.ui" line="440"/>
         <source>Backup directory:</source>
         <translation>バックアップディレクトリ：</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="470"/>
+        <location filename="../src/ui/clone_dialog.ui" line="468"/>
         <source>&amp;Image of a hard disk write back</source>
         <extracomment>sdc</extracomment>
         <translation>ハード ディスクの書き戻しのイメージ</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="483"/>
+        <location filename="../src/ui/clone_dialog.ui" line="481"/>
         <source>&amp;Clone hard disk</source>
         <extracomment>sda</extracomment>
         <translation>ハード ディスクのクローン作成</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="547"/>
+        <location filename="../src/ui/clone_dialog.ui" line="545"/>
         <source>Image of a &amp;partition write back</source>
         <translation>パーティションの書き戻しのイメージ</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="502"/>
+        <location filename="../src/ui/clone_dialog.ui" line="500"/>
         <source>Planned action:</source>
         <extracomment>vorgesehene Aktion:</extracomment>
         <translation>提案された アクション：</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="560"/>
+        <location filename="../src/ui/clone_dialog.ui" line="558"/>
         <source>Use gzip</source>
         <translation>GZIPを使用</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="600"/>
+        <location filename="../src/ui/clone_dialog.ui" line="598"/>
         <source>Save/Restore</source>
         <translation>保存/復元</translation>
     </message>
@@ -3190,7 +3289,7 @@ backup key</source>
         <location filename="../src/ui/dir_dialog.ui" line="418"/>
         <source>Overwrite existing backup</source>
         <extracomment>vorhandene Sicherung überschreiben</extracomment>
-        <translation>Sovrascrivi riserva esistente</translation>
+        <translation>既存のバックアップを上書きする</translation>
     </message>
     <message>
         <location filename="../src/ui/dir_dialog.ui" line="431"/>
@@ -3202,7 +3301,7 @@ backup key</source>
         <location filename="../src/ui/dir_dialog.ui" line="435"/>
         <source>Writing a backup back to the original path.</source>
         <extracomment>Sicherung an den Ursprungsort zurückschreiben</extracomment>
-        <translation>Ripristino di riserva nella posizione originale</translation>
+        <translation>バックアップを元のパスに書き戻しています。</translation>
     </message>
     <message>
         <location filename="../src/ui/dir_dialog.ui" line="459"/>
@@ -3221,19 +3320,19 @@ backup key</source>
         <location filename="../src/ui/mbr_dialog.ui" line="14"/>
         <source>Save / Restore MBR/GPT</source>
         <extracomment>MBR sichern/zurückschreiben</extracomment>
-        <translation>Salva MBR/GPT</translation>
+        <translation>MBR/GPTの保存・復元</translation>
     </message>
     <message>
         <location filename="../src/ui/mbr_dialog.ui" line="27"/>
         <source>Restore only the bootloader area</source>
         <extracomment>nur den Bootloaderbereich wieder herstellen</extracomment>
-        <translation>L&apos;area boot loader non è stato ripristinato.</translation>
+        <translation>ブートローダー領域のみを復元する</translation>
     </message>
     <message>
         <location filename="../src/ui/mbr_dialog.ui" line="32"/>
         <source>Restoring the bootloader area and partition table</source>
         <extracomment>Bootloaderbereich und die Partitionstabelle wieder herstellen</extracomment>
-        <translation>Area Bootloader e ripristinare la tabella delle partizioni</translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../src/ui/mbr_dialog.ui" line="37"/>
@@ -3245,7 +3344,7 @@ backup key</source>
         <location filename="../src/ui/mbr_dialog.ui" line="42"/>
         <source>Restore hidden area. (Without bootloader and without partition table).</source>
         <extracomment>Verborgenen Bereich  wieder herstellen. (Ohne  Bootloader und ohne Partitionstabelle).</extracomment>
-        <translation>Segretamente zona da ripristinare. (Senza un boot loader e senza tabella delle partizioni).</translation>
+        <translation>隠し領域を復元する（ブートローダーおよびパーティションテーブルなし）。.</translation>
     </message>
     <message>
         <location filename="../src/ui/mbr_dialog.ui" line="61"/>
@@ -3391,10 +3490,10 @@ to the original location by default</source>
         <translation>デフォルトで暗号化を有効にする</translation>
     </message>
     <message>
-        <location filename="../src/ui/setting.ui" line="166"/>
-        <source>Archive file size divided on DVD</source>
-        <extracomment>Archiv-Datei auf DVD * Größe aufteilen</extracomment>
-        <translation>DVD に分割されたアーカイブ ファイル サイズ</translation>
+        <location filename="../src/ui/setting.ui" line="205"/>
+        <source>Save PBR by default</source>
+        <extracomment>PBR standradmäßig sichern</extracomment>
+        <translation>PBRをデフォルトで保存する</translation>
     </message>
     <message>
         <location filename="../src/ui/setting.ui" line="310"/>
@@ -3410,16 +3509,16 @@ graphical user interfaces</source>
         <translation>設定を保存する</translation>
     </message>
     <message>
+        <location filename="../src/ui/setting.ui" line="166"/>
+        <source>Save GPT/MBR by default</source>
+        <extracomment>Save GPT/MBR by default</extracomment>
+        <translation>GPT/MBRをデフォルトで保存する</translation>
+    </message>
+    <message>
         <location filename="../src/ui/setting.ui" line="192"/>
         <source>Exit</source>
         <extracomment>Beenden</extracomment>
         <translation>エグジット</translation>
-    </message>
-    <message>
-        <location filename="../src/ui/setting.ui" line="205"/>
-        <source>Safe PBR by default</source>
-        <extracomment>PBR standradmäßig sichern</extracomment>
-        <translation>デフォルトでは 、安全 のPBR</translation>
     </message>
     <message>
         <location filename="../src/ui/setting.ui" line="218"/>

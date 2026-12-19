@@ -78,10 +78,10 @@ protected slots:
    void restore_button();
    void chkkey();
    void chkhidden();
-   void chkGB();
+   int chkgpt(QString disk, QString folder);
+   int state_ermitteln(QString partition);
    QString kernel_version();
    QString linux_version();
-   QString mountpoint(QString uuid);
    QString format(float zahl);
    int pid_ermitteln();
    void del_mediafolder();
@@ -101,7 +101,7 @@ protected slots:
    void finish();
    void file_exist();
    void qt6ct();
-    
+       
 private:
     QFileSystemModel *dirModel;
     QItemSelectionModel *selModel;

@@ -33,7 +33,7 @@ DialogSetting::DialogSetting()
 	connect( cmd_save, SIGNAL( clicked() ), this, SLOT( setting_save())); 
         connect( cmd_zstd, SIGNAL( clicked() ), this, SLOT( zip_setting_einlesen())); 
         connect( cmd_cancel, SIGNAL( clicked() ), this, SLOT(close()));
-        items_font << "9" << "10" << "11" << "12";
+        items_font << "9" << "10" << "11" << "12" << "14" << "16";
         cmb_font->addItems (items_font);
         items_font.clear();
         items_language.clear();
@@ -79,7 +79,7 @@ DialogSetting::DialogSetting()
             cmb_sleep -> setCurrentIndex(4);
         auswertung = setting.value("font").toInt();
         auswertung_font= auswertung;
-        if(auswertung == 0)   //kein Eintrag config-Datei
+        if(auswertung_font == 0)   //kein Eintrag config-Datei
           {
           cmb_font -> setCurrentIndex(2); 
           font_change(11);
@@ -89,10 +89,17 @@ DialogSetting::DialogSetting()
           setting.endGroup();
           }
         else 
+          {
           cmb_font -> setCurrentIndex(auswertung-9);
-        auswertung = setting.value("Kerne").toInt();
-        cmb_Kerne -> setCurrentIndex(auswertung-1); 
-        auswertung = setting.value("overwrite").toInt();
+          if(auswertung == 14)
+            cmb_font -> setCurrentIndex(4);
+          if(auswertung == 16)
+            cmb_font -> setCurrentIndex(5);
+          font_change(auswertung);
+          }
+          auswertung = setting.value("Kerne").toInt();
+          cmb_Kerne -> setCurrentIndex(auswertung-1); 
+          auswertung = setting.value("overwrite").toInt();
         if (auswertung ==1)
            chk_file->setChecked(true); 
         auswertung = setting.value("tip").toInt();
@@ -104,9 +111,9 @@ DialogSetting::DialogSetting()
         auswertung = setting.value("place").toInt();
         if (auswertung ==1)
            chk_folder->setChecked(true); 
-        auswertung = setting.value("split").toInt();
+        auswertung = setting.value("gpt").toInt();
         if (auswertung ==1)
-           chk_split->setChecked(true); 
+           chk_gpt->setChecked(true); 
         auswertung = setting.value("pbr").toInt();
         if (auswertung ==1)
            chk_pbr->setChecked(true);
@@ -133,8 +140,12 @@ int dummy_;
      else
         setting.setValue("Kerne","1");
      dummy_ = cmb_font->currentIndex() + 9;
-     if(auswertung_font != dummy_)
-         font_change(dummy_);
+     int xx = cmb_font->currentIndex();
+     if (xx == 4)
+        dummy_ = cmb_font->currentIndex() + 10;
+     if (xx == 5)
+        dummy_ = cmb_font->currentIndex() + 11;  
+     font_change(dummy_);
      if (cmb_font->currentIndex() > -1)
         setting.setValue("font",cmb_font->currentText());
      else
@@ -164,10 +175,10 @@ int dummy_;
             setting.setValue("place",1);
      else
             setting.setValue("place",0);
-     if (chk_split->checkState()) 
-            setting.setValue("split",1);
+     if (chk_gpt->checkState()) 
+            setting.setValue("gpt",1);
      else
-            setting.setValue("split",0);
+            setting.setValue("gpt",0);
      if (chk_pbr->checkState()) 
             setting.setValue("pbr",1);
      else
@@ -179,7 +190,7 @@ int dummy_;
      if (chk_hidden->checkState()) 
             setting.setValue("hidden",1);
      else
-            setting.setValue("hidden",0);	
+            setting.setValue("hidden",0);
      setting.endGroup();
      QMessageBox::about(this,tr("Note", "Hinweis"),
          tr("The settings have been saved. If the language setting is changed, the program must be restarted.","Die Einstellungen wurden gespeichert. Bei geänderter Spracheinstellung muss das Programm neu gestartet werden.\n"));
@@ -187,7 +198,7 @@ int dummy_;
 
 void DialogSetting::font_change(int size) 
 {
-QString text[300];
+QString text[50];
 QString inhalt[10];
 QString text_;
 QString filename = "/root/.config/qt6ct/qt6ct.conf";
@@ -195,78 +206,103 @@ QFile file(filename);
 QTextStream ds(&file); 
 QString befehl;
 int i = 0;
-int pos = 0;
-int pos1 = 0;
-int pos2 = 0;
-int anzahl = 0;
+QString dummy;
+QString dummy1;
+text[1]="[Appearance]";
+text[2]="color_scheme_path=/usr/share/qt6ct/colors/airy.conf";
+text[3]="custom_palette=false";
+text[4]="fixed=\"Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+text[5]="general=\"Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+text[6]="icon_theme=Adwaita";
+text[7]="standard_dialogs=default";
+text[8]="style=Fusion";
+text[9]= "";
+text[10]="[Fonts]";
+text[11] ="fixed=\"Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+text[12]="general=\"Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+text[13]= "";
+text[14]="[Interface]";
+text[15]="activate_item_on_single_click=1";
+text[16]="buttonbox_layout=0";
+text[17]="cursor_flash_time=1000";
+text[18]="dialog_buttons_have_icons=1";
+text[19]="double_click_interval=400";
+text[20]="gui_effects=@Invalid()";
+text[21]="keyboard_scheme=2";
+text[22]="menus_have_icons=true";
+text[23]="show_shortcuts_in_context_menus=true";
+text[24]="stylesheets=@Invalid()";
+text[25]="toolbutton_style=4";
+text[26]="underline_shortcut=1";
+text[27]="wheel_scroll_lines=3";
+text[28]= "";
+text[29]="[Troubleshooting]";
+text[30]="force_raster_widgets=1";
+text[31]="ignored_applications=@Invalid()";
+QSettings setting("qt5-fsarchiver", "qt5-fsarchiver");
+setting.beginGroup("Basiseinstellungen");
+setting.setValue("big","0"); 
+setting.endGroup(); 
 
 switch (size)
    {
    case 9: 
      {
-     inhalt[0] =  "fixed=\"Noto Sans,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\"";
-     inhalt[1] =  "general=\"Noto Sans,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\"";
-     inhalt[2] =  "fixed=\"Noto Sans,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
-     inhalt[3] =  "general=\"Noto Sans,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     inhalt[0] =  "fixed=\"Noto Sans,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     inhalt[1] =  "general=\"Noto Sans,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
      break;
      }
    case 10: 
      {
-     inhalt[0] =  "fixed=\"Noto Sans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\"";
-     inhalt[1] =  "general=\"Noto Sans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\"";
-     inhalt[2] =  "fixed=\"Noto Sans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
-     inhalt[3] =  "general=\"Noto Sans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     inhalt[0] =  "fixed=\"Noto Sans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     inhalt[1] =  "general=\"Noto Sans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
      break;
      } 
    case 11: 
      {
-     inhalt[0] =  "fixed=\"Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\"";
-     inhalt[1] =  "general=\"Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\"";
-     inhalt[2] =  "fixed=\"Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
-     inhalt[3] =  "general=\"Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     inhalt[0] =  "fixed=\"Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     inhalt[1] =  "general=\"Noto Sans,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     QSettings setting("qt5-fsarchiver", "qt5-fsarchiver");
+     setting.beginGroup("Basiseinstellungen");
+     setting.setValue("big","11"); 
+     setting.endGroup(); 
      break;
      }  
    case 12: 
      {
-     inhalt[0] =  "fixed=\"Noto Sans,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\"";
-     inhalt[1] =  "general=\"Noto Sans,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1\"";
-     inhalt[2] =  "fixed=\"Noto Sans,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
-     inhalt[3] =  "general=\"Noto Sans,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     inhalt[0] =  "fixed=\"Noto Sans,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     inhalt[1] =  "general=\"Noto Sans,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
      break;
-     }        
+     } 
+   case 14: 
+     {
+     inhalt[0] =  "fixed=\"Noto Sans,14,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     inhalt[1] =  "general=\"Noto Sans,14,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     break;
+     } 
+   case 16: 
+     {
+     inhalt[0] =  "fixed=\"Noto Sans,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     inhalt[1] =  "general=\"Noto Sans,16,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,Regular\"";
+     break;
+     }          
     }
-
-if (file.open(QIODevice::ReadWrite | QIODevice::Text)) 
+    QDir dir1("/root/.config/qt6ct");
+    if (!dir1.exists())
        {
-        QThread::msleep(100);
-        text_ = ds.readLine();
-       	while (!ds.atEnd())
-      	   {
-           text[i] = text_;
-           pos = text[i].indexOf("fixed");
-           pos1 = text[i].indexOf("Regular");
-           pos2 = text[i].indexOf("general");
-           if(pos > -1 && pos1 == -1)
-              text[i]= inhalt[0];
-           if(pos2 > -1 && pos1 == -1)
-              text[i]= inhalt[1];
-           if(pos > -1 && pos1 > -1)
-              text[i]= inhalt[2];
-           if(pos2 > -1 && pos1 > -1) 
-              text[i]= inhalt[3]; 
-           i++; 
-           text_ = ds.readLine();
-           } 
-   	file.close();
-   	}
-   	anzahl = i;
+       befehl = "mkdir /root/.config/qt6ct/";
+       if(system (befehl.toLatin1().data()))
+          befehl = "";
+       }   
+        text[11] = inhalt[0];
+        text[12] = inhalt[1];
         befehl = "rm filename 2>/dev/null";
         if(system (befehl.toLatin1().data()))
                 befehl = ""; 
         if(file.open(QIODevice::ReadWrite | QIODevice::Text))
 	   {
-           for(i=0; i < anzahl +1; i++)
-              ds << text[i] + "\n";
+           for(i=1; i < 32; i++)
+               ds << text[i] + "\n";
            file.close();
            } 
 }   

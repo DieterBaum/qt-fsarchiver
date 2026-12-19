@@ -42,6 +42,7 @@ public slots:
         void disk_exist();
         void disk_art();
         void folder_expand();
+        void Zeit_auslesen_mbr();
 
 private:
     QFileSystemModel *dirModel;

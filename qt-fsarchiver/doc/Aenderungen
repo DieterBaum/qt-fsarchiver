@@ -1,6 +1,14 @@
 ==================================================================================================
 * qt-fsarchiver: Grafische Oberfläche für fsarchiver [http://wiki.ubuntuusers.de/qt-fsarchiver] 
 ==================================================================================================
+* qt-fsarchiver-2.8.9-3 30. November 2026
+    - Per Checkbox kann ausgewählt werden, dass bei der Sicherung  von Partitionben GPT oder MBR mit gesichert wird.
+    - Die Schriftgröße der Menüs kann zwichen 9 pt und 16 pt gewählt werden.
+    - Die Aufteilung der Sicherungsdateien in 4 GB Größen (für DVD's) wurde entfernt.
+    - Das Zurückschreiben einer Partition per Auftrag wurde entfernt.
+    - kleinere Korrekturen
+* qt-fsarchiver-2.8.9-2 17. Juli 2026
+    - Korrekturen im Aufgabenbereich.
 * qt-fsarchiver-2.8.9-1 15. Mai 2026.
     - kleinere Korrekturen.
 * qt-fsarchiver-2.8.9-0 15. Februar 2026.

@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>576</width>
-    <height>380</height>
+    <width>786</width>
+    <height>435</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -16,10 +16,10 @@
   <widget class="QPushButton" name="cmd_cancel">
    <property name="geometry">
     <rect>
-     <x>330</x>
-     <y>330</y>
-     <width>221</width>
-     <height>25</height>
+     <x>470</x>
+     <y>380</y>
+     <width>271</width>
+     <height>35</height>
     </rect>
    </property>
    <property name="text">
@@ -29,10 +29,10 @@
   <widget class="QPushButton" name="cmd_del">
    <property name="geometry">
     <rect>
-     <x>330</x>
-     <y>270</y>
-     <width>221</width>
-     <height>25</height>
+     <x>470</x>
+     <y>280</y>
+     <width>271</width>
+     <height>35</height>
     </rect>
    </property>
    <property name="text">
@@ -44,7 +44,7 @@
     <rect>
      <x>40</x>
      <y>50</y>
-     <width>511</width>
+     <width>711</width>
      <height>201</height>
     </rect>
    </property>
@@ -52,10 +52,10 @@
   <widget class="QPushButton" name="cmd_del_all">
    <property name="geometry">
     <rect>
-     <x>330</x>
-     <y>300</y>
-     <width>221</width>
-     <height>25</height>
+     <x>470</x>
+     <y>330</y>
+     <width>271</width>
+     <height>35</height>
     </rect>
    </property>
    <property name="text">
@@ -78,8 +78,8 @@
   <widget class="QPushButton" name="cmd_listWidget">
    <property name="geometry">
     <rect>
-     <x>360</x>
-     <y>330</y>
+     <x>500</x>
+     <y>390</y>
      <width>21</width>
      <height>25</height>
     </rect>
@@ -91,10 +91,10 @@
   <widget class="QComboBox" name="cmb_anzahl">
    <property name="geometry">
     <rect>
-     <x>270</x>
+     <x>370</x>
      <y>280</y>
-     <width>41</width>
-     <height>25</height>
+     <width>71</width>
+     <height>30</height>
     </rect>
    </property>
   </widget>
@@ -102,8 +102,8 @@
    <property name="geometry">
     <rect>
      <x>40</x>
-     <y>260</y>
-     <width>221</width>
+     <y>265</y>
+     <width>311</width>
      <height>51</height>
     </rect>
    </property>
@@ -119,9 +119,9 @@ backup files</string>
    <property name="geometry">
     <rect>
      <x>40</x>
-     <y>314</y>
-     <width>281</width>
-     <height>41</height>
+     <y>340</y>
+     <width>391</width>
+     <height>71</height>
     </rect>
    </property>
    <property name="text">

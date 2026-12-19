@@ -5,128 +5,130 @@
     <name>DialogClone</name>
     <message>
         <location filename="../src/clone.cpp" line="112"/>
-        <location filename="../src/clone.cpp" line="754"/>
+        <location filename="../src/clone.cpp" line="808"/>
         <source>Clone Harddrive</source>
         <comment>Festplatte klonen</comment>
         <translation>Klon harddisk</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="293"/>
-        <location filename="../src/clone.cpp" line="510"/>
-        <location filename="../src/clone.cpp" line="571"/>
+        <location filename="../src/clone.cpp" line="295"/>
+        <location filename="../src/clone.cpp" line="537"/>
+        <location filename="../src/clone.cpp" line="600"/>
         <source>already saved</source>
         <comment>bereits gesichert</comment>
         <translation>sudah disimpan</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="297"/>
-        <location filename="../src/clone.cpp" line="301"/>
+        <location filename="../src/clone.cpp" line="299"/>
+        <location filename="../src/clone.cpp" line="303"/>
         <location filename="../src/clone.cpp" line="352"/>
         <location filename="../src/clone.cpp" line="361"/>
-        <location filename="../src/clone.cpp" line="377"/>
-        <location filename="../src/clone.cpp" line="406"/>
-        <location filename="../src/clone.cpp" line="410"/>
-        <location filename="../src/clone.cpp" line="440"/>
-        <location filename="../src/clone.cpp" line="464"/>
-        <location filename="../src/clone.cpp" line="524"/>
-        <location filename="../src/clone.cpp" line="529"/>
-        <location filename="../src/clone.cpp" line="581"/>
-        <location filename="../src/clone.cpp" line="585"/>
-        <location filename="../src/clone.cpp" line="615"/>
-        <location filename="../src/clone.cpp" line="634"/>
-        <location filename="../src/clone.cpp" line="669"/>
-        <location filename="../src/clone.cpp" line="673"/>
-        <location filename="../src/clone.cpp" line="709"/>
-        <location filename="../src/clone.cpp" line="741"/>
-        <location filename="../src/clone.cpp" line="926"/>
-        <location filename="../src/clone.cpp" line="1121"/>
-        <location filename="../src/clone.cpp" line="1126"/>
-        <location filename="../src/clone.cpp" line="1131"/>
-        <location filename="../src/clone.cpp" line="1138"/>
-        <location filename="../src/clone.cpp" line="1145"/>
-        <location filename="../src/clone.cpp" line="1152"/>
-        <location filename="../src/clone.cpp" line="1200"/>
-        <location filename="../src/clone.cpp" line="1205"/>
-        <location filename="../src/clone.cpp" line="1212"/>
-        <location filename="../src/clone.cpp" line="1218"/>
-        <location filename="../src/clone.cpp" line="2008"/>
-        <location filename="../src/clone.cpp" line="2021"/>
+        <location filename="../src/clone.cpp" line="378"/>
+        <location filename="../src/clone.cpp" line="404"/>
+        <location filename="../src/clone.cpp" line="433"/>
+        <location filename="../src/clone.cpp" line="437"/>
+        <location filename="../src/clone.cpp" line="467"/>
+        <location filename="../src/clone.cpp" line="491"/>
+        <location filename="../src/clone.cpp" line="551"/>
+        <location filename="../src/clone.cpp" line="556"/>
+        <location filename="../src/clone.cpp" line="610"/>
+        <location filename="../src/clone.cpp" line="614"/>
+        <location filename="../src/clone.cpp" line="644"/>
+        <location filename="../src/clone.cpp" line="661"/>
+        <location filename="../src/clone.cpp" line="688"/>
+        <location filename="../src/clone.cpp" line="723"/>
+        <location filename="../src/clone.cpp" line="727"/>
+        <location filename="../src/clone.cpp" line="763"/>
+        <location filename="../src/clone.cpp" line="795"/>
+        <location filename="../src/clone.cpp" line="980"/>
+        <location filename="../src/clone.cpp" line="1175"/>
+        <location filename="../src/clone.cpp" line="1180"/>
+        <location filename="../src/clone.cpp" line="1185"/>
+        <location filename="../src/clone.cpp" line="1192"/>
+        <location filename="../src/clone.cpp" line="1199"/>
+        <location filename="../src/clone.cpp" line="1206"/>
+        <location filename="../src/clone.cpp" line="1254"/>
+        <location filename="../src/clone.cpp" line="1259"/>
+        <location filename="../src/clone.cpp" line="1266"/>
+        <location filename="../src/clone.cpp" line="1272"/>
+        <location filename="../src/clone.cpp" line="2068"/>
+        <location filename="../src/clone.cpp" line="2081"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>Catatan</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="434"/>
-        <location filename="../src/clone.cpp" line="703"/>
+        <location filename="../src/clone.cpp" line="461"/>
+        <location filename="../src/clone.cpp" line="757"/>
         <source> Do you want to continue restore?</source>
         <comment> überein. Wollen Sie trotzdem die Wiederherstellung durchführen?</comment>
         <translation>Apakah Anda benar-benar ingin menulis kembali gambar partisi?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="524"/>
-        <location filename="../src/clone.cpp" line="581"/>
-        <location filename="../src/clone.cpp" line="669"/>
+        <location filename="../src/clone.cpp" line="551"/>
+        <location filename="../src/clone.cpp" line="610"/>
+        <location filename="../src/clone.cpp" line="723"/>
         <source>You must select a hard drive.</source>
         <comment>Sie müssen eine Festplatte auswählen.
 </comment>
         <translation>Anda harus memilih sebuah hard drive.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="529"/>
+        <location filename="../src/clone.cpp" line="556"/>
         <source>The selected hard drive is too small.</source>
         <comment>Die gewählte Festplatte ist zu klein.
 </comment>
         <translation>Hard drive dipilih terlalu kecil.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="440"/>
-        <location filename="../src/clone.cpp" line="709"/>
+        <location filename="../src/clone.cpp" line="467"/>
+        <location filename="../src/clone.cpp" line="763"/>
         <source>There is a root or home partition on the hard disk. You must use a live DVD.</source>
         <comment>Auf der Festplatte ist eine root- oder home Partition. Sie müssen eine Live-CD benutzen.
 </comment>
         <translation>Pada hard drive ada akar atau home partisi. Anda harus perlu sebuah live CD.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="543"/>
+        <location filename="../src/clone.cpp" line="570"/>
         <source> Do you want really clone the hard drive? All dates on  </source>
         <comment> Wollen Sie wirklich die Festplatte klonen? Alle Daten auf der Festplatte </comment>
         <translation> Apakah Anda ingin benar-benar mengkloning hard drive? Semua tanggal  </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="543"/>
+        <location filename="../src/clone.cpp" line="570"/>
         <source> are deleted!</source>
         <comment> werden gelöscht!</comment>
         <translation> dihapus!</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="301"/>
-        <location filename="../src/clone.cpp" line="585"/>
+        <location filename="../src/clone.cpp" line="303"/>
+        <location filename="../src/clone.cpp" line="614"/>
         <source>You must select a folder.</source>
         <comment>Sie müssen ein Verzeichnis auswählen.
 </comment>
         <translation>Anda harus memilih folder.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="606"/>
+        <location filename="../src/clone.cpp" line="635"/>
         <source>Do you really want to create an image of the hard disk?</source>
         <comment> Wollen Sie wirklich ein Abbild der Festplatte erstellen? </comment>
         <translation>Apakah Anda ingin benar-benar dibangun sebuah gambar dari hard drive?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="659"/>
+        <location filename="../src/clone.cpp" line="713"/>
         <source>already written back.</source>
         <comment>bereits zurückgeschrieben</comment>
         <translation>sudah pulih</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="297"/>
+        <location filename="../src/clone.cpp" line="299"/>
         <source>You must select a partition.</source>
         <comment>Sie müssen eine Partition auswählen.
 </comment>
         <translation>Anda harus memilih partisi.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="332"/>
+        <location filename="../src/clone.cpp" line="334"/>
         <source>Do you really want to create an image of a partition?  </source>
         <comment> Wollen Sie wirklich ein Abbild einer Partition erstellen? </comment>
         <translation>Apakah Anda benar-benar ingin membuat citra partisi?</translation>
@@ -140,54 +142,54 @@
         <translation>Pencadangan dibatalkan oleh pengguna</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="401"/>
+        <location filename="../src/clone.cpp" line="428"/>
         <source>already restored</source>
         <comment>bereits zurückgeschrieben</comment>
         <translation>sudah dipulihkan</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="406"/>
+        <location filename="../src/clone.cpp" line="433"/>
         <source>You must select a partition.</source>
         <comment>Sie müssen eine Partitiom auswählen.
 </comment>
         <translation>Anda harus memilih partisi.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="410"/>
+        <location filename="../src/clone.cpp" line="437"/>
         <source>You must select a part.fsa file or an part.fsa.gz file.</source>
         <comment>Sie müssen eine part.fsa- oder eine part.fsa.gz-Datei auswählen.
 </comment>
         <translation>Anda harus memilih file part.fsa atau file part.fsa.gz.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="433"/>
+        <location filename="../src/clone.cpp" line="460"/>
         <source>Partition to restore </source>
         <comment>Die wiederherzustellende Partition </comment>
         <translation>Partisi yang akan dipulihkan</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="434"/>
+        <location filename="../src/clone.cpp" line="461"/>
         <source> does not match the backed up partition.</source>
         <comment> stimmt nicht mit der gesicherten </comment>
-        <translation> does not coincide with the saved  </translation>
+        <translation> tidak sesuai dengan partisi yang telah dicadangkan.  </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="465"/>
+        <location filename="../src/clone.cpp" line="492"/>
         <source>The write back was aborted by the user.
 </source>
         <comment>Das Zurückschreiben wurde vom Benutzer abgebrochen
 </comment>
-        <translation>The restore was canceled by user
+        <translation>Proses penulisan ulang dibatalkan oleh pengguna.
 </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="470"/>
+        <location filename="../src/clone.cpp" line="497"/>
         <source>Do you really want to write back an image of a partition? </source>
         <comment> Wollen Sie wirklich ein Abbild einer Partition zurückschreiben? </comment>
         <translation>Anda harus memilih hard drive.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="591"/>
+        <location filename="../src/clone.cpp" line="620"/>
         <source>There is a root or home partition on the hard disk. Do you want to continue?</source>
         <comment>Auf der Festplatte ist eine root- oder home Partition. Wollen Sie fortfahren?
 </comment>
@@ -195,262 +197,276 @@
     </message>
     <message>
         <location filename="../src/clone.cpp" line="362"/>
-        <location filename="../src/clone.cpp" line="616"/>
+        <location filename="../src/clone.cpp" line="645"/>
         <source>There is not enough space on the hard disk for the backup. The backup is canceled.</source>
         <comment>Auf der Festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.
 </comment>
         <translation>Tidak ada cukup ruang pada hard drive untuk pencadangan. Pencadangan dibatalkan.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="673"/>
+        <location filename="../src/clone.cpp" line="379"/>
+        <location filename="../src/clone.cpp" line="662"/>
+        <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >Hard disk eksternal USB/flash drive </translation>
+    </message>
+    <message>
+        <location filename="../src/clone.cpp" line="380"/>
+        <location filename="../src/clone.cpp" line="663"/>
+        <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation > tidak tersedia. Anda harus memilih direktori cadangan yang baru.</translation>
+    </message>
+    <message>
+        <location filename="../src/clone.cpp" line="727"/>
         <source>You must select a gz.fsa file or an img.fsa file.</source>
         <comment>Sie müssen eine gz.fsa- oder eine img.fsa-Datei auswählen.
 </comment>
         <translation>Anda harus memilih berkas gz.fsa atau img.fsa file.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="702"/>
+        <location filename="../src/clone.cpp" line="756"/>
         <source>The disk to be recovered </source>
         <comment>Die wiederherzustellende Festplatte </comment>
         <translation>Disk yang akan dipulihkan</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="703"/>
+        <location filename="../src/clone.cpp" line="757"/>
         <source> does not coincide with the saved </source>
         <comment> stimmt nicht mit der gesicherten </comment>
         <translation>Apakah Anda ingin melanjutkan pemulihan?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="721"/>
+        <location filename="../src/clone.cpp" line="775"/>
         <source>Do you really want to write back an image of the hard disk? </source>
         <comment> Wollen Sie wirklich ein Abbild der Festplatte zurückschreiben? </comment>
         <translation> Apakah Anda ingin benar-benar mengembalikan gambar dari hard drive? </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="742"/>
-        <location filename="../src/clone.cpp" line="2010"/>
-        <location filename="../src/clone.cpp" line="2023"/>
+        <location filename="../src/clone.cpp" line="796"/>
+        <location filename="../src/clone.cpp" line="2070"/>
+        <location filename="../src/clone.cpp" line="2083"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>Ya</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="743"/>
-        <location filename="../src/clone.cpp" line="2009"/>
-        <location filename="../src/clone.cpp" line="2022"/>
+        <location filename="../src/clone.cpp" line="797"/>
+        <location filename="../src/clone.cpp" line="2069"/>
+        <location filename="../src/clone.cpp" line="2082"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>Tidak</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="773"/>
+        <location filename="../src/clone.cpp" line="827"/>
         <source>Save Harddrive Image</source>
         <comment>Festplatten Abbild erstellen</comment>
         <translation>Simpan gambar harddisk</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1286"/>
-        <location filename="../src/clone.cpp" line="1311"/>
+        <location filename="../src/clone.cpp" line="1340"/>
+        <location filename="../src/clone.cpp" line="1365"/>
         <source>Warning: This is a live backup. Do not exit the program. The system could be destroyed. Do you want to quit anyway?</source>
         <comment>Warnung: Das ist eine Live-Sicherung. Beenden Sie nicht das Programm. Das System könnte zerstört werden. Wollen Sie trotzdem beenden?</comment>
         <translation>Peringatan: Ini adalah cadangan langsung. Jangan keluar dari program. Sistem dapat rusak. Apakah Anda tetap ingin keluar?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1772"/>
+        <location filename="../src/clone.cpp" line="1826"/>
         <source>gzip-standard</source>
         <comment>gzip-standard</comment>
         <translation>Tanpa kompresi</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1776"/>
+        <location filename="../src/clone.cpp" line="1830"/>
         <source>No compression</source>
         <comment>keine Kompressiom</comment>
         <translation>Nama file cadangan:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1779"/>
+        <location filename="../src/clone.cpp" line="1833"/>
         <source>Backup file name: </source>
         <comment>Sicherungsdateiname: </comment>
         <translation>Nama partisi:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1780"/>
+        <location filename="../src/clone.cpp" line="1834"/>
         <source>Partition  name: </source>
         <comment>Partitionsname: </comment>
         <translation>Jenis partisi:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1781"/>
+        <location filename="../src/clone.cpp" line="1835"/>
         <source>Partition type: </source>
         <comment>Partitionsart: </comment>
         <translation>UUID:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1782"/>
+        <location filename="../src/clone.cpp" line="1836"/>
         <source>UUID: </source>
         <translation>Deskripsi:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1782"/>
+        <location filename="../src/clone.cpp" line="1836"/>
         <source>Description: </source>
         <comment>Bezeichnung: </comment>
         <translation>Ukuran partisi:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1783"/>
+        <location filename="../src/clone.cpp" line="1837"/>
         <source>Partition size: </source>
         <comment>Partitionsgröße: </comment>
         <translation>Penetapan partisi:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1783"/>
-        <location filename="../src/clone.cpp" line="1784"/>
+        <location filename="../src/clone.cpp" line="1837"/>
+        <location filename="../src/clone.cpp" line="1838"/>
         <source>Assignment of the partition: </source>
         <comment>Belegung der Partition: </comment>
         <translation>Kompresi:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1784"/>
+        <location filename="../src/clone.cpp" line="1838"/>
         <source>Compression: </source>
         <comment>Kompression: </comment>
         <translation>Perkiraan ukuran file gambar:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1785"/>
+        <location filename="../src/clone.cpp" line="1839"/>
         <source>Approximate image file sizes: </source>
         <comment>ungefähre Sicherungsdateigröße: </comment>
         <translation>Jalur file cadangan:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1797"/>
+        <location filename="../src/clone.cpp" line="1851"/>
         <source>Path of the backup file: </source>
         <comment>Pfad der Sicherungsdatei: </comment>
         <translation>Jalur file cadangan:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1798"/>
+        <location filename="../src/clone.cpp" line="1852"/>
         <source>Free space on the hard disk to be backed up to: </source>
         <comment>Freier Speicherplatz auf der Festplatte auf die gesichert wird: </comment>
         <translation>Ruang kosong pada hard disk yang akan dicadangkan:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1801"/>
+        <location filename="../src/clone.cpp" line="1855"/>
         <source>Other notes: </source>
         <comment>weitere Hinweise:</comment>
         <translation>partisi yang akan dilindungi/dijamin: / (direktori sistem root)</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1786"/>
+        <location filename="../src/clone.cpp" line="1840"/>
         <source>to be protected/secured partition: / (root system directory) </source>
         <comment>zu sichernde / gesicherte Partition: / (Wurzel-Systemverzeichnis) </comment>
         <translation>Sistem operasi:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1288"/>
-        <location filename="../src/clone.cpp" line="1313"/>
+        <location filename="../src/clone.cpp" line="1342"/>
+        <location filename="../src/clone.cpp" line="1367"/>
         <source>Do you really want to stop the backup or restore of the partition or a hard disk?</source>
         <comment>Wollen Sie wirklich die Sicherung oder Wiederherstellung der Partition oder der Festplatte beenden?</comment>
         <translation>Apakah Anda benar-benar ingin menghentikan pencadangan atau pemulihan partisi atau hard disk?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1791"/>
+        <location filename="../src/clone.cpp" line="1845"/>
         <source>Operating system: </source>
         <comment>Betriebsystem: </comment>
         <translation>Kernel:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1791"/>
+        <location filename="../src/clone.cpp" line="1845"/>
         <source>Kernel: </source>
         <translation>partisi yang akan dilindungi/dijamin: /home</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1793"/>
+        <location filename="../src/clone.cpp" line="1847"/>
         <source>to be protected/secured partition: /home</source>
         <comment>zu sichernde/gesicherte Partition: /home</comment>
         <translation>MB</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1852"/>
+        <location filename="../src/clone.cpp" line="1906"/>
         <source> MB</source>
         <translation>MB</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1863"/>
+        <location filename="../src/clone.cpp" line="1917"/>
         <source> TB</source>
         <translation>TB</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1874"/>
+        <location filename="../src/clone.cpp" line="1928"/>
         <source> GB</source>
         <translation>GB</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="377"/>
-        <location filename="../src/clone.cpp" line="634"/>
+        <location filename="../src/clone.cpp" line="404"/>
+        <location filename="../src/clone.cpp" line="688"/>
         <source>The backup of the hard disk image was not successful.</source>
         <comment>Das Sichern des Abbildes der Festplatte war nicht erfolgreich.
 </comment>
         <translation>Pencadangan citra hard disk tidak berhasil.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1205"/>
+        <location filename="../src/clone.cpp" line="1259"/>
         <source>The recovery of the partition image was successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Partition war erfolgreich.</comment>
         <translation>Pemulihan citra hard disk tidak berhasil.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1212"/>
+        <location filename="../src/clone.cpp" line="1266"/>
         <source>Hard disk image recovery was not successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Festplatte war nicht erfolgreich.</comment>
         <translation>Pemulihan citra partisi tidak berhasil.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1218"/>
+        <location filename="../src/clone.cpp" line="1272"/>
         <source>The recovery of the partition image was not successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Partition war nicht erfolgreich.</comment>
         <translation>lz4</translation>
     </message>
     <message>
         <location filename="../src/clone.cpp" line="126"/>
-        <location filename="../src/clone.cpp" line="759"/>
-        <location filename="../src/clone.cpp" line="778"/>
-        <location filename="../src/clone.cpp" line="800"/>
+        <location filename="../src/clone.cpp" line="813"/>
+        <location filename="../src/clone.cpp" line="832"/>
+        <location filename="../src/clone.cpp" line="854"/>
         <source>Exist harddrive</source>
         <comment>Existierende Festplatte</comment>
         <translation>Tulis kembali citra hard disk</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="794"/>
+        <location filename="../src/clone.cpp" line="848"/>
         <source>Write hard disk image back</source>
         <comment>Festplatten Abbild zurückschreiben</comment>
         <translation>Mengembalikan gambar harddisk</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="818"/>
+        <location filename="../src/clone.cpp" line="872"/>
         <source>Save Partition Image</source>
         <comment>Image einer Partition erstellen</comment>
         <translation>Simpan Citra Partisi</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="820"/>
+        <location filename="../src/clone.cpp" line="874"/>
         <source>Save Partition Image</source>
         <comment>Partition Abbild erstellen</comment>
         <translation>Simpan Citra Partisi</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="834"/>
+        <location filename="../src/clone.cpp" line="888"/>
         <source>Writing back the image of a partition</source>
         <comment>Image einer Partition zurückschreiben</comment>
         <translation>Menulis kembali citra partisi</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="836"/>
+        <location filename="../src/clone.cpp" line="890"/>
         <source>Writing back the image of a partition</source>
         <comment>Partition Abbild zurückschreiben</comment>
         <translation>Menulis kembali citra partisi</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="927"/>
+        <location filename="../src/clone.cpp" line="981"/>
         <source>You have selected a directory. You must select a gz.fsa file.
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen eine gz.fsa Datei auswählen
@@ -459,59 +475,59 @@
 </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1121"/>
+        <location filename="../src/clone.cpp" line="1175"/>
         <source>The cloning of the hard disk was successful.</source>
         <comment>Das Klonen der Festplatte war erfolgreich.
 </comment>
         <translation>Clone hard drive adalah berhasil.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="308"/>
+        <location filename="../src/clone.cpp" line="310"/>
         <source>There is a root or home partition. Do you want to continue?</source>
         <comment>Es ist eine root- oder home Partition vorhanden. Wollen Sie fortfahren?
 </comment>
         <translation>Ada partisi root atau home pada hard disk. Anda harus menggunakan DVD live.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="537"/>
+        <location filename="../src/clone.cpp" line="564"/>
         <source>There is a root or home partition on the hard disk. Do you want to continue?</source>
         <comment>Auf der Festplatte ist eine root- oder home Partition. Wollen Sie fortfahren.
 </comment>
         <translation>Ada partisi root atau home pada hard disk. Apakah Anda ingin melanjutkan?</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1126"/>
+        <location filename="../src/clone.cpp" line="1180"/>
         <source>The backup of the hard disk image was successful.</source>
         <comment>Das Sichern des Abbildes der Festplatte war erfolgreich.</comment>
         <translation>Pencadangan citra hard disk berhasil.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1131"/>
+        <location filename="../src/clone.cpp" line="1185"/>
         <source>The backup of the image of the partition was successful.</source>
         <comment>Die Sichern des Abbildes der Partition war erfolgreich.</comment>
         <translation>Pencadangan citra partisi berhasil.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1138"/>
+        <location filename="../src/clone.cpp" line="1192"/>
         <source>The cloning of the hard disk was not successful.</source>
         <comment>Das Klonen der Festplatte war nicht erfolgreich.
 </comment>
         <translation>Clone hard drive itu tidak berhasil.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1145"/>
+        <location filename="../src/clone.cpp" line="1199"/>
         <source>The backup of the hard disk image was not successful.</source>
         <comment>Die Sichern des Abbildes der Festplatte war nicht erfolgreich.</comment>
         <translation>Pencadangan citra hard disk tidak berhasil.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1152"/>
+        <location filename="../src/clone.cpp" line="1206"/>
         <source>Saving the image of the partition was not successful.</source>
         <comment>Die Sichern des Abbildes der Partition war nicht erfolgreich.</comment>
         <translation>Penyimpanan citra partisi tidak berhasil.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1200"/>
+        <location filename="../src/clone.cpp" line="1254"/>
         <source>The hard disk image recovery was successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Festplatte war erfolgreich</comment>
         <translation>Pemulihan citra hard disk berhasil.</translation>
@@ -640,45 +656,46 @@ Direktori cadangan</translation>
         <translation>Lokasi (jalur) pemulihan</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="244"/>
-        <location filename="../src/dir.cpp" line="250"/>
-        <location filename="../src/dir.cpp" line="256"/>
-        <location filename="../src/dir.cpp" line="262"/>
-        <location filename="../src/dir.cpp" line="302"/>
-        <location filename="../src/dir.cpp" line="318"/>
-        <location filename="../src/dir.cpp" line="341"/>
+        <location filename="../src/dir.cpp" line="245"/>
+        <location filename="../src/dir.cpp" line="251"/>
+        <location filename="../src/dir.cpp" line="257"/>
+        <location filename="../src/dir.cpp" line="263"/>
+        <location filename="../src/dir.cpp" line="303"/>
+        <location filename="../src/dir.cpp" line="319"/>
+        <location filename="../src/dir.cpp" line="342"/>
         <location filename="../src/dir.cpp" line="363"/>
-        <location filename="../src/dir.cpp" line="370"/>
-        <location filename="../src/dir.cpp" line="376"/>
-        <location filename="../src/dir.cpp" line="382"/>
         <location filename="../src/dir.cpp" line="389"/>
-        <location filename="../src/dir.cpp" line="403"/>
-        <location filename="../src/dir.cpp" line="414"/>
-        <location filename="../src/dir.cpp" line="421"/>
-        <location filename="../src/dir.cpp" line="541"/>
-        <location filename="../src/dir.cpp" line="546"/>
-        <location filename="../src/dir.cpp" line="560"/>
-        <location filename="../src/dir.cpp" line="599"/>
-        <location filename="../src/dir.cpp" line="603"/>
-        <location filename="../src/dir.cpp" line="616"/>
-        <location filename="../src/dir.cpp" line="622"/>
-        <location filename="../src/dir.cpp" line="628"/>
-        <location filename="../src/dir.cpp" line="632"/>
-        <location filename="../src/dir.cpp" line="636"/>
-        <location filename="../src/dir.cpp" line="802"/>
+        <location filename="../src/dir.cpp" line="396"/>
+        <location filename="../src/dir.cpp" line="402"/>
+        <location filename="../src/dir.cpp" line="408"/>
+        <location filename="../src/dir.cpp" line="415"/>
+        <location filename="../src/dir.cpp" line="429"/>
+        <location filename="../src/dir.cpp" line="440"/>
+        <location filename="../src/dir.cpp" line="447"/>
+        <location filename="../src/dir.cpp" line="567"/>
+        <location filename="../src/dir.cpp" line="572"/>
+        <location filename="../src/dir.cpp" line="586"/>
+        <location filename="../src/dir.cpp" line="625"/>
+        <location filename="../src/dir.cpp" line="629"/>
+        <location filename="../src/dir.cpp" line="642"/>
+        <location filename="../src/dir.cpp" line="648"/>
+        <location filename="../src/dir.cpp" line="654"/>
+        <location filename="../src/dir.cpp" line="658"/>
+        <location filename="../src/dir.cpp" line="662"/>
+        <location filename="../src/dir.cpp" line="828"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>Catatan</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="619"/>
+        <location filename="../src/dir.cpp" line="645"/>
         <source> links were not correctly restored. The restoring of the lists was only partially successful</source>
         <comment> Links wurden nicht korrekt wiederhergestellt. Die Wiederherstellung der Verzeichnisse war nur teilweise erfolgreich
 </comment>
         <translation>tautan tidak dipulihkan dengan benar. Pemulihan daftar hanya berhasil sebagian</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="245"/>
+        <location filename="../src/dir.cpp" line="246"/>
         <source>No encryption key was specified.
 </source>
         <comment>Es wurde kein Schlüssel für die Verschlüsselung angegeben.
@@ -687,7 +704,7 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="251"/>
+        <location filename="../src/dir.cpp" line="252"/>
         <source>Please select the directory in which the directory or file to be backed up is to be written.
 </source>
         <comment>Bitte wählen Sie das Verzeichnis aus, in das das zu sichernde Verzeichnis bzw die zu sichernde Datei geschrieben werden soll.
@@ -695,7 +712,7 @@ Direktori cadangan</translation>
         <translation>Pilih direktori atau berkas yang akan dicadangkan.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="257"/>
+        <location filename="../src/dir.cpp" line="258"/>
         <source>Please select the directory or file to be backed up.
 </source>
         <comment>Bitte wählen Sie das zu sichernde Verzeichnis bzw. die zu sichernde Datei aus.
@@ -704,7 +721,7 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="263"/>
+        <location filename="../src/dir.cpp" line="264"/>
         <source>You have selected a file. You must select a directory
 </source>
         <comment>Sie haben eine Datei ausgewählt. Sie müssen ein Verzeichnis auswählen
@@ -713,8 +730,8 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="303"/>
-        <location filename="../src/dir.cpp" line="415"/>
+        <location filename="../src/dir.cpp" line="304"/>
+        <location filename="../src/dir.cpp" line="441"/>
         <source>The key length must be between 6 and 64 characters
 </source>
         <comment>Die Schlüssellänge muss zwischen 6 und 64 Zeichen sein
@@ -723,21 +740,21 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="309"/>
-        <location filename="../src/dir.cpp" line="312"/>
+        <location filename="../src/dir.cpp" line="310"/>
+        <location filename="../src/dir.cpp" line="313"/>
         <source>Enter password again</source>
         <comment>Passwort nochmals eingeben</comment>
         <translation>Masukkan kata sandi lagi</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="310"/>
-        <location filename="../src/dir.cpp" line="313"/>
+        <location filename="../src/dir.cpp" line="311"/>
+        <location filename="../src/dir.cpp" line="314"/>
         <source>Password:</source>
         <comment>Passwort</comment>
         <translation>Kata sandi:</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="319"/>
+        <location filename="../src/dir.cpp" line="320"/>
         <source>The passwords do not match.
 </source>
         <comment>Die Passwörter stimmen nicht überein.
@@ -745,13 +762,13 @@ Direktori cadangan</translation>
         <translation>Kata sandi tidak cocok.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="342"/>
+        <location filename="../src/dir.cpp" line="343"/>
         <source>The partition file </source>
         <comment>Die Partitionsdatei </comment>
         <translation>File partisi </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="343"/>
+        <location filename="../src/dir.cpp" line="344"/>
         <source>already exists. The backup is not performed
 </source>
         <comment> ist bereits vorhanden. Die Sicherung wird nicht durchgeführt
@@ -760,7 +777,7 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="364"/>
+        <location filename="../src/dir.cpp" line="390"/>
         <source>No decryption key was specified..
 </source>
         <comment>Es wurde kein Schlüssel für die Entschlüsselung angegeben.
@@ -768,14 +785,14 @@ Direktori cadangan</translation>
         <translation>Tidak ada kunci dekripsi yang ditentukan.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="494"/>
-        <location filename="../src/dir.cpp" line="784"/>
+        <location filename="../src/dir.cpp" line="520"/>
+        <location filename="../src/dir.cpp" line="810"/>
         <source>Do you really want to finish the backup or restore of the directory?</source>
         <comment>Wollen Sie wirklich die Sicherung oder Wiederherstellung des Verzeichmisses beenden?</comment>
         <translation>Apakah Anda benar-benar ingin menyelesaikan pencadangan atau pemulihan direktori?</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="371"/>
+        <location filename="../src/dir.cpp" line="397"/>
         <source>Please select the directory in which the saved directory is to be written back.
 </source>
         <comment>Bitte wählen Sie das Verzeichnis aus, in das das das gesicherte Verzeichnis zurück geschrieben werden soll.
@@ -784,7 +801,19 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="377"/>
+        <location filename="../src/dir.cpp" line="364"/>
+        <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >Hard disk eksternal USB/flash drive </translation>
+    </message>
+    <message>
+        <location filename="../src/dir.cpp" line="365"/>
+        <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation > tidak tersedia. Anda harus memilih direktori cadangan yang baru.</translation>
+    </message>
+    <message>
+        <location filename="../src/dir.cpp" line="403"/>
         <source>Please select the existing backup file.
 </source>
         <comment>Bitte wählen Sie die vorhandene Sicherungsdatei aus.
@@ -793,7 +822,7 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="383"/>
+        <location filename="../src/dir.cpp" line="409"/>
         <source>You have selected a directory. You must select a backup file with the file extension .fsa.
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen eine Sicherungsdatei mit der Dateiendung .fsa auswählen
@@ -802,7 +831,7 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="390"/>
+        <location filename="../src/dir.cpp" line="416"/>
         <source>You have selected an incorrect recovery file.
 The file extension must be .fsa.
 </source>
@@ -812,21 +841,21 @@ Die Dateiendung muss .fsa sein</comment>
 Ekstensi file harus .fsa.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="404"/>
+        <location filename="../src/dir.cpp" line="430"/>
         <source>The partition is encrypted. Please enter the key</source>
         <comment>Die Partition ist verschlüsselt. Bitte geben Sie den Schlüssel ein
 </comment>
         <translation>Partisi dienkripsi. Masukkan kunci</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="421"/>
+        <location filename="../src/dir.cpp" line="447"/>
         <source>You have entered an incorrect password.</source>
         <comment>Sie haben ein falsches Passwort eingegeben. 
 </comment>
         <translation>Anda telah memasukkan password yang salah.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="541"/>
+        <location filename="../src/dir.cpp" line="567"/>
         <source>The backup of the directory was successful.
 </source>
         <comment>Die Sicherung des Verzeichnisses war erfolgreich.
@@ -835,32 +864,32 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="568"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> files, </source>
         <comment> Dateien, </comment>
         <translation>file,</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
+        <location filename="../src/dir.cpp" line="568"/>
         <source>  directories, </source>
         <comment> Verzeichnisse, </comment>
         <translation> Direktori, </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
+        <location filename="../src/dir.cpp" line="568"/>
         <source>  links and </source>
         <comment> Links und </comment>
         <translation> link dan </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
+        <location filename="../src/dir.cpp" line="568"/>
         <source> specials have been backed up.</source>
         <comment> spezielle Daten wurden gesichert.</comment>
         <translation> Spesial telah didukung.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="547"/>
+        <location filename="../src/dir.cpp" line="573"/>
         <source>The backup of the folder was aborted by the user!
 </source>
         <comment>Die Sicherung des Verzeichnisses wurde vom Benutzer abgebrochen!
@@ -869,20 +898,20 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="561"/>
+        <location filename="../src/dir.cpp" line="587"/>
         <source> Files, </source>
         <comment> Dateien, </comment>
         <translation>File, </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="562"/>
-        <location filename="../src/dir.cpp" line="618"/>
+        <location filename="../src/dir.cpp" line="588"/>
+        <location filename="../src/dir.cpp" line="644"/>
         <source> directories, and </source>
         <comment> Verzeichnisse und </comment>
         <translation> Direktori, dan </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="563"/>
+        <location filename="../src/dir.cpp" line="589"/>
         <source> Links were not saved correctly. The backup of the directories was only partially successful.
 </source>
         <comment> Links wurden nicht korrekt gesichert. Die Sicherung der Verzeichnisse war nur teilweise erfolgreich
@@ -891,7 +920,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="599"/>
+        <location filename="../src/dir.cpp" line="625"/>
         <source>The restoring of the directory was successful.
 </source>
         <comment>Die Wiederherstellung des Verzeichnisses war erfolgreich.
@@ -899,25 +928,25 @@ Ekstensi file harus .fsa.</translation>
         <translation>Pemulihan direktori berhasil.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> directories, </source>
         <comment> Verzeichnisse, </comment>
         <translation> Direktori, </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> links and </source>
         <comment> Links und </comment>
         <translation> link dan </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> special data has been restored.</source>
         <comment> spezielle Daten wurden wieder hergestellt.</comment>
         <translation> Spesial telah dikembalikan.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="604"/>
+        <location filename="../src/dir.cpp" line="630"/>
         <source>The restore of the folder was break by user!
 </source>
         <comment>Die Wiederherstellung des Verzeichnisses wurde vom Benutzer abgebrochen!
@@ -926,13 +955,13 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="617"/>
+        <location filename="../src/dir.cpp" line="643"/>
         <source> files,</source>
         <comment> Dateien, </comment>
         <translation>berkas,</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="622"/>
+        <location filename="../src/dir.cpp" line="648"/>
         <source>You have entered an incorrect password.
 </source>
         <comment>Sie haben ein falsches Passwort eingegeben.
@@ -941,7 +970,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="629"/>
+        <location filename="../src/dir.cpp" line="655"/>
         <source>You have tried to restore a directory. The selected file can only restore partitions.
 </source>
         <comment>Sie haben versucht ein Verzeichnis wiederherzustellen. Die gewählte Datei kann nur Partitionen wiederherstellen.
@@ -950,27 +979,27 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="632"/>
+        <location filename="../src/dir.cpp" line="658"/>
         <source>Error in fsarchiver. The directory can not be restored!</source>
         <comment>Fehler in fsarchiver. Das Verzeichnis kann nicht wiederhergestellt werden!!
 </comment>
         <translation>Kesalahan dalam fsarchiver. Direktori tidak dapat dipulihkan!</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="636"/>
+        <location filename="../src/dir.cpp" line="662"/>
         <source>Error! The directory was only partially restored.</source>
         <comment>Fehler! Das Verzeichnis wurde nur teilweise wiederhergestellt. 
 </comment>
         <translation>Kesalahan!  Memulihkan folder ini hanya sebagian berhasil!</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="803"/>
+        <location filename="../src/dir.cpp" line="829"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>Ya</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="804"/>
+        <location filename="../src/dir.cpp" line="830"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>Tidak</translation>
@@ -979,47 +1008,48 @@ Ekstensi file harus .fsa.</translation>
 <context>
     <name>DialogMBR</name>
     <message>
-        <location filename="../src/mbr.cpp" line="53"/>
+        <location filename="../src/mbr.cpp" line="54"/>
         <source>MBR/GPT save</source>
         <comment>MBR/GPT sichern</comment>
         <translation>Simpan MBR GPT</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="58"/>
+        <location filename="../src/mbr.cpp" line="59"/>
         <source>MBR/GPT restore</source>
         <comment>MBR/GPT zurückschreiben</comment>
         <translation>Kembalikan MBR GPT</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="161"/>
-        <location filename="../src/mbr.cpp" line="167"/>
-        <location filename="../src/mbr.cpp" line="194"/>
-        <location filename="../src/mbr.cpp" line="196"/>
-        <location filename="../src/mbr.cpp" line="198"/>
-        <location filename="../src/mbr.cpp" line="200"/>
-        <location filename="../src/mbr.cpp" line="220"/>
-        <location filename="../src/mbr.cpp" line="222"/>
-        <location filename="../src/mbr.cpp" line="244"/>
-        <location filename="../src/mbr.cpp" line="246"/>
-        <location filename="../src/mbr.cpp" line="261"/>
-        <location filename="../src/mbr.cpp" line="263"/>
-        <location filename="../src/mbr.cpp" line="271"/>
-        <location filename="../src/mbr.cpp" line="273"/>
+        <location filename="../src/mbr.cpp" line="166"/>
+        <location filename="../src/mbr.cpp" line="172"/>
+        <location filename="../src/mbr.cpp" line="199"/>
+        <location filename="../src/mbr.cpp" line="225"/>
+        <location filename="../src/mbr.cpp" line="227"/>
+        <location filename="../src/mbr.cpp" line="236"/>
+        <location filename="../src/mbr.cpp" line="238"/>
+        <location filename="../src/mbr.cpp" line="258"/>
+        <location filename="../src/mbr.cpp" line="260"/>
+        <location filename="../src/mbr.cpp" line="282"/>
+        <location filename="../src/mbr.cpp" line="284"/>
+        <location filename="../src/mbr.cpp" line="299"/>
         <location filename="../src/mbr.cpp" line="301"/>
-        <location filename="../src/mbr.cpp" line="303"/>
-        <location filename="../src/mbr.cpp" line="334"/>
-        <location filename="../src/mbr.cpp" line="360"/>
-        <location filename="../src/mbr.cpp" line="413"/>
-        <location filename="../src/mbr.cpp" line="419"/>
-        <location filename="../src/mbr.cpp" line="425"/>
-        <location filename="../src/mbr.cpp" line="431"/>
-        <location filename="../src/mbr.cpp" line="464"/>
+        <location filename="../src/mbr.cpp" line="309"/>
+        <location filename="../src/mbr.cpp" line="311"/>
+        <location filename="../src/mbr.cpp" line="339"/>
+        <location filename="../src/mbr.cpp" line="341"/>
+        <location filename="../src/mbr.cpp" line="404"/>
+        <location filename="../src/mbr.cpp" line="430"/>
+        <location filename="../src/mbr.cpp" line="483"/>
+        <location filename="../src/mbr.cpp" line="489"/>
+        <location filename="../src/mbr.cpp" line="495"/>
+        <location filename="../src/mbr.cpp" line="501"/>
+        <location filename="../src/mbr.cpp" line="534"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>Catatan</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="162"/>
+        <location filename="../src/mbr.cpp" line="167"/>
         <source>You must select an MBR backup file.
 </source>
         <comment>Sie müssen eine MBR Sicherungsdatei auswählen.
@@ -1028,7 +1058,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="168"/>
+        <location filename="../src/mbr.cpp" line="173"/>
         <source>You must select a GPT backup file.
 </source>
         <comment>Sie müssen eine GPT Sicherungsdatei auswählen.
@@ -1037,7 +1067,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="194"/>
+        <location filename="../src/mbr.cpp" line="225"/>
         <source>The MBR was successfully saved.
 </source>
         <comment>MBR wurde erfolgreich gesichert.
@@ -1045,7 +1075,7 @@ Ekstensi file harus .fsa.</translation>
         <translation>MBR berhasil disimpan.</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="198"/>
+        <location filename="../src/mbr.cpp" line="236"/>
         <source>GPT was successfully saved.
 </source>
         <comment>GPT wurde erfolgreich gesichert.
@@ -1053,7 +1083,7 @@ Ekstensi file harus .fsa.</translation>
         <translation>GPT berhasil disimpan.</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="196"/>
+        <location filename="../src/mbr.cpp" line="227"/>
         <source>The MBR was not saved. If the backup path 
 </source>
         <comment>MBR wurde nicht gesichert.
@@ -1062,6 +1092,18 @@ Ekstensi file harus .fsa.</translation>
     </message>
     <message>
         <location filename="../src/mbr.cpp" line="200"/>
+       <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >Hard disk eksternal USB/flash drive </translation>
+    </message>
+    <message>
+        <location filename="../src/mbr.cpp" line="201"/>
+       <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation > tidak tersedia. Anda harus memilih direktori cadangan yang baru.</translation>
+    </message>
+    <message>
+        <location filename="../src/mbr.cpp" line="238"/>
         <source>GPT was not saved. If the backup path 
 </source>
         <comment>GPT wurde nicht gesichert.
@@ -1069,7 +1111,7 @@ Ekstensi file harus .fsa.</translation>
         <translation>GPT tidak disimpan. Jika jalur cadangan</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="210"/>
+        <location filename="../src/mbr.cpp" line="248"/>
         <source>Caution: Do you really want to write back the GUID partition table?
 </source>
         <comment>Vorsicht: Wollen Sie wirklich die GUID Partitionstabelle zurückschreiben?
@@ -1078,7 +1120,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="220"/>
+        <location filename="../src/mbr.cpp" line="258"/>
         <source>The GUID partition table was successfully restored.
 </source>
         <comment>Die GUID Partitionstabelle wurde erfolgreich wieder hergestellt.
@@ -1087,7 +1129,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="222"/>
+        <location filename="../src/mbr.cpp" line="260"/>
         <source>The GUID partition table was not restored.
 </source>
         <comment>Die GUID Partitionstabelle wurde nicht wieder hergestellt.
@@ -1096,7 +1138,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="234"/>
+        <location filename="../src/mbr.cpp" line="272"/>
         <source>Caution: Do you really want to write the MBR back completely or partially?
 </source>
         <comment>Vorsicht: Wollen Sie wirklich den MBR komplett beziehungsweise teilweise zurückschreiben?
@@ -1105,7 +1147,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="244"/>
+        <location filename="../src/mbr.cpp" line="282"/>
         <source>The bootloader area was successfully restored.
 </source>
         <comment>Der Bootloaderbereich wurde erfolgreich wieder hergestellt.
@@ -1114,7 +1156,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="246"/>
+        <location filename="../src/mbr.cpp" line="284"/>
         <source>The boot loader area was not restored.
 </source>
         <comment>Der Bootloaderbereich wurde nicht wieder hergestellt.
@@ -1123,14 +1165,14 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="261"/>
+        <location filename="../src/mbr.cpp" line="299"/>
         <source>The partition table was successfully restored.</source>
         <comment>Die Partitionstabelle wurde erfolgreich wieder hergestellt.
 </comment>
         <translation>Tabel partisi adalah sukses kembali.</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="263"/>
+        <location filename="../src/mbr.cpp" line="301"/>
         <source>The partition table was not restored.
 </source>
         <comment>Die Partitionstabelle wurde nicht wieder hergestellt.
@@ -1139,7 +1181,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="271"/>
+        <location filename="../src/mbr.cpp" line="309"/>
         <source>The MBR was successfully restored.
 </source>
         <comment>Der MBR wurde erfolgreich wieder hergestellt.
@@ -1148,7 +1190,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="273"/>
+        <location filename="../src/mbr.cpp" line="311"/>
         <source>The MBR is not restored.
 </source>
         <comment>Der MBR wurde nicht wieder hergestellt.
@@ -1157,7 +1199,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="284"/>
+        <location filename="../src/mbr.cpp" line="322"/>
         <source>Caution: Do you really want to write back the hidden area?
 </source>
         <comment>Vorsicht: Wollen Sie wirklich den verborgenen Bereich zurückschreiben? 
@@ -1166,7 +1208,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="301"/>
+        <location filename="../src/mbr.cpp" line="339"/>
         <source>The hidden area was successfully restored.
 </source>
         <comment>Der verborgene Bereich wurde erfolgreich wieder hergestellt.
@@ -1175,7 +1217,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="303"/>
+        <location filename="../src/mbr.cpp" line="341"/>
         <source>The hidden area was not restored.
 </source>
         <comment>Der verborgene Bereich wurde nicht wieder hergestellt.
@@ -1184,28 +1226,28 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="334"/>
+        <location filename="../src/mbr.cpp" line="404"/>
         <source>Error. The partition table cannot be read. The partition table cannot be read out. The program is aborted.</source>
         <comment>Fehler. Die Partitionstabelle kann nicht ausgelesen werden. Das Programm wird abgebrochen.
 </comment>
         <translation>Kesalahan. Tabel partisi tidak dapat dibaca. Tabel partisi tidak dapat dibaca. Program dibatalkan.</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="360"/>
+        <location filename="../src/mbr.cpp" line="430"/>
         <source>The end of hidden area of the 1st Partition could not be read. Only 512 bytes are saved.</source>
         <comment>Das Ende des verborgenen Bereiches der 1. Partition konnte nicht ausgelesen werden. Es werden nur 512 Bytes gesichert.
 </comment>
         <translation>Akhir tersembunyi daerah partisi pertama tidak dapat dibaca. Hanya 512 byte disimpan.</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="414"/>
+        <location filename="../src/mbr.cpp" line="484"/>
         <source>You must select a directory</source>
         <comment>Sie müssen ein Verzeichnis auswählen
 </comment>
         <translation>Anda harus memilih sebuah direktori</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="420"/>
+        <location filename="../src/mbr.cpp" line="490"/>
         <source>You have selected a file. You must select a directory.
 </source>
         <comment>Sie haben eine Datei ausgewählt. Sie müssen ein Verzeichnis auswählen
@@ -1214,7 +1256,7 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="426"/>
+        <location filename="../src/mbr.cpp" line="496"/>
         <source>You must choose the MBR/GPT file
 </source>
         <comment>Sie müssen die MBR/GPT Sicherungsdatei auswählen.
@@ -1222,7 +1264,7 @@ Ekstensi file harus .fsa.</translation>
         <translation>Anda harus memilih file MBR/GPT</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="432"/>
+        <location filename="../src/mbr.cpp" line="502"/>
         <source>You have selected a directory. You must select an MBR/GPT backup file.
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen die MBR/GPT Sicherungsdatei auswählen
@@ -1231,55 +1273,55 @@ Ekstensi file harus .fsa.</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="450"/>
+        <location filename="../src/mbr.cpp" line="520"/>
         <source> bytes. Do you want to continue?</source>
         <comment> Byte. Wollen Sie fortfahren?</comment>
         <translation>byte. Apakah Anda ingin melanjutkan?</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="441"/>
+        <location filename="../src/mbr.cpp" line="511"/>
         <source>, but the backed up hard drive is </source>
         <comment>,  die gesicherte Festplatte ist aber </comment>
         <translation>, hard drive disimpan </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="441"/>
+        <location filename="../src/mbr.cpp" line="511"/>
         <source> Do you want to continue?</source>
         <comment> Wollen Sie fortfahren?</comment>
         <translation> Kamu yakin?</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="441"/>
+        <location filename="../src/mbr.cpp" line="511"/>
         <source>You may have selected the wrong hard disk. The hard disk to be restored is </source>
         <comment>Sie haben eventuell eine falsche Festplatte ausgewählt. Die wiederherzustellende Festplatte ist </comment>
         <translation>Anda mungkin telah memilih hard disk yang salah. Hard disk yang akan dipulihkan adalah</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="449"/>
+        <location filename="../src/mbr.cpp" line="519"/>
         <source>You may have selected an incorrect file. The hidden area to be restored has a size of </source>
         <comment>Sie haben eventuell eine falsche Datei ausgewählt. Der wiederherzustellende verborgene Bereich hat eine Größe von</comment>
         <translation>Anda mungkin memiliki berkas yang salah dipilih. Mengembalikan bidang tersembunyi memiliki ukuran </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="450"/>
+        <location filename="../src/mbr.cpp" line="520"/>
         <source> bytes. The hidden area of the disk </source>
         <comment> Byte. Der verborgene Bereich von der Festplatte </comment>
         <translation>byte. Daerah tersembunyi dari disk</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="450"/>
+        <location filename="../src/mbr.cpp" line="520"/>
         <source> has a size of </source>
         <comment> hat eine Größe von </comment>
         <translation> memiliki ukuran </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="465"/>
+        <location filename="../src/mbr.cpp" line="535"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>Ya</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="466"/>
+        <location filename="../src/mbr.cpp" line="536"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>Tidak</translation>
@@ -1594,17 +1636,17 @@ Ekstensi file harus .fsa.</translation>
         <translation>Enkripsi</translation>
     </message>
     <message>
-        <location filename="../src/setting.cpp" line="184"/>
+        <location filename="../src/setting.cpp" line="195"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>Catatan</translation>
     </message>
     <message>
-        <location filename="../src/setting.cpp" line="185"/>
+        <location filename="../src/setting.cpp" line="196"/>
         <source>The settings have been saved. If the language setting is changed, the program must be restarted.</source>
         <comment>Die Einstellungen wurden gespeichert. Bei geänderter Spracheinstellung muss das Programm neu gestartet werden.
 </comment>
-        <translation>The settings have been saved. Be restarted, the program modified the language setting.</translation>
+        <translation>Pengaturan telah disimpan. Jika pengaturan bahasa diubah, program harus dijalankan ulang.</translation>
     </message>
 </context>
 <context>
@@ -1631,17 +1673,7 @@ Ekstensi file harus .fsa.</translation>
         <location filename="../src/ui/filedialog.ui" line="52"/>
         <source>Save partition</source>
         <extracomment>Partition sichern</extracomment>
-        <translation>Back partition</translation>
-    </message>
-    <message>
-        <location filename="../src/ui/filedialog.ui" line="80"/>
-        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>Simpan partisi</translation>
     </message>
     <message>
         <location filename="../src/filedialog.cpp" line="43"/>
@@ -1679,74 +1711,74 @@ p, li { white-space: pre-wrap; }
 </source>
         <comment>Die Hinweise zur Partition wurden nicht in eine Datei geschrieben.
 </comment>
-        <translation>Instructions for partition were not recorded written to the file.
+        <translation>Catatan pada partisi tersebut tidak disimpan ke dalam berkas.
 </translation>
     </message>
 </context>
 <context>
     <name>MWindow</name>
     <message>
-        <location filename="../src/mainWindow.cpp" line="253"/>
+        <location filename="../src/mainWindow.cpp" line="273"/>
         <source>lzo</source>
         <comment>lzo</comment>
         <translation>lzo</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="254"/>
+        <location filename="../src/mainWindow.cpp" line="274"/>
         <source>gzip fast</source>
         <comment>gzip fast</comment>
         <translation>gzip cepat</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="255"/>
+        <location filename="../src/mainWindow.cpp" line="275"/>
         <source>gzip standard</source>
         <comment>gzip standard</comment>
         <translation>gzip standard</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="257"/>
+        <location filename="../src/mainWindow.cpp" line="277"/>
         <source>bzip2 fast</source>
         <comment>bzip2 fast</comment>
         <translation>bzip2 cepat</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="258"/>
+        <location filename="../src/mainWindow.cpp" line="278"/>
         <source>bzip2 good</source>
         <comment> bzip2 good</comment>
         <translation>bzip2 baik</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="259"/>
+        <location filename="../src/mainWindow.cpp" line="279"/>
         <source>lzma fast</source>
         <comment>lzma fast</comment>
         <translation>lzma cepat</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="260"/>
+        <location filename="../src/mainWindow.cpp" line="280"/>
         <source>lzma medium</source>
         <comment>lzma medium</comment>
         <translation>lzma menengah</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="261"/>
+        <location filename="../src/mainWindow.cpp" line="281"/>
         <source>lzma best</source>
         <comment>lzma best</comment>
         <translation>lzma terbaik</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="579"/>
+        <location filename="../src/mainWindow.cpp" line="724"/>
         <source>Backup File</source>
         <comment>Sicherungsdatei</comment>
         <translation>File Cadangan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="580"/>
+        <location filename="../src/mainWindow.cpp" line="725"/>
         <source>Partition restore</source>
         <comment>Partition zurückschreiben</comment>
         <translation>Mengembalikan partisi</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="594"/>
+        <location filename="../src/mainWindow.cpp" line="747"/>
         <source>Decrypt
 backup. key:</source>
         <comment>Sicherung
@@ -1755,13 +1787,13 @@ entschlüsseln. Schlüssel</comment>
 Direktori cadangan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="613"/>
+        <location filename="../src/mainWindow.cpp" line="766"/>
         <source>Backup directory</source>
         <comment>Sicherungsverzeichnis</comment>
         <translation>Direktori cadangan:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="627"/>
+        <location filename="../src/mainWindow.cpp" line="782"/>
         <source>Encrypt
 backup. key:</source>
         <comment>Sicherung
@@ -1770,85 +1802,90 @@ verschlüsseln. Schlüssel</comment>
 Direktori cadangan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="393"/>
-        <location filename="../src/mainWindow.cpp" line="679"/>
-        <location filename="../src/mainWindow.cpp" line="685"/>
-        <location filename="../src/mainWindow.cpp" line="696"/>
-        <location filename="../src/mainWindow.cpp" line="704"/>
-        <location filename="../src/mainWindow.cpp" line="741"/>
-        <location filename="../src/mainWindow.cpp" line="805"/>
-        <location filename="../src/mainWindow.cpp" line="865"/>
-        <location filename="../src/mainWindow.cpp" line="874"/>
-        <location filename="../src/mainWindow.cpp" line="941"/>
-        <location filename="../src/mainWindow.cpp" line="956"/>
+        <location filename="../src/mainWindow.cpp" line="413"/>
+        <location filename="../src/mainWindow.cpp" line="619"/>
+        <location filename="../src/mainWindow.cpp" line="660"/>
+        <location filename="../src/mainWindow.cpp" line="693"/>
+        <location filename="../src/mainWindow.cpp" line="841"/>
+        <location filename="../src/mainWindow.cpp" line="847"/>
+        <location filename="../src/mainWindow.cpp" line="860"/>
+        <location filename="../src/mainWindow.cpp" line="868"/>
+        <location filename="../src/mainWindow.cpp" line="905"/>
         <location filename="../src/mainWindow.cpp" line="969"/>
-        <location filename="../src/mainWindow.cpp" line="1170"/>
-        <location filename="../src/mainWindow.cpp" line="1176"/>
-        <location filename="../src/mainWindow.cpp" line="1182"/>
-        <location filename="../src/mainWindow.cpp" line="1194"/>
-        <location filename="../src/mainWindow.cpp" line="1202"/>
-        <location filename="../src/mainWindow.cpp" line="1226"/>
-        <location filename="../src/mainWindow.cpp" line="1236"/>
-        <location filename="../src/mainWindow.cpp" line="1245"/>
-        <location filename="../src/mainWindow.cpp" line="1286"/>
-        <location filename="../src/mainWindow.cpp" line="1315"/>
-        <location filename="../src/mainWindow.cpp" line="1322"/>
-        <location filename="../src/mainWindow.cpp" line="1338"/>
-        <location filename="../src/mainWindow.cpp" line="1377"/>
-        <location filename="../src/mainWindow.cpp" line="1494"/>
-        <location filename="../src/mainWindow.cpp" line="1540"/>
-        <location filename="../src/mainWindow.cpp" line="1554"/>
-        <location filename="../src/mainWindow.cpp" line="1567"/>
-        <location filename="../src/mainWindow.cpp" line="1777"/>
-        <location filename="../src/mainWindow.cpp" line="1813"/>
-        <location filename="../src/mainWindow.cpp" line="1825"/>
-        <location filename="../src/mainWindow.cpp" line="1846"/>
-        <location filename="../src/mainWindow.cpp" line="1853"/>
-        <location filename="../src/mainWindow.cpp" line="1860"/>
-        <location filename="../src/mainWindow.cpp" line="1874"/>
-        <location filename="../src/mainWindow.cpp" line="1895"/>
-        <location filename="../src/mainWindow.cpp" line="1925"/>
-        <location filename="../src/mainWindow.cpp" line="1929"/>
-        <location filename="../src/mainWindow.cpp" line="1934"/>
-        <location filename="../src/mainWindow.cpp" line="1952"/>
-        <location filename="../src/mainWindow.cpp" line="1961"/>
-        <location filename="../src/mainWindow.cpp" line="1972"/>
-        <location filename="../src/mainWindow.cpp" line="1975"/>
-        <location filename="../src/mainWindow.cpp" line="1980"/>
-        <location filename="../src/mainWindow.cpp" line="2573"/>
-        <location filename="../src/mainWindow.cpp" line="2667"/>
-        <location filename="../src/mainWindow.cpp" line="2718"/>
-        <location filename="../src/mainWindow.cpp" line="2743"/>
-        <location filename="../src/mainWindow.cpp" line="2750"/>
-        <location filename="../src/mainWindow.cpp" line="2780"/>
-        <location filename="../src/mainWindow.cpp" line="2811"/>
-        <location filename="../src/mainWindow.cpp" line="2912"/>
-        <location filename="../src/mainWindow.cpp" line="2939"/>
+        <location filename="../src/mainWindow.cpp" line="1028"/>
+        <location filename="../src/mainWindow.cpp" line="1037"/>
+        <location filename="../src/mainWindow.cpp" line="1081"/>
+        <location filename="../src/mainWindow.cpp" line="1096"/>
+        <location filename="../src/mainWindow.cpp" line="1108"/>
+        <location filename="../src/mainWindow.cpp" line="1168"/>
+        <location filename="../src/mainWindow.cpp" line="1246"/>
+        <location filename="../src/mainWindow.cpp" line="1413"/>
+        <location filename="../src/mainWindow.cpp" line="1419"/>
+        <location filename="../src/mainWindow.cpp" line="1425"/>
+        <location filename="../src/mainWindow.cpp" line="1437"/>
+        <location filename="../src/mainWindow.cpp" line="1445"/>
+        <location filename="../src/mainWindow.cpp" line="1469"/>
+        <location filename="../src/mainWindow.cpp" line="1479"/>
+        <location filename="../src/mainWindow.cpp" line="1488"/>
+        <location filename="../src/mainWindow.cpp" line="1529"/>
+        <location filename="../src/mainWindow.cpp" line="1558"/>
+        <location filename="../src/mainWindow.cpp" line="1565"/>
+        <location filename="../src/mainWindow.cpp" line="1581"/>
+        <location filename="../src/mainWindow.cpp" line="1620"/>
+        <location filename="../src/mainWindow.cpp" line="1736"/>
+        <location filename="../src/mainWindow.cpp" line="1782"/>
+        <location filename="../src/mainWindow.cpp" line="1796"/>
+        <location filename="../src/mainWindow.cpp" line="1809"/>
+        <location filename="../src/mainWindow.cpp" line="2019"/>
+        <location filename="../src/mainWindow.cpp" line="2055"/>
+        <location filename="../src/mainWindow.cpp" line="2067"/>
+        <location filename="../src/mainWindow.cpp" line="2088"/>
+        <location filename="../src/mainWindow.cpp" line="2095"/>
+        <location filename="../src/mainWindow.cpp" line="2102"/>
+        <location filename="../src/mainWindow.cpp" line="2116"/>
+        <location filename="../src/mainWindow.cpp" line="2137"/>
+        <location filename="../src/mainWindow.cpp" line="2167"/>
+        <location filename="../src/mainWindow.cpp" line="2171"/>
+        <location filename="../src/mainWindow.cpp" line="2176"/>
+        <location filename="../src/mainWindow.cpp" line="2194"/>
+        <location filename="../src/mainWindow.cpp" line="2203"/>
+        <location filename="../src/mainWindow.cpp" line="2214"/>
+        <location filename="../src/mainWindow.cpp" line="2217"/>
+        <location filename="../src/mainWindow.cpp" line="2222"/>
+        <location filename="../src/mainWindow.cpp" line="2761"/>
+        <location filename="../src/mainWindow.cpp" line="2843"/>
+        <location filename="../src/mainWindow.cpp" line="2899"/>
+        <location filename="../src/mainWindow.cpp" line="2941"/>
+        <location filename="../src/mainWindow.cpp" line="2948"/>
+        <location filename="../src/mainWindow.cpp" line="2978"/>
+        <location filename="../src/mainWindow.cpp" line="3009"/>
+        <location filename="../src/mainWindow.cpp" line="3110"/>
+        <location filename="../src/mainWindow.cpp" line="3136"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>Catatan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="256"/>
+        <location filename="../src/mainWindow.cpp" line="276"/>
         <source>qzip best</source>
         <comment>qzip best</comment>
         <translation>qzip best</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="517"/>
+        <location filename="../src/mainWindow.cpp" line="539"/>
         <source>The file /usr/share/doc/qt-fsarchiver/doc/Readme contains instructions for using the program. Do you still want to see this note? You can change this in the basic settings.</source>
         <comment>In der Datei /usr/share/doc/qt-fsarchiver/doc/Liesmich sind Hinweise zur Nutzung des Programms enthalten. Wollen Sie diesen Hinweis weiterhin sehen? Sie können dies in den Basiseinstellungen ändern.</comment>
-        <translation>In the file /usr/share/doc/qt-fsarchiver/Readme are instructions included on the use of the program. Should this continue to be displayed? You can change this in the basic settings.</translation>
+        <translation>Berkas /usr/share/doc/qt-fsarchiver/doc/Readme berisi petunjuk penggunaan program ini. Apakah Anda masih ingin melihat catatan ini? Anda dapat mengubah pengaturan ini di pengaturan dasar.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="572"/>
-        <location filename="../src/mainWindow.cpp" line="2861"/>
+        <location filename="../src/mainWindow.cpp" line="717"/>
+        <location filename="../src/mainWindow.cpp" line="3059"/>
         <source>Existing partitions:</source>
         <comment>vorhandene Partitionen</comment>
         <translation>Partisi yang ada:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="680"/>
+        <location filename="../src/mainWindow.cpp" line="842"/>
         <source>Please select from the backup directory.
 </source>
         <comment>Bitte wählen Sie das Sicherungsverzeichnis aus.
@@ -1856,15 +1893,15 @@ Direktori cadangan</translation>
         <translation>Silakan pilih dari direktori cadangan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="686"/>
+        <location filename="../src/mainWindow.cpp" line="848"/>
         <source>Please select the partition you want to back up.</source>
         <comment>Bitte wählen Sie die zu sichernde Partition aus.
 </comment>
-        <translation>Please select the partition to be</translation>
+        <translation>Silakan pilih partisi yang ingin Anda cadangkan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="705"/>
-        <location filename="../src/mainWindow.cpp" line="1177"/>
+        <location filename="../src/mainWindow.cpp" line="869"/>
+        <location filename="../src/mainWindow.cpp" line="1420"/>
         <source>Please select the file name of the backup.
 </source>
         <comment>Bitte wählen Sie den Dateinamen der Sicherung aus.
@@ -1872,7 +1909,7 @@ Direktori cadangan</translation>
         <translation>Silakan pilih nama file cadangan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="742"/>
+        <location filename="../src/mainWindow.cpp" line="906"/>
         <source>You have selected a file. You must select a directory
 </source>
         <comment>Sie haben eine Datei ausgewählt. Sie müssen ein Verzeichnis auswählen
@@ -1881,38 +1918,38 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="774"/>
-        <location filename="../src/mainWindow.cpp" line="2727"/>
+        <location filename="../src/mainWindow.cpp" line="938"/>
+        <location filename="../src/mainWindow.cpp" line="2925"/>
         <source>The system partition to be backed up is mounted. Do you want to perform a live backup?</source>
         <comment>Die zu sichernde Systempartition ist eingehängt. Wollen Sie eine Live-Sicherung durchführen?</comment>
-        <translation>To back up the system partition is mounted. Do you want to do a live backup?</translation>
+        <translation>Partisi sistem yang akan dicadangkan telah dipasang. Apakah Anda ingin melakukan pencadangan langsung?</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="782"/>
-        <location filename="../src/mainWindow.cpp" line="2735"/>
+        <location filename="../src/mainWindow.cpp" line="946"/>
+        <location filename="../src/mainWindow.cpp" line="2933"/>
         <source>The home partition to be backed up is mounted. Do you want to perform a live backup?</source>
         <comment>Die zu sichernde Homepartition ist eingehängt. Wollen Sie eine Live-Sicherung durchführen?</comment>
-        <translation>To back up home partition is mounted. Do you want to do a live backup?</translation>
+        <translation>Partisi home yang akan dicadangkan sudah terpasang. Apakah Anda ingin melakukan pencadangan langsung?</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="806"/>
+        <location filename="../src/mainWindow.cpp" line="970"/>
         <source>The partition</source>
         <comment>Die Partition </comment>
         <translation>Partisi</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="806"/>
+        <location filename="../src/mainWindow.cpp" line="970"/>
         <source>cannot be unmounted. The program is aborted.
 </source>
         <comment> kann nicht ausgehängt werden. Das Programm wird abgebrochen
 </comment>
-        <translation>can not be unmounted. The program is terminated
+        <translation>Tidak dapat dilepas. Program dihentikan.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="697"/>
-        <location filename="../src/mainWindow.cpp" line="875"/>
-        <location filename="../src/mainWindow.cpp" line="1237"/>
+        <location filename="../src/mainWindow.cpp" line="861"/>
+        <location filename="../src/mainWindow.cpp" line="1038"/>
+        <location filename="../src/mainWindow.cpp" line="1480"/>
         <source>The key length must be between 6 and 64 characters
 </source>
         <comment>Die Schlüssellänge muss zwischen 6 und 64 Zeichen sein
@@ -1921,13 +1958,79 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="942"/>
+        <location filename="../src/mainWindow.cpp" line="620"/>
+        <location filename="../src/mainWindow.cpp" line="1169"/>
+        <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >Hard disk eksternal USB/flash drive </translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="621"/>
+        <location filename="../src/mainWindow.cpp" line="1170"/>
+        <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation > tidak tersedia. Anda harus memilih direktori cadangan yang baru.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="646"/>
+        <source>GPT was successfully backed</source>
+        <comment>GPT wurde erfolgreich gesichert</comment>
+        <translation>GPT berhasil mendapatkan dukungan</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="654"/>
+        <source>GPT was not backed. Do you wish to continue backing up the partition?</source>
+        <comment>GPT wurde nicht gesichert. Wollen Sie die Sicherung der Partition weiterführen?</comment>
+        <translation>GPT belum dicadangkan. Apakah Anda ingin melanjutkan pencadangan partisi ini?</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="659"/>
+        <source>GPT was not backed</source>
+        <comment>GPT wurde nicht gesichert</comment>
+        <translation>GPT tidak mendapat dukungan. </translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="661"/>
+        <source>GPT was not backed. The backup was cancelled by the user
+</source>
+        <comment>GPT wurde nicht gesichert. Die Sicherung wurde durch den Nutzer abgebrochen
+</comment>
+        <translation>GPT tidak dicadangkan. Pencadangan dibatalkan oleh pengguna</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="680"/>
+        <source>MBR was successfully backed</source>
+        <comment>GMBR wurde erfolgreich gesichert</comment>
+        <translation>MBR berhasil mendapatkan dukungan</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="687"/>
+        <source>MBR was not backed. Do you wish to continue backing up the partition?</source>
+        <comment>GPT wurde nicht gesichert. Wollen Sie die Sicherung der Partition weiterführen?</comment>
+        <translation>MBR belum dicadangkan. Apakah Anda ingin melanjutkan pencadangan partisi ini?</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="692"/>
+        <source>MBR was not backed</source>
+        <comment>MBR wurde nicht gesichert</comment>
+        <translation>MBR tidak mendapat dukungan. </translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="694"/>
+        <source>MBR was not backed. The backup was cancelled by the user
+</source>
+        <comment>MBR wurde nicht gesichert. Die Sicherung wurde durch den Nutzer abgebrochen
+</comment>
+        <translation>MBR tidak dicadangkan. Pencadangan dibatalkan oleh pengguna</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="1082"/>
         <source>The partition file</source>
         <comment>Die Partitionsdatei</comment>
         <translation>File partisi </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="942"/>
+        <location filename="../src/mainWindow.cpp" line="1082"/>
         <source> already exists. The backup is not performed
 </source>
         <comment> ist bereits vorhanden. Die Sicherung wird nicht durchgeführt
@@ -1936,8 +2039,8 @@ Direktori cadangan</translation>
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="957"/>
-        <location filename="../src/mainWindow.cpp" line="2913"/>
+        <location filename="../src/mainWindow.cpp" line="1097"/>
+        <location filename="../src/mainWindow.cpp" line="3111"/>
         <source>The backup was aborted by the user
 </source>
         <comment>Die Sicherung wurde vom Benutzer abgebrochen
@@ -1945,30 +2048,36 @@ Direktori cadangan</translation>
         <translation>Pencadangan dibatalkan oleh pengguna</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1005"/>
-        <location filename="../src/mainWindow.cpp" line="2954"/>
+        <location filename="../src/mainWindow.cpp" line="1190"/>
+        <location filename="../src/mainWindow.cpp" line="3173"/>
         <source>The backup is performed</source>
         <comment>Die Sicherung wird durchgeführt</comment>
         <translation>Pencadangan dilakukan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1171"/>
+        <location filename="../src/mainWindow.cpp" line="1248"/>
+        <source> cannot be backed up. To back up this partition, you will need to restart the programme.</source>
+        <comment> kann nicht gesichert werden. Für die Sicherung dieser Partition müssen Sie das Programm neu starten.</comment>
+        <translation> tidak dapat dicadangkan. Untuk mencadangkan partisi ini, Anda harus memulai ulang program tersebut.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="1414"/>
         <source>No decryption key was specified.</source>
         <comment>Es wurde kein Schlüssel für die Entschlüsselung angegeben.
 </comment>
         <translation>Ada tidak ada kunci untuk mendekripsi ditentukan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1183"/>
+        <location filename="../src/mainWindow.cpp" line="1426"/>
         <source>Please select the partition you want to write back.
 </source>
         <comment>Bitte wählen Sie die zurück zu schreibende Partition aus.
 </comment>
-        <translation>Please select from the writing back to partition.
+        <translation>Silakan pilih partisi yang ingin Anda tulis kembali.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1203"/>
+        <location filename="../src/mainWindow.cpp" line="1446"/>
         <source>You have selected a directory. You must select a file
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen eine Datei auswählen
@@ -1976,84 +2085,100 @@ Direktori cadangan</translation>
         <translation>Anda telah memilih direktori. Anda harus memilih file</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1227"/>
+        <location filename="../src/mainWindow.cpp" line="1470"/>
         <source>The partition is encrypted. Please enter the key</source>
         <comment>Die Partition ist verschlüsselt. Bitte geben Sie den Schlüssel ein
 </comment>
         <translation>Partisi dienkripsi. Masukkan kunci</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1245"/>
+        <location filename="../src/mainWindow.cpp" line="1488"/>
         <source>You have entered an incorrect password.</source>
         <comment>Sie haben ein falsches Passwort eingegeben. 
 </comment>
         <translation>Anda telah memasukkan password yang salah.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1263"/>
+        <location filename="../src/mainWindow.cpp" line="1506"/>
         <source> does not coincide with the saved  </source>
         <comment> stimmt nicht mit der gesicherten </comment>
         <translation>tidak cocok dengan yang disimpan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1263"/>
-        <location filename="../src/mainWindow.cpp" line="2842"/>
+        <location filename="../src/mainWindow.cpp" line="1506"/>
+        <location filename="../src/mainWindow.cpp" line="3040"/>
         <source>Do you want to continue restore?</source>
         <comment> überein. Wollen Sie trotzdem die Wiederherstellung durchführen?</comment>
         <translation>Apakah Anda ingin melanjutkan pemulihan?</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1287"/>
-        <location filename="../src/mainWindow.cpp" line="2781"/>
+        <location filename="../src/mainWindow.cpp" line="1530"/>
+        <location filename="../src/mainWindow.cpp" line="2979"/>
         <source>The restore was aborted by the user</source>
         <comment>Das Zurückschreiben wurde vom Benutzer abgebrochen
 </comment>
         <translation>Pemulihan dibatalkan oleh pengguna</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1299"/>
+        <location filename="../src/mainWindow.cpp" line="1542"/>
         <source>There is a file with the contents of the partition boot sector. Do you want to restore the PBR?</source>
         <comment>Es ist eine Datei mit dem Inhalt des Partition Boot Sektors vorhanden. Wollen Sie die Wiederherstellung des PBR durchführen?</comment>
-        <translation>There is a file with the contents of the partition boot sector present. Do you want to perform the restoration of the PBR?</translation>
+        <translation>Ada sebuah berkas yang berisi data sektor boot partisi. Apakah Anda ingin memulihkan PBR?</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1316"/>
-        <location filename="../src/mainWindow.cpp" line="2744"/>
+        <location filename="../src/mainWindow.cpp" line="1559"/>
+        <location filename="../src/mainWindow.cpp" line="2942"/>
         <source>The system partition to be recovered is mounted and cannot be written back. Please use a Live-CD.</source>
         <comment>Die wiederherzustellende Systempartition ist eingehängt und kann nicht zurückgeschrieben werden. Benutzen Sie bitte eine Live-CD
 </comment>
-        <translation>Restore the system partition is mounted and can not be written back. Please use a live CD.</translation>
+        <translation>Partisi sistem yang akan dipulihkan sedang terpasang dan tidak dapat ditulis kembali. Silakan gunakan Live-CD.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1323"/>
-        <location filename="../src/mainWindow.cpp" line="2751"/>
+        <location filename="../src/mainWindow.cpp" line="1566"/>
+        <location filename="../src/mainWindow.cpp" line="2949"/>
         <source>The home partition to be restored is mounted and cannot be written back. Please use a live CD.</source>
         <comment>Die wiederherzustellende Homepartition ist eingehängt und kann nicht zurückgeschrieben werden. Benutzen Sie bitte eine Live-CD
 </comment>
-        <translation>Restore the home partition is mounted and can not be written back. Please use a live CD.</translation>
+        <translation>Partisi home yang akan dipulihkan telah dipasang dan tidak dapat ditulis kembali. Silakan gunakan live CD</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1339"/>
+        <location filename="../src/mainWindow.cpp" line="1247"/>
+        <location filename="../src/mainWindow.cpp" line="1582"/>
         <source>The partition </source>
         <comment>Die Partition </comment>
         <translation>Partisi</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1378"/>
+        <location filename="../src/mainWindow.cpp" line="1621"/>
         <source>The key length must be between 6 and 64 characters.</source>
         <comment>Die Schlüssellänge muss zwischen 6 und 64 Zeichen sein.
 </comment>
         <translation>Panjang kunci harus antara 6 dan 64 karakter</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1405"/>
-        <location filename="../src/mainWindow.cpp" line="2862"/>
+        <location filename="../src/mainWindow.cpp" line="1648"/>
+        <location filename="../src/mainWindow.cpp" line="3060"/>
         <source>The recovery is performed.</source>
         <comment>Die Wiederherstellung wird durchgeführt</comment>
         <translation>The restoring is performed</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2812"/>
+        <source>Backup and restore partitions, directory and MBR.
+version 2.8.9-3, November 30, 2026</source>
+        <comment>Sichern und Wiederherstellen von Partitionen, Verzeichnissen und MBR  2.8.9-3 30.11 2026
+</comment>
+        <translation type="obsolete">Cadangkan dan pulihkan partisi, direktori, dan MBR.
+versi 2.8.9-3, 30.November. 2026</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="2844"/>
+        <source> does not exist. The program is aborted.</source>
+        <comment> ist nicht vorhanden. Das Programm wird abgebrochen
+</comment>
+        <translation> idak ada. Program dihentikan.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="3010"/>
         <source>
 The write-back is canceled.
  </source>
@@ -2064,38 +2189,38 @@ Das Zurückschreiben  wird abgebrochen.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="252"/>
+        <location filename="../src/mainWindow.cpp" line="272"/>
         <source>lz4</source>
         <comment>lz4</comment>
         <translation>lzo</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="262"/>
+        <location filename="../src/mainWindow.cpp" line="282"/>
         <source>zstd</source>
         <comment>zstd</comment>
         <translation>Enkripsi</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1195"/>
+        <location filename="../src/mainWindow.cpp" line="1438"/>
         <source>You have selected an incorrect recovery file. The file extension must be .fsa</source>
         <comment>Sie haben eine falsche Wiederherstellungsdatei ausgesucht. Die Dateiendung muss .fsa sein.</comment>
         <translation>Anda telah memilih file pemulihan yang salah. Ekstensi file harus .fsa</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1262"/>
+        <location filename="../src/mainWindow.cpp" line="1505"/>
         <source>The partition to be recovered  </source>
         <comment>Die wiederherzustellende Partition </comment>
         <translation>Partisi yang akan dipulihkan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1339"/>
+        <location filename="../src/mainWindow.cpp" line="1582"/>
         <source> cannot be unmounted. The program is aborted.</source>
         <comment> kann nicht ausgehängt werden. Das Programm wird abgebrochen
 </comment>
         <translation>tidak dapat dilepas. Program dibatalkan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="394"/>
+        <location filename="../src/mainWindow.cpp" line="414"/>
         <source>Qt-fsarchiver can only be started once. The program must be terminated..
 </source>
         <comment>Qt-fsarchiver kann nur einmal gestartet werden. Das Programm muss beendet werden.
@@ -2103,24 +2228,24 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Qt-fsarchiver hanya bisa dimulai sekali. Program harus dihentikan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1541"/>
-        <location filename="../src/mainWindow.cpp" line="1556"/>
-        <location filename="../src/mainWindow.cpp" line="1569"/>
+        <location filename="../src/mainWindow.cpp" line="1783"/>
+        <location filename="../src/mainWindow.cpp" line="1798"/>
+        <location filename="../src/mainWindow.cpp" line="1811"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>Ya</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1542"/>
-        <location filename="../src/mainWindow.cpp" line="1555"/>
-        <location filename="../src/mainWindow.cpp" line="1568"/>
+        <location filename="../src/mainWindow.cpp" line="1784"/>
+        <location filename="../src/mainWindow.cpp" line="1797"/>
+        <location filename="../src/mainWindow.cpp" line="1810"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>Tidak</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1814"/>
-        <location filename="../src/mainWindow.cpp" line="1826"/>
+        <location filename="../src/mainWindow.cpp" line="2056"/>
+        <location filename="../src/mainWindow.cpp" line="2068"/>
         <source>The partition was successfully backed up.
 </source>
         <comment>Die Partition wurde erfolgreich gesichert.
@@ -2129,55 +2254,55 @@ Das Zurückschreiben  wird abgebrochen.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
-        <location filename="../src/mainWindow.cpp" line="1827"/>
-        <location filename="../src/mainWindow.cpp" line="1876"/>
-        <location filename="../src/mainWindow.cpp" line="1878"/>
-        <location filename="../src/mainWindow.cpp" line="1926"/>
-        <location filename="../src/mainWindow.cpp" line="1930"/>
-        <location filename="../src/mainWindow.cpp" line="1954"/>
-        <location filename="../src/mainWindow.cpp" line="1956"/>
-        <location filename="../src/mainWindow.cpp" line="1963"/>
-        <location filename="../src/mainWindow.cpp" line="1966"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
+        <location filename="../src/mainWindow.cpp" line="2069"/>
+        <location filename="../src/mainWindow.cpp" line="2118"/>
+        <location filename="../src/mainWindow.cpp" line="2120"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
+        <location filename="../src/mainWindow.cpp" line="2196"/>
+        <location filename="../src/mainWindow.cpp" line="2198"/>
+        <location filename="../src/mainWindow.cpp" line="2205"/>
+        <location filename="../src/mainWindow.cpp" line="2208"/>
         <source> files, </source>
         <comment> Dateien, </comment>
         <translation>file,</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
-        <location filename="../src/mainWindow.cpp" line="1827"/>
-        <location filename="../src/mainWindow.cpp" line="1876"/>
-        <location filename="../src/mainWindow.cpp" line="1878"/>
-        <location filename="../src/mainWindow.cpp" line="1926"/>
-        <location filename="../src/mainWindow.cpp" line="1930"/>
-        <location filename="../src/mainWindow.cpp" line="1954"/>
-        <location filename="../src/mainWindow.cpp" line="1963"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
+        <location filename="../src/mainWindow.cpp" line="2069"/>
+        <location filename="../src/mainWindow.cpp" line="2118"/>
+        <location filename="../src/mainWindow.cpp" line="2120"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
+        <location filename="../src/mainWindow.cpp" line="2196"/>
+        <location filename="../src/mainWindow.cpp" line="2205"/>
         <source> directories, </source>
         <comment> Verzeichnisse, </comment>
         <translation> Direktori, </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
-        <location filename="../src/mainWindow.cpp" line="1827"/>
-        <location filename="../src/mainWindow.cpp" line="1876"/>
-        <location filename="../src/mainWindow.cpp" line="1879"/>
-        <location filename="../src/mainWindow.cpp" line="1926"/>
-        <location filename="../src/mainWindow.cpp" line="1954"/>
-        <location filename="../src/mainWindow.cpp" line="1957"/>
-        <location filename="../src/mainWindow.cpp" line="1964"/>
-        <location filename="../src/mainWindow.cpp" line="1967"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
+        <location filename="../src/mainWindow.cpp" line="2069"/>
+        <location filename="../src/mainWindow.cpp" line="2118"/>
+        <location filename="../src/mainWindow.cpp" line="2121"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
+        <location filename="../src/mainWindow.cpp" line="2196"/>
+        <location filename="../src/mainWindow.cpp" line="2199"/>
+        <location filename="../src/mainWindow.cpp" line="2206"/>
+        <location filename="../src/mainWindow.cpp" line="2209"/>
         <source> links and </source>
         <comment> Links und </comment>
         <translation> link dan </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1828"/>
+        <location filename="../src/mainWindow.cpp" line="2070"/>
         <source> specials and the Partition Boot Record have been backed.</source>
         <comment> spezielle Daten und der Partition Boot Sektor wurden gesichert.</comment>
         <translation>spesial dan Partition Boot Record telah dicadangkan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1847"/>
+        <location filename="../src/mainWindow.cpp" line="2089"/>
         <source>The backup of the partition was aborted by the user!
 </source>
         <comment>Die Sicherung der Partition  wurde vom Benutzer abgebrochen!
@@ -2185,7 +2310,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Pencadangan partisi dibatalkan oleh pengguna!</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1854"/>
+        <location filename="../src/mainWindow.cpp" line="2096"/>
         <source>The partition type is not supported.
 </source>
         <comment>Der Partitionstyp wird nicht unterstützt.
@@ -2193,7 +2318,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Tipe partisi tidak didukung.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1861"/>
+        <location filename="../src/mainWindow.cpp" line="2103"/>
         <source>The partition type is not supported. Maybe the partition is encrypted?
 </source>
         <comment>Der Partitionstyp wird nicht unterstützt. Vielleicht ist die Partition verschlüsselt?
@@ -2201,7 +2326,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Tipe partisi tidak didukung. Mungkin partisi dienkripsi?</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1875"/>
+        <location filename="../src/mainWindow.cpp" line="2117"/>
         <source>The backup of the partition was only partially successful.
 </source>
         <comment>Die Sicherung der Partition war nur teilweise erfolgreich
@@ -2209,21 +2334,21 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Pencadangan partisi hanya berhasil sebagian.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="856"/>
-        <location filename="../src/mainWindow.cpp" line="859"/>
+        <location filename="../src/mainWindow.cpp" line="1019"/>
+        <location filename="../src/mainWindow.cpp" line="1022"/>
         <source>Enter password again</source>
         <comment>Passwort nochmals eingeben</comment>
         <translation>Masukkan kata sandi lagi</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="857"/>
-        <location filename="../src/mainWindow.cpp" line="860"/>
+        <location filename="../src/mainWindow.cpp" line="1020"/>
+        <location filename="../src/mainWindow.cpp" line="1023"/>
         <source>Password:</source>
         <comment>Passwort</comment>
         <translation>Kata sandi:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="866"/>
+        <location filename="../src/mainWindow.cpp" line="1029"/>
         <source>The passwords do not match.
 </source>
         <comment>Die Passwörter stimmen nicht überein.
@@ -2231,18 +2356,18 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Kata sandi tidak cocok.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1486"/>
+        <location filename="../src/mainWindow.cpp" line="1728"/>
         <source>qt-fsarchiver</source>
         <translation>qt-fsarchiver</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1495"/>
+        <location filename="../src/mainWindow.cpp" line="1737"/>
         <source>The program must be run with root privileges. The program is terminated.</source>
         <comment>Das Programm muss mit Root-Rechten gestartet werden. Das Programm wird beendet.</comment>
         <translation>Program harus dijalankan dengan hak akses root. Program dihentikan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1778"/>
+        <location filename="../src/mainWindow.cpp" line="2020"/>
         <source>The partition was not backed up successfully. The free space on the hard drive to be backed up was not sufficient or The file is too large. do not use a FAT partition.
 </source>
         <comment>Die Partition wurde nicht erfolgreich gesichert. Der freie Speicherplatz auf der Festplatte auf die gesichert werden sollte war nicht ausreichend oder die Datei ist zu groß. Benutzen Sie keine FAT Partition.
@@ -2250,13 +2375,13 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Partisi tidak berhasil dicadangkan. Ruang kosong pada hard drive yang akan dicadangkan tidak mencukupi atau File terlalu besar. Jangan gunakan partisi FAT.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
         <source> specials have been backed.</source>
         <comment> spezielle Daten wurden gesichert.</comment>
         <translation>Spesial telah dicadangkan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1877"/>
+        <location filename="../src/mainWindow.cpp" line="2119"/>
         <source> specials have been backed.
 </source>
         <comment> spezielle Daten wurden gesichert.
@@ -2264,7 +2389,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Spesial telah dicadangkan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1880"/>
+        <location filename="../src/mainWindow.cpp" line="2122"/>
         <source> special data was not saved correctly.
 </source>
         <comment> spezielle Daten wurden nicht korrekt gesichert.
@@ -2272,7 +2397,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Data khusus tidak disimpan dengan benar.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1895"/>
+        <location filename="../src/mainWindow.cpp" line="2137"/>
         <source>The partition to be restored is mounted. It must be unmounted first! 
 </source>
         <comment>Die Partition die wiederhergestellt werden soll, ist eingehängt. Sie muss zunächst ausgehängt werden!
@@ -2280,29 +2405,29 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Partisi yang akan dipulihkan telah dipasang. Partisi harus dilepas terlebih dahulu!</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1925"/>
-        <location filename="../src/mainWindow.cpp" line="1929"/>
+        <location filename="../src/mainWindow.cpp" line="2167"/>
+        <location filename="../src/mainWindow.cpp" line="2171"/>
         <source>The partition was successfully restored.
 </source>
         <comment>Die Partition wurde erfolgreich wieder hergestellt.
 </comment>
-        <translation>The partition is successful back.
+        <translation>Partisi tersebut telah berhasil dipulihkan.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1926"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
         <source> special data has been restored.</source>
         <comment> spezielle Daten wurden wieder hergestellt.</comment>
         <translation> Spesial telah dikembalikan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1930"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
         <source> links </source>
         <comment> Links </comment>
         <translation>Tautan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1935"/>
+        <location filename="../src/mainWindow.cpp" line="2177"/>
         <source>The restore of the partition was break by user!
 </source>
         <comment>Die Wiederherstellung der Partition  wurde vom Benutzer abgebrochen!
@@ -2310,8 +2435,8 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Pemulihan partisi dirusak oleh pengguna!</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1953"/>
-        <location filename="../src/mainWindow.cpp" line="1962"/>
+        <location filename="../src/mainWindow.cpp" line="2195"/>
+        <location filename="../src/mainWindow.cpp" line="2204"/>
         <source>The restore of the partition was only partially successful.
 </source>
         <comment>Die Wiederherstellung der Partition war nur teilweise erfolgreich
@@ -2319,41 +2444,42 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Pemulihan partisi hanya berhasil sebagian.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1930"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
         <source> specials and the Partition Boot Record have been restored.</source>
         <comment> spezielle Daten und der Partition Boot Sektor wurden wieder hergestellt.</comment>
         <translation>khusus dan Partisi Boot Record telah dipulihkan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="970"/>
+        <location filename="../src/mainWindow.cpp" line="1109"/>
         <source>There is not enough space on the hard disk for the backup. The backup is canceled.</source>
         <comment>Auf der festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.
 </comment>
         <translation>Tidak ada cukup ruang pada hard drive untuk pencadangan. Pencadangan dibatalkan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1487"/>
+        <location filename="../src/mainWindow.cpp" line="1729"/>
         <source>Backup and restore partitions, directory and MBR.
-version 2.8.9-2, August 8, 2026</source>
-<comment>Sichern und Wiederherstellen von Partitionen, Verzeichnissen und MBR  2.8.9-2 8.8 2026</comment>
+version 2.8.9-3, November 30, 2026</source>
+        <comment>Sichern und Wiederherstellen von Partitionen, Verzeichnissen und MBR 
+Version 2.8.9-3, 30. November 2026</comment>
         <translation>Cadangkan dan pulihkan partisi, direktori, dan MBR.
-versi 2.8.9-2, 8.Agustus. 2026</translation>
+versi 2.8.9-3, 30.November. 2026</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1711"/>
+        <location filename="../src/mainWindow.cpp" line="1953"/>
         <source>Warning: This is a live backup. Do not exit the program. The system could be destroyed. Do you want to quit anyway?</source>
         <comment>Warnung: Das ist eine Live-Sicherung. Beenden Sie nicht das Programm. Das System könnte zerstört werden. Wollen Sie trotzdem beenden?</comment>
         <translation>Peringatan: Ini adalah cadangan langsung. Jangan keluar dari program. Sistem dapat rusak. Apakah Anda tetap ingin keluar?</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1956"/>
-        <location filename="../src/mainWindow.cpp" line="1966"/>
+        <location filename="../src/mainWindow.cpp" line="2198"/>
+        <location filename="../src/mainWindow.cpp" line="2208"/>
         <source> directories and </source>
         <comment> Verzeichnisse und </comment>
         <translation>Direktori dan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1972"/>
+        <location filename="../src/mainWindow.cpp" line="2214"/>
         <source>You have tried restore a partition. The selected file can only restore directories. Please restart the program.
 </source>
         <comment>Sie haben versucht eine Partition wiederherzustellen. Die gewählte Datei kann nur Verzeichnisse wiederherstellen. Bitte starten Sie das Programm neu.
@@ -2361,7 +2487,7 @@ versi 2.8.9-2, 8.Agustus. 2026</translation>
         <translation>Anda telah mencoba memulihkan partisi. File yang dipilih hanya dapat memulihkan direktori. Harap mulai ulang program.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1975"/>
+        <location filename="../src/mainWindow.cpp" line="2217"/>
         <source>You have entered an incorrect password.
 </source>
         <comment>Sie haben ein falsches Passwort eingegeben.
@@ -2369,7 +2495,7 @@ versi 2.8.9-2, 8.Agustus. 2026</translation>
         <translation>Anda telah memasukkan password yang salah.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1980"/>
+        <location filename="../src/mainWindow.cpp" line="2222"/>
         <source>The partition to be written back to is too small.
 </source>
         <comment>Die Partition in die zurückgeschrieben wird ist zu klein.
@@ -2377,79 +2503,73 @@ versi 2.8.9-2, 8.Agustus. 2026</translation>
         <translation>Partisi yang akan ditulis kembali terlalu kecil</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2157"/>
+        <location filename="../src/mainWindow.cpp" line="2381"/>
         <source>Backup file name: </source>
         <comment>Sicherungsdateiname: </comment>
         <translation>Nama partisi:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2158"/>
+        <location filename="../src/mainWindow.cpp" line="2382"/>
         <source>Partition  name: </source>
         <comment>Partitionsname: </comment>
         <translation>Jenis partisi:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2159"/>
+        <location filename="../src/mainWindow.cpp" line="2383"/>
         <source>Partition type: </source>
         <comment>Partitionsart: </comment>
         <translation>UUID:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2160"/>
+        <location filename="../src/mainWindow.cpp" line="2384"/>
         <source>UUID: </source>
         <translation>Deskripsi:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2160"/>
+        <location filename="../src/mainWindow.cpp" line="2384"/>
         <source>Description: </source>
         <comment>Bezeichnung: </comment>
         <translation>Ukuran partisi:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2161"/>
+        <location filename="../src/mainWindow.cpp" line="2385"/>
         <source>Partition size: </source>
         <comment>Partitionsgröße: </comment>
         <translation>Penetapan partisi:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2161"/>
-        <location filename="../src/mainWindow.cpp" line="2162"/>
+        <location filename="../src/mainWindow.cpp" line="2385"/>
+        <location filename="../src/mainWindow.cpp" line="2386"/>
         <source>Assignment of the partition: </source>
         <comment>Belegung der Partition: </comment>
         <translation>Kompresi:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2162"/>
+        <location filename="../src/mainWindow.cpp" line="2386"/>
         <source>Compression: </source>
         <comment>Kompression: </comment>
         <translation>Perkiraan ukuran file gambar:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2163"/>
+        <location filename="../src/mainWindow.cpp" line="2387"/>
         <source>Approximate image file sizes: </source>
         <comment>ungefähre Sicherungsdateigröße: </comment>
         <translation>Jalur file cadangan:</translation>
-     </message>
+    </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2177"/>
+        <location filename="../src/mainWindow.cpp" line="2401"/>
         <source>Path of the backup file: </source>
         <comment>Pfad der Sicherungsdatei: </comment>
         <translation>Jalur file cadangan:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2719"/>
+        <location filename="../src/mainWindow.cpp" line="2844"/>
         <source>The partition specified in the command /dev/</source>
         <comment>Die im Auftrag genannte Partition /dev/</comment>
         <translation> Partisi yang ditentukan dalam perintah /dev/</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2719"/>
-        <source> does not exist. The program is aborted.</source>
-        <comment> ist nicht vorhanden. Das Programm wird abgebrochen</comment>
-        <translation> idak ada. Program dihentikan.</translation>
-    </message>
-    <message>
-        <location filename="../src/mainWindow.cpp" line="2812"/>
+        <location filename="../src/mainWindow.cpp" line="3010"/>
         <source>The file required for the restore is not available:
  </source>
         <comment>Die für die Wiederherstellung erforderliche Datei ist nicht vorhanden:
@@ -2457,32 +2577,32 @@ versi 2.8.9-2, 8.Agustus. 2026</translation>
         <translation>File yang diperlukan untuk pemulihan tidak tersedia:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2841"/>
+        <location filename="../src/mainWindow.cpp" line="3039"/>
         <source>The UUID of the partition to be restored  </source>
         <comment>Die UUID der wiederherzustellende Partition </comment>
         <translation>UUID partisi yang akan dipulihkan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2842"/>
+        <location filename="../src/mainWindow.cpp" line="3040"/>
         <source> does not match the saved UUID  </source>
         <comment> stimmt nicht mit der gesicherten UUID überein</comment>
         <translation>tidak cocok dengan UUID yang disimpan</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2940"/>
+        <location filename="../src/mainWindow.cpp" line="3137"/>
         <source>There is not enough space on the hard disk for the backup. The backup is canceled.</source>
         <comment>Auf der Festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.
 </comment>
         <translation>Tidak ada cukup ruang pada hard drive untuk pencadangan. Pencadangan dibatalkan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2181"/>
+        <location filename="../src/mainWindow.cpp" line="2405"/>
         <source>Other notes: </source>
         <comment>weitere Hinweise:</comment>
         <translation>partisi yang akan dilindungi/dijamin: / (direktori sistem root)</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1955"/>
+        <location filename="../src/mainWindow.cpp" line="2197"/>
         <source> specials has been restored.
 </source>
         <comment> spezielle Daten wurden wiederhergestellt.
@@ -2490,8 +2610,8 @@ versi 2.8.9-2, 8.Agustus. 2026</translation>
         <translation>Spesial telah dipulihkan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1958"/>
-        <location filename="../src/mainWindow.cpp" line="1968"/>
+        <location filename="../src/mainWindow.cpp" line="2200"/>
+        <location filename="../src/mainWindow.cpp" line="2210"/>
         <source> specials were not properly restored.
 </source>
         <comment> spezielle Daten wurden nicht korrekt wiederhergestellt.
@@ -2499,7 +2619,7 @@ versi 2.8.9-2, 8.Agustus. 2026</translation>
         <translation>Spesial tidak dipulihkan dengan benar.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1965"/>
+        <location filename="../src/mainWindow.cpp" line="2207"/>
         <source> special data and the partition boot sector were restored.
 </source>
         <comment> spezielle Daten und der Partition Boot Sektor wurden wieder hergestellt.
@@ -2507,59 +2627,59 @@ versi 2.8.9-2, 8.Agustus. 2026</translation>
         <translation>Data khusus dan sektor boot partisi dipulihkan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2164"/>
+        <location filename="../src/mainWindow.cpp" line="2388"/>
         <source>to be protected/secured partition: / (root system directory) </source>
         <comment>zu sichernde / gesicherte Partition: / (Wurzel-Systemverzeichnis) </comment>
         <translation>Sistem operasi:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2169"/>
-        <location filename="../src/mainWindow.cpp" line="2175"/>
+        <location filename="../src/mainWindow.cpp" line="2393"/>
+        <location filename="../src/mainWindow.cpp" line="2399"/>
         <source>Operating system: </source>
         <comment>Betriebsystem: </comment>
         <translation>Kernel:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2169"/>
-        <location filename="../src/mainWindow.cpp" line="2175"/>
+        <location filename="../src/mainWindow.cpp" line="2393"/>
+        <location filename="../src/mainWindow.cpp" line="2399"/>
         <source>Kernel: </source>
         <translation>partisi yang akan dilindungi/dijamin: /home</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2171"/>
+        <location filename="../src/mainWindow.cpp" line="2395"/>
         <source>to be protected/secured partition: /home</source>
         <comment>zu sichernde/gesicherte Partition: /home</comment>
         <translation>MB</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2178"/>
+        <location filename="../src/mainWindow.cpp" line="2402"/>
         <source>Free space on the hard disk to be backed up to: </source>
         <comment>Freier Speicherplatz auf der Festplatte auf die gesichert wird: </comment>
         <translation>Ruang kosong pada hard disk yang akan dicadangkan:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2197"/>
+        <location filename="../src/mainWindow.cpp" line="2421"/>
         <source> MB</source>
         <translation>MB</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2208"/>
+        <location filename="../src/mainWindow.cpp" line="2432"/>
         <source> TB</source>
         <translation>TB</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2219"/>
+        <location filename="../src/mainWindow.cpp" line="2443"/>
         <source> GB</source>
         <translation>GB</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2544"/>
+        <location filename="../src/mainWindow.cpp" line="2732"/>
         <source>Existing list entries</source>
         <comment>vorhandene Listeinträge</comment>
         <translation>Entri daftar yang ada</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2574"/>
+        <location filename="../src/mainWindow.cpp" line="2762"/>
         <source>There is no order available
 </source>
         <comment>Es ist kein Autrag vorhanden
@@ -2567,17 +2687,17 @@ versi 2.8.9-2, 8.Agustus. 2026</translation>
         <translation>Tidak ada pesanan yang tersedia</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2668"/>
+        <location filename="../src/mainWindow.cpp" line="2900"/>
         <source>No USB disk is connected, The program is terminated.</source>
         <comment>Es ist keine USB-Platte angeschlossen, Das Programm wird beendet.
 </comment>
         <translation>Tidak ada disk USB yang terhubung, Program dihentikan.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1713"/>
+        <location filename="../src/mainWindow.cpp" line="1955"/>
         <source>Do you really want to stop backing up or restoring the partition?</source>
         <comment>Wollen Sie wirklich die Sicherung oder Wiederherstellung der Partition beenden?</comment>
-        <translation>Do you really want to break the save or restore from the partition?</translation>
+        <translation>Apakah Anda benar-benar ingin menghentikan proses pencadangan atau pemulihan partisi ini?</translation>
     </message>
 </context>
 <context>
@@ -2593,49 +2713,49 @@ versi 2.8.9-2, 8.Agustus. 2026</translation>
         <translation>Partisi yang ada:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="467"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="457"/>
         <source>Backup directory:</source>
         <translation>Direktori cadangan:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="172"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="162"/>
         <source>Start the backup of a partition.</source>
         <translation>Mulai cadangan dari sebuah partisi.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="175"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="165"/>
         <source>Save partition</source>
         <translation>Didukung partisi </translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="192"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="182"/>
         <source>Exit</source>
         <translation>Keluar</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="182"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="172"/>
         <source>Start restore a partition.</source>
         <translation>Mulai mengembalikan partisi.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="185"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="175"/>
         <source>Partition restore</source>
         <translation>Mengembalikan partisi</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="338"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="328"/>
         <source>elapsed time:</source>
         <translation>berlalu waktu:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="348"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="338"/>
         <source>On the number saved
 Files/directories:</source>
         <translation>Pada jumlah yang disimpan
 File/direktori:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="356"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="346"/>
         <source>already saved 
 files/directories:</source>
         <translation>sudah disimpan
@@ -2650,11 +2770,6 @@ file/direktori:</translation>
         <location filename="../src/ui/fsarchiverMain.ui" line="64"/>
         <source>An existing backup file with the same name is overwritten without confirmation.</source>
         <translation>File cadangan yang ada dengan nama yang sama ditimpa tanpa konfirmasi.</translation>
-    </message>
-    <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="94"/>
-        <source>Split archive , specified size:</source>
-        <translation>Pisahkan arsip, ukuran yang ditentukan:</translation>
     </message>
     <message>
         <location filename="../src/ui/fsarchiverMain.ui" line="23"/>
@@ -2672,53 +2787,58 @@ with fsarchi&amp;ver</source>
 dengan fsarchiver</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="231"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="94"/>
+        <source>Save GPT/MBR</source>
+        <translation>Simpan GPT/MBR</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/fsarchiverMain.ui" line="221"/>
         <source>.</source>
         <translation>.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="295"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="285"/>
         <source>z</source>
         <translation>z</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="308"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="298"/>
         <source>2</source>
         <translation>Pesanan yang ada {2?}</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="578"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="568"/>
         <source>Se&amp;ttings</source>
         <translation>Pengaturan</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="619"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="609"/>
         <source>&amp;Restore partition</source>
         <translation>Pulihkan partisi</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="637"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="627"/>
         <source>&amp;Information qt-fsarchiver</source>
         <translation>Informasi qt-fsarchiver</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="714"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="704"/>
         <source>&amp;Clone HD, HD-Image built and restore</source>
         <translation>Klon HD, HD-Image dibuat dan dipulihkan</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="723"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="713"/>
         <source>Order</source>
         <translation>Pesanan</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="732"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="722"/>
         <source>Order list edit</source>
         <translation>Daftar pesanan edit</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="324"/>
-        <location filename="../src/ui/fsarchiverMain.ui" line="364"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="314"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="354"/>
         <source>seconds</source>
         <translation>sudah disimpan</translation>
     </message>
@@ -2728,41 +2848,41 @@ dengan fsarchiver</translation>
         <translation>Pilih partisi yang akan dicadangkan atau ditulis kembali.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="461"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="451"/>
         <source>Directory where the backup file is written or directory where the recovery file is stored.</source>
         <translation>Direktori tempat file cadangan ditulis atau direktori tempat file pemulihan disimpan.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="250"/>
-        <location filename="../src/ui/fsarchiverMain.ui" line="269"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="240"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="259"/>
         <source>1</source>
         <translation>Pesanan yang ada</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="162"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="152"/>
         <source>Name the backup file:</source>
         <translation>Beri nama file cadangan:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="331"/>
-        <location filename="../src/ui/fsarchiverMain.ui" line="399"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="321"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="389"/>
         <source>minutes</source>
         <translation>menit</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="392"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="382"/>
         <source>remaining time:</source>
         <translation>sisa waktu</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="128"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="118"/>
         <source>Number of processors
 cores for to be used fsarchiver:</source>
         <translation>Jumlah prosesor
 inti yang akan digunakan fsarchiver:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="143"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="133"/>
         <source>Compression
 setting:</source>
         <translation>Kompresi
@@ -2786,88 +2906,83 @@ backup key</source>
 kunci cadangan</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="113"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="103"/>
         <source>PBR is the first block of a bootable partition.</source>
         <translation>PBR adalah blok pertama dari setiap partisi bootable.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="116"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="106"/>
         <source>Save PBR</source>
         <extracomment>PBR sichern</extracomment>
         <translation>Simpan PBR</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="104"/>
-        <source>GB</source>
-        <translation>GB</translation>
-    </message>
-    <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="560"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="550"/>
         <source>&amp;Actions</source>
         <translation>Tindakan</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="584"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="574"/>
         <source>&amp;Information</source>
         <translation>Informasi</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="590"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="580"/>
         <source>&amp;Exit</source>
         <translation>Keluar</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="610"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="600"/>
         <source>&amp;Backup partition</source>
         <translation>Partisi cadangan</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="628"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="618"/>
         <source>&amp;Basic Settings</source>
         <translation>Pengaturan Dasar</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="646"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="636"/>
         <source>Save &amp;MBR/GPT</source>
         <translation>Simpan MBR/GPT</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="655"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="645"/>
         <source>R&amp;estore MBR/GPT</source>
         <translation>Pulihkan MBR/GPT</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="664"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="654"/>
         <source>Rest&amp;ore directory </source>
         <translation>Pulihkan direktori</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="673"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="663"/>
         <source>Save &amp;directory </source>
         <translation>Simpan direktori</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="682"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="672"/>
         <source>&amp;Exit program</source>
         <translation>Keluar dari program</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="199"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="189"/>
         <source>Show hidden directories and files</source>
-        <translation>Restore partition</translation>
+        <translation>Tampilkan direktori dan file yang tersembunyi</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="601"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="591"/>
         <source>Basic Settings</source>
         <translation>Pengaturan Dasar</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="696"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="686"/>
         <source>breakprocess</source>
         <translation>breakprocess</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="705"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="695"/>
         <source>Clone Drive HD-Image save/restore </source>
         <translation>Klon Drive simpan/pulihkan HD-Image</translation>
     </message>
@@ -2875,22 +2990,22 @@ kunci cadangan</translation>
 <context>
     <name>OrderDialog</name>
     <message>
-        <location filename="../src/order.cpp" line="301"/>
-        <location filename="../src/order.cpp" line="322"/>
-        <location filename="../src/order.cpp" line="376"/>
+        <location filename="../src/order.cpp" line="304"/>
+        <location filename="../src/order.cpp" line="325"/>
+        <location filename="../src/order.cpp" line="379"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>Catatan</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="301"/>
+        <location filename="../src/order.cpp" line="304"/>
         <source>There are no backupfiles to delete.</source>
         <comment>Es sind keine Sicherungdateien zum löschen vorhanden.
 </comment>
         <translation>Tidak ada file cadangan untuk dihapus</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="304"/>
+        <location filename="../src/order.cpp" line="307"/>
         <source>It will delete 
 </source>
         <comment>Es werden 
@@ -2898,7 +3013,7 @@ kunci cadangan</translation>
         <translation>Ini akan menghapus</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="304"/>
+        <location filename="../src/order.cpp" line="307"/>
         <source>Do you want to continue?
 </source>
         <comment>Sicherungsdateien gelöscht. Wollen Sie fortfahren?
@@ -2906,7 +3021,7 @@ kunci cadangan</translation>
         <translation>Apakah Anda ingin melanjutkan?</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="322"/>
+        <location filename="../src/order.cpp" line="325"/>
         <source>The backup files were deleted. 
 </source>
         <comment>Die Sicherungsdateien wurden gelöscht.
@@ -2914,19 +3029,19 @@ kunci cadangan</translation>
         <translation>File cadangan telah dihapus.</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="329"/>
+        <location filename="../src/order.cpp" line="332"/>
         <source>Do you really want to delete all orders?</source>
         <comment>Wollen Sie wirklich alle Aufträge löschen?</comment>
         <translation>Apakah Anda benar-benar ingin menghapus semua pesanan?</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="377"/>
+        <location filename="../src/order.cpp" line="380"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>Ya</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="378"/>
+        <location filename="../src/order.cpp" line="381"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>Tidak</translation>
@@ -2941,28 +3056,28 @@ kunci cadangan</translation>
         <translation>Mengkloning hard drive</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="521"/>
+        <location filename="../src/ui/clone_dialog.ui" line="519"/>
         <source>Image of a &amp;hard disk to create</source>
         <extracomment>sdb</extracomment>
         <translation>Gambar hard disk yang akan dibuat</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="534"/>
+        <location filename="../src/ui/clone_dialog.ui" line="532"/>
         <source>Image of a partition &amp;to create</source>
         <translation>Gambar partisi yang akan dibuat</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="573"/>
+        <location filename="../src/ui/clone_dialog.ui" line="571"/>
         <source>Notes on the backup</source>
         <translation>Catatan untuk cadangan</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="587"/>
+        <location filename="../src/ui/clone_dialog.ui" line="585"/>
         <source>p</source>
         <translation>p</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="613"/>
+        <location filename="../src/ui/clone_dialog.ui" line="611"/>
         <source>Exit</source>
         <extracomment>Abbrechen</extracomment>
         <translation>Keluar</translation>
@@ -2974,114 +3089,114 @@ kunci cadangan</translation>
         <translation>Ada harddisk:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="86"/>
+        <location filename="../src/ui/clone_dialog.ui" line="84"/>
         <source>New harddrive:</source>
         <extracomment>MBR Sicherungsverzeichnis:</extracomment>
         <translation>Harddisk baru:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="99"/>
-        <location filename="../src/ui/clone_dialog.ui" line="112"/>
-        <location filename="../src/ui/clone_dialog.ui" line="626"/>
-        <location filename="../src/ui/clone_dialog.ui" line="639"/>
-        <location filename="../src/ui/clone_dialog.ui" line="652"/>
+        <location filename="../src/ui/clone_dialog.ui" line="97"/>
+        <location filename="../src/ui/clone_dialog.ui" line="110"/>
+        <location filename="../src/ui/clone_dialog.ui" line="624"/>
+        <location filename="../src/ui/clone_dialog.ui" line="637"/>
+        <location filename="../src/ui/clone_dialog.ui" line="650"/>
         <source>CommandLinkButton</source>
         <translation>CommandLinkButton</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="140"/>
-        <location filename="../src/ui/clone_dialog.ui" line="205"/>
+        <location filename="../src/ui/clone_dialog.ui" line="138"/>
+        <location filename="../src/ui/clone_dialog.ui" line="203"/>
         <source>seconds</source>
         <translation>detik</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="166"/>
-        <location filename="../src/ui/clone_dialog.ui" line="231"/>
+        <location filename="../src/ui/clone_dialog.ui" line="164"/>
+        <location filename="../src/ui/clone_dialog.ui" line="229"/>
         <source>minutes</source>
         <translation>menit</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="192"/>
+        <location filename="../src/ui/clone_dialog.ui" line="190"/>
         <source>elapsed time:</source>
         <translation>berlalu waktu:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="257"/>
+        <location filename="../src/ui/clone_dialog.ui" line="255"/>
         <source>remaining time:</source>
         <translation>sisa waktu</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="286"/>
+        <location filename="../src/ui/clone_dialog.ui" line="284"/>
         <source>already saved:</source>
         <translation>sudah disimpan</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="302"/>
+        <location filename="../src/ui/clone_dialog.ui" line="300"/>
         <source>MB</source>
         <translation>MB</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="315"/>
-        <location filename="../src/ui/clone_dialog.ui" line="341"/>
+        <location filename="../src/ui/clone_dialog.ui" line="313"/>
+        <location filename="../src/ui/clone_dialog.ui" line="339"/>
         <source>hours</source>
         <translation>jam</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="367"/>
+        <location filename="../src/ui/clone_dialog.ui" line="365"/>
         <source>Transmission speed:</source>
         <translation>Kecepatan transmisi</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="393"/>
+        <location filename="../src/ui/clone_dialog.ui" line="391"/>
         <source>MB/sec</source>
         <translation>MB/dtk</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="423"/>
-        <location filename="../src/ui/clone_dialog.ui" line="682"/>
+        <location filename="../src/ui/clone_dialog.ui" line="421"/>
+        <location filename="../src/ui/clone_dialog.ui" line="679"/>
         <source>f</source>
         <translation>f</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="436"/>
+        <location filename="../src/ui/clone_dialog.ui" line="434"/>
         <source>Directory in which the image is written</source>
         <translation>Direktori di mana citra dituliskan</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="442"/>
+        <location filename="../src/ui/clone_dialog.ui" line="440"/>
         <source>Backup directory:</source>
         <translation>Direktori cadangan:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="470"/>
+        <location filename="../src/ui/clone_dialog.ui" line="468"/>
         <source>&amp;Image of a hard disk write back</source>
         <extracomment>sdc</extracomment>
         <translation>Gambar penulisan kembali hard disk</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="483"/>
+        <location filename="../src/ui/clone_dialog.ui" line="481"/>
         <source>&amp;Clone hard disk</source>
         <extracomment>sda</extracomment>
         <translation>Kloning hard disk</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="547"/>
+        <location filename="../src/ui/clone_dialog.ui" line="545"/>
         <source>Image of a &amp;partition write back</source>
         <translation>Gambar penulisan kembali partisi</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="502"/>
+        <location filename="../src/ui/clone_dialog.ui" line="500"/>
         <source>Planned action:</source>
         <extracomment>vorgesehene Aktion:</extracomment>
         <translation>Usulan Aksi:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="560"/>
+        <location filename="../src/ui/clone_dialog.ui" line="558"/>
         <source>Use gzip</source>
         <translation>Menggunakan gzip</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="600"/>
+        <location filename="../src/ui/clone_dialog.ui" line="598"/>
         <source>Save/Restore</source>
         <translation>Simpan/Pulihkan</translation>
     </message>
@@ -3211,7 +3326,7 @@ kunci cadangan</translation>
         <location filename="../src/ui/dir_dialog.ui" line="435"/>
         <source>Writing a backup back to the original path.</source>
         <extracomment>Sicherung an den Ursprungsort zurückschreiben</extracomment>
-        <translation>Backup restore to the Origin</translation>
+        <translation>Menyimpan salinan cadangan kembali ke jalur aslinya.</translation>
     </message>
     <message>
         <location filename="../src/ui/dir_dialog.ui" line="459"/>
@@ -3236,13 +3351,13 @@ kunci cadangan</translation>
         <location filename="../src/ui/mbr_dialog.ui" line="27"/>
         <source>Restore only the bootloader area</source>
         <extracomment>nur den Bootloaderbereich wieder herstellen</extracomment>
-        <translation>Only the boot loader area to restore</translation>
+        <translation>Kembalikan hanya area bootloader</translation>
     </message>
     <message>
         <location filename="../src/ui/mbr_dialog.ui" line="32"/>
         <source>Restoring the bootloader area and partition table</source>
         <extracomment>Bootloaderbereich und die Partitionstabelle wieder herstellen</extracomment>
-        <translation>Bootloader area and restore the partition table</translation>
+        <translation>Memulihkan area bootloader dan tabel partisi</translation>
     </message>
     <message>
         <location filename="../src/ui/mbr_dialog.ui" line="37"/>
@@ -3254,7 +3369,7 @@ kunci cadangan</translation>
         <location filename="../src/ui/mbr_dialog.ui" line="42"/>
         <source>Restore hidden area. (Without bootloader and without partition table).</source>
         <extracomment>Verborgenen Bereich  wieder herstellen. (Ohne  Bootloader und ohne Partitionstabelle).</extracomment>
-        <translation>Secretly area to restore. (Without Boot Loader and without partition table).</translation>
+        <translation>Kembalikan area yang tersembunyi. (Tanpa bootloader dan tanpa tabel partisi).</translation>
     </message>
     <message>
         <location filename="../src/ui/mbr_dialog.ui" line="61"/>
@@ -3386,7 +3501,7 @@ standar:</translation>
         <location filename="../src/ui/setting.ui" line="126"/>
         <source>Activate notes for backup  by default</source>
         <extracomment>Hinweise zur Sicherung * standardmäßig aktivieren</extracomment>
-        <translation>Backup note enable by default</translation>
+        <translation>Aktifkan catatan untuk pencadangan  secara default</translation>
     </message>
     <message>
         <location filename="../src/ui/setting.ui" line="139"/>
@@ -3403,10 +3518,10 @@ back to the original location</translation>
         <translation>Aktifkan enkripsi secara default</translation>
     </message>
     <message>
-        <location filename="../src/ui/setting.ui" line="166"/>
-        <source>Archive file size divided on DVD</source>
-        <extracomment>Archiv-Datei auf DVD * Größe aufteilen</extracomment>
-        <translation>Ukuran file arsip dibagi pada DVD</translation>
+        <location filename="../src/ui/setting.ui" line="205"/>
+        <source>Save PBR by default</source>
+        <extracomment>PBR standradmäßig sichern</extracomment>
+        <translation>Simpan PBR sebagai pengaturan default</translation>
     </message>
     <message>
         <location filename="../src/ui/setting.ui" line="310"/>
@@ -3422,16 +3537,16 @@ pengguna grafis</translation>
         <translation>Simpan Pengaturan</translation>
     </message>
     <message>
+        <location filename="../src/ui/setting.ui" line="166"/>
+        <source>Save GPT/MBR by default</source>
+        <extracomment>Save GPT/MBR by default</extracomment>
+        <translation>Simpan GPT/MBR sebagai pengaturan default</translation>
+    </message>
+    <message>
         <location filename="../src/ui/setting.ui" line="192"/>
         <source>Exit</source>
         <extracomment>Beenden</extracomment>
         <translation>Keluar</translation>
-    </message>
-    <message>
-        <location filename="../src/ui/setting.ui" line="205"/>
-        <source>Safe PBR by default</source>
-        <extracomment>PBR standradmäßig sichern</extracomment>
-        <translation>PBR Aman secara default</translation>
     </message>
     <message>
         <location filename="../src/ui/setting.ui" line="218"/>
@@ -3442,7 +3557,7 @@ pengguna grafis</translation>
     <message>
         <location filename="../src/ui/setting.ui" line="231"/>
         <source>Show hidden directories and files</source>
-        <translation>Restore partition</translation>
+        <translation>bagaimana direktori dan file tersembunyi</translation>
     </message>
     <message>
         <location filename="../src/ui/setting.ui" line="254"/>

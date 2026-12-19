@@ -65,8 +65,7 @@ After installing qt-fsarchiver, the system must be restarted once before changes
 Using the menu option "Actions" from the toolbar or the following actions can be selected:
 "Partition backup/restore partitions", "Partition backup/restore over a network", "MBR/GPT backup / restore your files", "Directories save/restore" and "clone HD, create oder restore an Image".
 The program automatically detects if the Master Boot Record or GUID partition table must be secured.
-Additionally, the menu item "Settings" basic settings such as number of cores or compression strength and can be adjusted further.
-When backups of partitions can be used to determine whether the partition boot record (PBR) should be backed up. Grub does not support the PBR. With Grub, the backup is usually no significance.
+When backing up partitions, you can choose whether to include GPT and MBR in the backup. You can also choose whether to include the partition boot record (PBR), GPT and MBR in the backup. When using GRUB, this option is normally irrelevant, as GRUB only accesses the PBR via the chainloader, which is not used when booting the Linux system.
 
 The backup is always followed the same schema: You choose the name for the backup, the program automatically adds the name with a date stamp, then you choose the partition to be backed up or the directory to be backed up. Now the directory are selected in which the backup should be stored. then select the directory where the backup should be stored. the button "secure partition" button and begin the backup.
 USB partitions are mounted under /media/user or under run/media/user.

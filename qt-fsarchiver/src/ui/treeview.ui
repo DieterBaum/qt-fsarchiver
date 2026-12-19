@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>473</width>
-    <height>415</height>
+    <height>449</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -19,22 +19,22 @@
      <x>10</x>
      <y>10</y>
      <width>451</width>
-     <height>391</height>
+     <height>421</height>
     </rect>
    </property>
    <property name="frameShape">
-    <enum>QFrame::StyledPanel</enum>
+    <enum>QFrame::Shape::StyledPanel</enum>
    </property>
    <property name="frameShadow">
-    <enum>QFrame::Raised</enum>
+    <enum>QFrame::Shadow::Raised</enum>
    </property>
    <widget class="QPushButton" name="cmd_cancel">
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>350</y>
+      <y>370</y>
       <width>423</width>
-      <height>27</height>
+      <height>35</height>
      </rect>
     </property>
     <property name="text">
@@ -53,7 +53,7 @@
       <x>10</x>
       <y>320</y>
       <width>423</width>
-      <height>27</height>
+      <height>35</height>
      </rect>
     </property>
     <property name="text">

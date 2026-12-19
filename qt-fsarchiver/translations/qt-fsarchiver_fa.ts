@@ -5,128 +5,130 @@
     <name>DialogClone</name>
     <message>
         <location filename="../src/clone.cpp" line="112"/>
-        <location filename="../src/clone.cpp" line="754"/>
+        <location filename="../src/clone.cpp" line="808"/>
         <source>Clone Harddrive</source>
         <comment>Festplatte klonen</comment>
         <translation>کلون پارتیشن</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="293"/>
-        <location filename="../src/clone.cpp" line="510"/>
-        <location filename="../src/clone.cpp" line="571"/>
+        <location filename="../src/clone.cpp" line="295"/>
+        <location filename="../src/clone.cpp" line="537"/>
+        <location filename="../src/clone.cpp" line="600"/>
         <source>already saved</source>
         <comment>bereits gesichert</comment>
         <translation>در حال حاضر ذخیره</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="297"/>
-        <location filename="../src/clone.cpp" line="301"/>
+        <location filename="../src/clone.cpp" line="299"/>
+        <location filename="../src/clone.cpp" line="303"/>
         <location filename="../src/clone.cpp" line="352"/>
         <location filename="../src/clone.cpp" line="361"/>
-        <location filename="../src/clone.cpp" line="377"/>
-        <location filename="../src/clone.cpp" line="406"/>
-        <location filename="../src/clone.cpp" line="410"/>
-        <location filename="../src/clone.cpp" line="440"/>
-        <location filename="../src/clone.cpp" line="464"/>
-        <location filename="../src/clone.cpp" line="524"/>
-        <location filename="../src/clone.cpp" line="529"/>
-        <location filename="../src/clone.cpp" line="581"/>
-        <location filename="../src/clone.cpp" line="585"/>
-        <location filename="../src/clone.cpp" line="615"/>
-        <location filename="../src/clone.cpp" line="634"/>
-        <location filename="../src/clone.cpp" line="669"/>
-        <location filename="../src/clone.cpp" line="673"/>
-        <location filename="../src/clone.cpp" line="709"/>
-        <location filename="../src/clone.cpp" line="741"/>
-        <location filename="../src/clone.cpp" line="926"/>
-        <location filename="../src/clone.cpp" line="1121"/>
-        <location filename="../src/clone.cpp" line="1126"/>
-        <location filename="../src/clone.cpp" line="1131"/>
-        <location filename="../src/clone.cpp" line="1138"/>
-        <location filename="../src/clone.cpp" line="1145"/>
-        <location filename="../src/clone.cpp" line="1152"/>
-        <location filename="../src/clone.cpp" line="1200"/>
-        <location filename="../src/clone.cpp" line="1205"/>
-        <location filename="../src/clone.cpp" line="1212"/>
-        <location filename="../src/clone.cpp" line="1218"/>
-        <location filename="../src/clone.cpp" line="1994"/>
-        <location filename="../src/clone.cpp" line="2007"/>
+        <location filename="../src/clone.cpp" line="378"/>
+        <location filename="../src/clone.cpp" line="404"/>
+        <location filename="../src/clone.cpp" line="433"/>
+        <location filename="../src/clone.cpp" line="437"/>
+        <location filename="../src/clone.cpp" line="467"/>
+        <location filename="../src/clone.cpp" line="491"/>
+        <location filename="../src/clone.cpp" line="551"/>
+        <location filename="../src/clone.cpp" line="556"/>
+        <location filename="../src/clone.cpp" line="610"/>
+        <location filename="../src/clone.cpp" line="614"/>
+        <location filename="../src/clone.cpp" line="644"/>
+        <location filename="../src/clone.cpp" line="661"/>
+        <location filename="../src/clone.cpp" line="688"/>
+        <location filename="../src/clone.cpp" line="723"/>
+        <location filename="../src/clone.cpp" line="727"/>
+        <location filename="../src/clone.cpp" line="763"/>
+        <location filename="../src/clone.cpp" line="795"/>
+        <location filename="../src/clone.cpp" line="980"/>
+        <location filename="../src/clone.cpp" line="1175"/>
+        <location filename="../src/clone.cpp" line="1180"/>
+        <location filename="../src/clone.cpp" line="1185"/>
+        <location filename="../src/clone.cpp" line="1192"/>
+        <location filename="../src/clone.cpp" line="1199"/>
+        <location filename="../src/clone.cpp" line="1206"/>
+        <location filename="../src/clone.cpp" line="1254"/>
+        <location filename="../src/clone.cpp" line="1259"/>
+        <location filename="../src/clone.cpp" line="1266"/>
+        <location filename="../src/clone.cpp" line="1272"/>
+        <location filename="../src/clone.cpp" line="2068"/>
+        <location filename="../src/clone.cpp" line="2081"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>توجه داشته باشید</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="434"/>
-        <location filename="../src/clone.cpp" line="703"/>
+        <location filename="../src/clone.cpp" line="461"/>
+        <location filename="../src/clone.cpp" line="757"/>
         <source> Do you want to continue restore?</source>
         <comment> überein. Wollen Sie trotzdem die Wiederherstellung durchführen?</comment>
         <translation> آیا واقعاً می خواهید پشتیبان گیری یا بازیابی دایرکتوری را به پایان برسانید؟</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="524"/>
-        <location filename="../src/clone.cpp" line="581"/>
-        <location filename="../src/clone.cpp" line="669"/>
+        <location filename="../src/clone.cpp" line="551"/>
+        <location filename="../src/clone.cpp" line="610"/>
+        <location filename="../src/clone.cpp" line="723"/>
         <source>You must select a hard drive.</source>
         <comment>Sie müssen eine Festplatte auswählen.
 </comment>
         <translation>شما باید یک دیسک سخت را انتخاب کنید.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="529"/>
+        <location filename="../src/clone.cpp" line="556"/>
         <source>The selected hard drive is too small.</source>
         <comment>Die gewählte Festplatte ist zu klein.
 </comment>
         <translation>هارد دیسک انتخاب شده خیلی کوچک است.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="440"/>
-        <location filename="../src/clone.cpp" line="709"/>
+        <location filename="../src/clone.cpp" line="467"/>
+        <location filename="../src/clone.cpp" line="763"/>
         <source>There is a root or home partition on the hard disk. You must use a live DVD.</source>
         <comment>Auf der Festplatte ist eine root- oder home Partition. Sie müssen eine Live-CD benutzen.
 </comment>
         <translation>بر روی هارد دیسک به ریشه یا پارتیشن خانگی وجود دارد. شما-سی دی زنده می باید.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="543"/>
+        <location filename="../src/clone.cpp" line="570"/>
         <source> Do you want really clone the hard drive? All dates on  </source>
         <comment> Wollen Sie wirklich die Festplatte klonen? Alle Daten auf der Festplatte </comment>
         <translation> آیا می خواهید واقعا کلون دیسک سخت تمام تاریخ در تاریخ  </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="543"/>
+        <location filename="../src/clone.cpp" line="570"/>
         <source> are deleted!</source>
         <comment> werden gelöscht!</comment>
         <translation> حذف می شوند!</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="301"/>
-        <location filename="../src/clone.cpp" line="585"/>
+        <location filename="../src/clone.cpp" line="303"/>
+        <location filename="../src/clone.cpp" line="614"/>
         <source>You must select a folder.</source>
         <comment>Sie müssen ein Verzeichnis auswählen.
 </comment>
         <translation>شما باید یک پوشه را انتخاب کنید.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="606"/>
+        <location filename="../src/clone.cpp" line="635"/>
         <source>Do you really want to create an image of the hard disk?</source>
         <comment> Wollen Sie wirklich ein Abbild der Festplatte erstellen? </comment>
         <translation>یک تصویر از هارد دیسک ساخته شده واقعا دارید؟</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="659"/>
+        <location filename="../src/clone.cpp" line="713"/>
         <source>already written back.</source>
         <comment>bereits zurückgeschrieben</comment>
         <translation>در حال حاضر بازسازی</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="297"/>
+        <location filename="../src/clone.cpp" line="299"/>
         <source>You must select a partition.</source>
         <comment>Sie müssen eine Partition auswählen.
 </comment>
         <translation>باید یک پارتیشن انتخاب کنید.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="332"/>
+        <location filename="../src/clone.cpp" line="334"/>
         <source>Do you really want to create an image of a partition?  </source>
         <comment> Wollen Sie wirklich ein Abbild einer Partition erstellen? </comment>
         <translation>آیا واقعاً می خواهید یک تصویر از یک پارتیشن ایجاد کنید؟</translation>
@@ -140,54 +142,54 @@
         <translation>پشتیبان گیری توسط کاربر لغو شد</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="401"/>
+        <location filename="../src/clone.cpp" line="428"/>
         <source>already restored</source>
         <comment>bereits zurückgeschrieben</comment>
         <translation>قبلا بازسازی شده است</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="406"/>
+        <location filename="../src/clone.cpp" line="433"/>
         <source>You must select a partition.</source>
         <comment>Sie müssen eine Partitiom auswählen.
 </comment>
         <translation>باید یک پارتیشن انتخاب کنید.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="410"/>
+        <location filename="../src/clone.cpp" line="437"/>
         <source>You must select a part.fsa file or an part.fsa.gz file.</source>
         <comment>Sie müssen eine part.fsa- oder eine part.fsa.gz-Datei auswählen.
 </comment>
         <translation>شما باید یک فایل part.fsa یا یک فایل part.fsa.gz را انتخاب کنید.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="433"/>
+        <location filename="../src/clone.cpp" line="460"/>
         <source>Partition to restore </source>
         <comment>Die wiederherzustellende Partition </comment>
         <translation>پارتیشن برای بازیابی</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="434"/>
+        <location filename="../src/clone.cpp" line="461"/>
         <source> does not match the backed up partition.</source>
         <comment> stimmt nicht mit der gesicherten </comment>
-        <translation> does not coincide with the saved  </translation>
+        <translation> با پارتیشن پشتیبان‌گیری‌شده مطابقت ندارد.  </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="465"/>
+        <location filename="../src/clone.cpp" line="492"/>
         <source>The write back was aborted by the user.
 </source>
         <comment>Das Zurückschreiben wurde vom Benutzer abgebrochen
 </comment>
-        <translation>The restore was canceled by user
+        <translation>نوشتن بازگشت توسط کاربر لغو شد.
 </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="470"/>
+        <location filename="../src/clone.cpp" line="497"/>
         <source>Do you really want to write back an image of a partition? </source>
         <comment> Wollen Sie wirklich ein Abbild einer Partition zurückschreiben? </comment>
         <translation>آیا واقعاً می خواهید تصویری از یک پارتیشن را بنویسید؟</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="591"/>
+        <location filename="../src/clone.cpp" line="620"/>
         <source>There is a root or home partition on the hard disk. Do you want to continue?</source>
         <comment>Auf der Festplatte ist eine root- oder home Partition. Wollen Sie fortfahren?
 </comment>
@@ -195,262 +197,276 @@
     </message>
     <message>
         <location filename="../src/clone.cpp" line="362"/>
-        <location filename="../src/clone.cpp" line="616"/>
+        <location filename="../src/clone.cpp" line="645"/>
         <source>There is not enough space on the hard disk for the backup. The backup is canceled.</source>
         <comment>Auf der Festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.
 </comment>
         <translation>فضای کافی روی هارد دیسک برای پشتیبان گیری وجود ندارد. پشتیبان گیری لغو شده است.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="673"/>
+        <location filename="../src/clone.cpp" line="379"/>
+        <location filename="../src/clone.cpp" line="662"/>
+        <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >هارددیسک/فلش‌درایو USB</translation>
+    </message>
+    <message>
+        <location filename="../src/clone.cpp" line="380"/>
+        <location filename="../src/clone.cpp" line="663"/>
+        <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation > در دسترس نیست. باید یک دایرکتوری پشتیبان جدید انتخاب کنید.</translation>
+    </message>
+    <message>
+        <location filename="../src/clone.cpp" line="727"/>
         <source>You must select a gz.fsa file or an img.fsa file.</source>
         <comment>Sie müssen eine gz.fsa- oder eine img.fsa-Datei auswählen.
 </comment>
         <translation>شما باید یک فایل gz.fsa یا یک فایل img.fsa را انتخاب کنید.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="702"/>
+        <location filename="../src/clone.cpp" line="756"/>
         <source>The disk to be recovered </source>
         <comment>Die wiederherzustellende Festplatte </comment>
         <translation>دیسکی که باید بازیابی شود</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="703"/>
+        <location filename="../src/clone.cpp" line="757"/>
         <source> does not coincide with the saved </source>
         <comment> stimmt nicht mit der gesicherten </comment>
         <translation> با ذخیره شده منطبق نیست</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="721"/>
+        <location filename="../src/clone.cpp" line="775"/>
         <source>Do you really want to write back an image of the hard disk? </source>
         <comment> Wollen Sie wirklich ein Abbild der Festplatte zurückschreiben? </comment>
         <translation> آیا می خواهید واقعا بازیابی تصویر دیسک سخت </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="742"/>
-        <location filename="../src/clone.cpp" line="1996"/>
-        <location filename="../src/clone.cpp" line="2009"/>
+        <location filename="../src/clone.cpp" line="796"/>
+        <location filename="../src/clone.cpp" line="2070"/>
+        <location filename="../src/clone.cpp" line="2083"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>بله</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="743"/>
-        <location filename="../src/clone.cpp" line="1995"/>
-        <location filename="../src/clone.cpp" line="2008"/>
+        <location filename="../src/clone.cpp" line="797"/>
+        <location filename="../src/clone.cpp" line="2069"/>
+        <location filename="../src/clone.cpp" line="2082"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>نه</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="773"/>
+        <location filename="../src/clone.cpp" line="827"/>
         <source>Save Harddrive Image</source>
         <comment>Festplatten Abbild erstellen</comment>
         <translation>ذخیره تصویر یک پارتیشن</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1286"/>
-        <location filename="../src/clone.cpp" line="1311"/>
+        <location filename="../src/clone.cpp" line="1340"/>
+        <location filename="../src/clone.cpp" line="1365"/>
         <source>Warning: This is a live backup. Do not exit the program. The system could be destroyed. Do you want to quit anyway?</source>
         <comment>Warnung: Das ist eine Live-Sicherung. Beenden Sie nicht das Programm. Das System könnte zerstört werden. Wollen Sie trotzdem beenden?</comment>
         <translation>هشدار: این یک نسخه پشتیبان زنده است. از برنامه خارج نشوید. سیستم ممکن است نابود شود. آیا به هر حال می خواهید ترک کنید؟</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1758"/>
+        <location filename="../src/clone.cpp" line="1826"/>
         <source>gzip-standard</source>
         <comment>gzip-standard</comment>
         <translation>gzip-standard</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1762"/>
+        <location filename="../src/clone.cpp" line="1830"/>
         <source>No compression</source>
         <comment>keine Kompressiom</comment>
         <translation>بدون فشرده سازی</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1765"/>
+        <location filename="../src/clone.cpp" line="1833"/>
         <source>Backup file name: </source>
         <comment>Sicherungsdateiname: </comment>
         <translation>نام فایل پشتیبان:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1766"/>
+        <location filename="../src/clone.cpp" line="1834"/>
         <source>Partition  name: </source>
         <comment>Partitionsname: </comment>
         <translation>نام پارتیشن:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1767"/>
+        <location filename="../src/clone.cpp" line="1835"/>
         <source>Partition type: </source>
         <comment>Partitionsart: </comment>
         <translation>نوع پارتیشن:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1768"/>
+        <location filename="../src/clone.cpp" line="1836"/>
         <source>UUID: </source>
         <translation>UUID:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1768"/>
+        <location filename="../src/clone.cpp" line="1836"/>
         <source>Description: </source>
         <comment>Bezeichnung: </comment>
         <translation>توضیحات:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1769"/>
+        <location filename="../src/clone.cpp" line="1837"/>
         <source>Partition size: </source>
         <comment>Partitionsgröße: </comment>
         <translation>اندازه پارتیشن:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1769"/>
-        <location filename="../src/clone.cpp" line="1770"/>
+        <location filename="../src/clone.cpp" line="1837"/>
+        <location filename="../src/clone.cpp" line="1838"/>
         <source>Assignment of the partition: </source>
         <comment>Belegung der Partition: </comment>
         <translation>انتساب پارتیشن:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1770"/>
+        <location filename="../src/clone.cpp" line="1838"/>
         <source>Compression: </source>
         <comment>Kompression: </comment>
         <translation>فشرده سازی:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1771"/>
+        <location filename="../src/clone.cpp" line="1839"/>
         <source>Approximate image file sizes: </source>
         <comment>ungefähre Sicherungsdateigröße: </comment>
         <translation>اندازه های تقریبی فایل تصویر:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1783"/>
+        <location filename="../src/clone.cpp" line="1851"/>
         <source>Path of the backup file: </source>
         <comment>Pfad der Sicherungsdatei: </comment>
         <translation>مسیر فایل پشتیبان:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1784"/>
+        <location filename="../src/clone.cpp" line="1852"/>
         <source>Free space on the hard disk to be backed up to: </source>
         <comment>Freier Speicherplatz auf der Festplatte auf die gesichert wird: </comment>
         <translation>فضای خالی بر روی هارد دیسک برای پشتیبان گیری:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1787"/>
+        <location filename="../src/clone.cpp" line="1855"/>
         <source>Other notes: </source>
         <comment>weitere Hinweise:</comment>
         <translation>یادداشت های دیگر:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1772"/>
+        <location filename="../src/clone.cpp" line="1840"/>
         <source>to be protected/secured partition: / (root system directory) </source>
         <comment>zu sichernde / gesicherte Partition: / (Wurzel-Systemverzeichnis) </comment>
         <translation>پارتیشن محافظت شده/ایمن: / (دایرکتوری سیستم ریشه)</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1288"/>
-        <location filename="../src/clone.cpp" line="1313"/>
+        <location filename="../src/clone.cpp" line="1342"/>
+        <location filename="../src/clone.cpp" line="1367"/>
         <source>Do you really want to stop the backup or restore of the partition or a hard disk?</source>
         <comment>Wollen Sie wirklich die Sicherung oder Wiederherstellung der Partition oder der Festplatte beenden?</comment>
         <translation>آیا واقعاً می خواهید پشتیبان گیری یا بازیابی پارتیشن یا هارد دیسک را متوقف کنید؟</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1777"/>
+        <location filename="../src/clone.cpp" line="1845"/>
         <source>Operating system: </source>
         <comment>Betriebsystem: </comment>
         <translation>سیستم عامل:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1777"/>
+        <location filename="../src/clone.cpp" line="1845"/>
         <source>Kernel: </source>
         <translation>هسته:</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1779"/>
+        <location filename="../src/clone.cpp" line="1847"/>
         <source>to be protected/secured partition: /home</source>
         <comment>zu sichernde/gesicherte Partition: /home</comment>
         <translation>برای محافظت / پارتیشن امن: /home</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1838"/>
+        <location filename="../src/clone.cpp" line="1906"/>
         <source> MB</source>
         <translation>مگابایت</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1849"/>
+        <location filename="../src/clone.cpp" line="1917"/>
         <source> TB</source>
         <translation>TB</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1860"/>
+        <location filename="../src/clone.cpp" line="1928"/>
         <source> GB</source>
         <translation>GB</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="377"/>
-        <location filename="../src/clone.cpp" line="634"/>
+        <location filename="../src/clone.cpp" line="404"/>
+        <location filename="../src/clone.cpp" line="688"/>
         <source>The backup of the hard disk image was not successful.</source>
         <comment>Das Sichern des Abbildes der Festplatte war nicht erfolgreich.
 </comment>
         <translation>پشتیبان گیری از تصویر هارد دیسک موفقیت آمیز نبود.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1205"/>
+        <location filename="../src/clone.cpp" line="1259"/>
         <source>The recovery of the partition image was successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Partition war erfolgreich.</comment>
         <translation>بازیابی تصویر پارتیشن با موفقیت انجام شد.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1212"/>
+        <location filename="../src/clone.cpp" line="1266"/>
         <source>Hard disk image recovery was not successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Festplatte war nicht erfolgreich.</comment>
         <translation>بازیابی تصویر هارد دیسک موفقیت آمیز نبود.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1218"/>
+        <location filename="../src/clone.cpp" line="1272"/>
         <source>The recovery of the partition image was not successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Partition war nicht erfolgreich.</comment>
         <translation>بازیابی تصویر پارتیشن موفقیت آمیز نبود.</translation>
     </message>
     <message>
         <location filename="../src/clone.cpp" line="126"/>
-        <location filename="../src/clone.cpp" line="759"/>
-        <location filename="../src/clone.cpp" line="778"/>
-        <location filename="../src/clone.cpp" line="800"/>
+        <location filename="../src/clone.cpp" line="813"/>
+        <location filename="../src/clone.cpp" line="832"/>
+        <location filename="../src/clone.cpp" line="854"/>
         <source>Exist harddrive</source>
         <comment>Existierende Festplatte</comment>
         <translation>هارد دیسک وجود دارد</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="794"/>
+        <location filename="../src/clone.cpp" line="848"/>
         <source>Write hard disk image back</source>
         <comment>Festplatten Abbild zurückschreiben</comment>
         <translation>بازیابی درایوهای سختافزاری تصویر</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="818"/>
+        <location filename="../src/clone.cpp" line="872"/>
         <source>Save Partition Image</source>
         <comment>Image einer Partition erstellen</comment>
         <translation>ذخیره تصویر پارتیشن</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="820"/>
+        <location filename="../src/clone.cpp" line="874"/>
         <source>Save Partition Image</source>
         <comment>Partition Abbild erstellen</comment>
         <translation>ذخیره تصویر پارتیشن</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="834"/>
+        <location filename="../src/clone.cpp" line="888"/>
         <source>Writing back the image of a partition</source>
         <comment>Image einer Partition zurückschreiben</comment>
         <translation>بازنویسی تصویر یک پارتیشن</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="836"/>
+        <location filename="../src/clone.cpp" line="890"/>
         <source>Writing back the image of a partition</source>
         <comment>Partition Abbild zurückschreiben</comment>
         <translation>بازنویسی تصویر یک پارتیشن</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="927"/>
+        <location filename="../src/clone.cpp" line="981"/>
         <source>You have selected a directory. You must select a gz.fsa file.
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen eine gz.fsa Datei auswählen
@@ -459,59 +475,59 @@
 </translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1121"/>
+        <location filename="../src/clone.cpp" line="1175"/>
         <source>The cloning of the hard disk was successful.</source>
         <comment>Das Klonen der Festplatte war erfolgreich.
 </comment>
         <translation>کلون از هارد دیسک با موفقیت بود.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="308"/>
+        <location filename="../src/clone.cpp" line="310"/>
         <source>There is a root or home partition. Do you want to continue?</source>
         <comment>Es ist eine root- oder home Partition vorhanden. Wollen Sie fortfahren?
 </comment>
         <translation>یک پارتیشن روت یا خانگی وجود دارد. آیا می خواهید ادامه دهید؟</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="537"/>
+        <location filename="../src/clone.cpp" line="564"/>
         <source>There is a root or home partition on the hard disk. Do you want to continue?</source>
         <comment>Auf der Festplatte ist eine root- oder home Partition. Wollen Sie fortfahren.
 </comment>
         <translation>روی هارد دیسک یک پارتیشن root یا home وجود دارد. آیا می خواهید ادامه دهید؟</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1126"/>
+        <location filename="../src/clone.cpp" line="1180"/>
         <source>The backup of the hard disk image was successful.</source>
         <comment>Das Sichern des Abbildes der Festplatte war erfolgreich.</comment>
         <translation>پشتیبان گیری از تصویر هارد دیسک با موفقیت انجام شد.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1131"/>
+        <location filename="../src/clone.cpp" line="1185"/>
         <source>The backup of the image of the partition was successful.</source>
         <comment>Die Sichern des Abbildes der Partition war erfolgreich.</comment>
         <translation>پشتیبان گیری از تصویر پارتیشن با موفقیت انجام شد.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1138"/>
+        <location filename="../src/clone.cpp" line="1192"/>
         <source>The cloning of the hard disk was not successful.</source>
         <comment>Das Klonen der Festplatte war nicht erfolgreich.
 </comment>
         <translation>کلون از هارد دیسک با موفقیت نیست.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1145"/>
+        <location filename="../src/clone.cpp" line="1199"/>
         <source>The backup of the hard disk image was not successful.</source>
         <comment>Die Sichern des Abbildes der Festplatte war nicht erfolgreich.</comment>
         <translation>پشتیبان گیری از تصویر هارد دیسک موفقیت آمیز نبود.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1152"/>
+        <location filename="../src/clone.cpp" line="1206"/>
         <source>Saving the image of the partition was not successful.</source>
         <comment>Die Sichern des Abbildes der Partition war nicht erfolgreich.</comment>
         <translation>ذخیره تصویر پارتیشن موفقیت آمیز نبود.</translation>
     </message>
     <message>
-        <location filename="../src/clone.cpp" line="1200"/>
+        <location filename="../src/clone.cpp" line="1254"/>
         <source>The hard disk image recovery was successful.</source>
         <comment>Die Wiederherstellung des Abbildes der Festplatte war erfolgreich</comment>
         <translation>بازیابی تصویر هارد دیسک با موفقیت انجام شد.</translation>
@@ -640,38 +656,39 @@ entschlüsseln. Schlüssel:</comment>
         <translation>محل (مسیر) بازیابی</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="244"/>
-        <location filename="../src/dir.cpp" line="250"/>
-        <location filename="../src/dir.cpp" line="256"/>
-        <location filename="../src/dir.cpp" line="262"/>
-        <location filename="../src/dir.cpp" line="302"/>
-        <location filename="../src/dir.cpp" line="318"/>
-        <location filename="../src/dir.cpp" line="341"/>
+        <location filename="../src/dir.cpp" line="245"/>
+        <location filename="../src/dir.cpp" line="251"/>
+        <location filename="../src/dir.cpp" line="257"/>
+        <location filename="../src/dir.cpp" line="263"/>
+        <location filename="../src/dir.cpp" line="303"/>
+        <location filename="../src/dir.cpp" line="319"/>
+        <location filename="../src/dir.cpp" line="342"/>
         <location filename="../src/dir.cpp" line="363"/>
-        <location filename="../src/dir.cpp" line="370"/>
-        <location filename="../src/dir.cpp" line="376"/>
-        <location filename="../src/dir.cpp" line="382"/>
         <location filename="../src/dir.cpp" line="389"/>
-        <location filename="../src/dir.cpp" line="403"/>
-        <location filename="../src/dir.cpp" line="414"/>
-        <location filename="../src/dir.cpp" line="421"/>
-        <location filename="../src/dir.cpp" line="541"/>
-        <location filename="../src/dir.cpp" line="546"/>
-        <location filename="../src/dir.cpp" line="560"/>
-        <location filename="../src/dir.cpp" line="599"/>
-        <location filename="../src/dir.cpp" line="603"/>
-        <location filename="../src/dir.cpp" line="616"/>
-        <location filename="../src/dir.cpp" line="622"/>
-        <location filename="../src/dir.cpp" line="628"/>
-        <location filename="../src/dir.cpp" line="632"/>
-        <location filename="../src/dir.cpp" line="636"/>
-        <location filename="../src/dir.cpp" line="802"/>
+        <location filename="../src/dir.cpp" line="396"/>
+        <location filename="../src/dir.cpp" line="402"/>
+        <location filename="../src/dir.cpp" line="408"/>
+        <location filename="../src/dir.cpp" line="415"/>
+        <location filename="../src/dir.cpp" line="429"/>
+        <location filename="../src/dir.cpp" line="440"/>
+        <location filename="../src/dir.cpp" line="447"/>
+        <location filename="../src/dir.cpp" line="567"/>
+        <location filename="../src/dir.cpp" line="572"/>
+        <location filename="../src/dir.cpp" line="586"/>
+        <location filename="../src/dir.cpp" line="625"/>
+        <location filename="../src/dir.cpp" line="629"/>
+        <location filename="../src/dir.cpp" line="642"/>
+        <location filename="../src/dir.cpp" line="648"/>
+        <location filename="../src/dir.cpp" line="654"/>
+        <location filename="../src/dir.cpp" line="658"/>
+        <location filename="../src/dir.cpp" line="662"/>
+        <location filename="../src/dir.cpp" line="828"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>توجه داشته باشید</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="245"/>
+        <location filename="../src/dir.cpp" line="246"/>
         <source>No encryption key was specified.
 </source>
         <comment>Es wurde kein Schlüssel für die Verschlüsselung angegeben.
@@ -680,7 +697,7 @@ entschlüsseln. Schlüssel:</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="251"/>
+        <location filename="../src/dir.cpp" line="252"/>
         <source>Please select the directory in which the directory or file to be backed up is to be written.
 </source>
         <comment>Bitte wählen Sie das Verzeichnis aus, in das das zu sichernde Verzeichnis bzw die zu sichernde Datei geschrieben werden soll.
@@ -688,7 +705,7 @@ entschlüsseln. Schlüssel:</comment>
         <translation>لطفاً دایرکتوری را انتخاب کنید که دایرکتوری یا فایلی که قرار است در آن نسخه پشتیبان تهیه شود نوشته شود.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="257"/>
+        <location filename="../src/dir.cpp" line="258"/>
         <source>Please select the directory or file to be backed up.
 </source>
         <comment>Bitte wählen Sie das zu sichernde Verzeichnis bzw. die zu sichernde Datei aus.
@@ -697,7 +714,7 @@ entschlüsseln. Schlüssel:</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="263"/>
+        <location filename="../src/dir.cpp" line="264"/>
         <source>You have selected a file. You must select a directory
 </source>
         <comment>Sie haben eine Datei ausgewählt. Sie müssen ein Verzeichnis auswählen
@@ -706,8 +723,8 @@ entschlüsseln. Schlüssel:</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="303"/>
-        <location filename="../src/dir.cpp" line="415"/>
+        <location filename="../src/dir.cpp" line="304"/>
+        <location filename="../src/dir.cpp" line="441"/>
         <source>The key length must be between 6 and 64 characters
 </source>
         <comment>Die Schlüssellänge muss zwischen 6 und 64 Zeichen sein
@@ -716,21 +733,21 @@ entschlüsseln. Schlüssel:</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="309"/>
-        <location filename="../src/dir.cpp" line="312"/>
+        <location filename="../src/dir.cpp" line="310"/>
+        <location filename="../src/dir.cpp" line="313"/>
         <source>Enter password again</source>
         <comment>Passwort nochmals eingeben</comment>
         <translation>دوباره رمز عبور را وارد کنید</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="310"/>
-        <location filename="../src/dir.cpp" line="313"/>
+        <location filename="../src/dir.cpp" line="311"/>
+        <location filename="../src/dir.cpp" line="314"/>
         <source>Password:</source>
         <comment>Passwort</comment>
         <translation>رمز عبور:</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="319"/>
+        <location filename="../src/dir.cpp" line="320"/>
         <source>The passwords do not match.
 </source>
         <comment>Die Passwörter stimmen nicht überein.
@@ -738,13 +755,13 @@ entschlüsseln. Schlüssel:</comment>
         <translation>رمزهای عبور مطابقت ندارند.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="342"/>
+        <location filename="../src/dir.cpp" line="343"/>
         <source>The partition file </source>
         <comment>Die Partitionsdatei </comment>
         <translation>فایل پارتیشن </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="343"/>
+        <location filename="../src/dir.cpp" line="344"/>
         <source>already exists. The backup is not performed
 </source>
         <comment> ist bereits vorhanden. Die Sicherung wird nicht durchgeführt
@@ -754,6 +771,18 @@ entschlüsseln. Schlüssel:</comment>
     </message>
     <message>
         <location filename="../src/dir.cpp" line="364"/>
+        <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >هارددیسک/فلش‌درایو USB</translation>
+    </message>
+    <message>
+        <location filename="../src/dir.cpp" line="365"/>
+        <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation > در دسترس نیست. باید یک دایرکتوری پشتیبان جدید انتخاب کنید.</translation>
+    </message>
+    <message>
+        <location filename="../src/dir.cpp" line="390"/>
         <source>No decryption key was specified..
 </source>
         <comment>Es wurde kein Schlüssel für die Entschlüsselung angegeben.
@@ -761,21 +790,21 @@ entschlüsseln. Schlüssel:</comment>
         <translation>هیچ کلید رمزگشایی مشخص نشده است..</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="619"/>
+        <location filename="../src/dir.cpp" line="645"/>
         <source> links were not correctly restored. The restoring of the lists was only partially successful</source>
         <comment> Links wurden nicht korrekt wiederhergestellt. Die Wiederherstellung der Verzeichnisse war nur teilweise erfolgreich
 </comment>
         <translation> پیوندها به درستی بازیابی نشدند. بازیابی لیست ها فقط تا حدی موفقیت آمیز بود</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="494"/>
-        <location filename="../src/dir.cpp" line="784"/>
+        <location filename="../src/dir.cpp" line="520"/>
+        <location filename="../src/dir.cpp" line="810"/>
         <source>Do you really want to finish the backup or restore of the directory?</source>
         <comment>Wollen Sie wirklich die Sicherung oder Wiederherstellung des Verzeichmisses beenden?</comment>
         <translation>آیا واقعاً می خواهید پشتیبان گیری یا بازیابی دایرکتوری را به پایان برسانید؟</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="371"/>
+        <location filename="../src/dir.cpp" line="397"/>
         <source>Please select the directory in which the saved directory is to be written back.
 </source>
         <comment>Bitte wählen Sie das Verzeichnis aus, in das das das gesicherte Verzeichnis zurück geschrieben werden soll.
@@ -784,7 +813,7 @@ entschlüsseln. Schlüssel:</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="377"/>
+        <location filename="../src/dir.cpp" line="403"/>
         <source>Please select the existing backup file.
 </source>
         <comment>Bitte wählen Sie die vorhandene Sicherungsdatei aus.
@@ -793,7 +822,7 @@ entschlüsseln. Schlüssel:</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="383"/>
+        <location filename="../src/dir.cpp" line="409"/>
         <source>You have selected a directory. You must select a backup file with the file extension .fsa.
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen eine Sicherungsdatei mit der Dateiendung .fsa auswählen
@@ -802,7 +831,7 @@ entschlüsseln. Schlüssel:</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="390"/>
+        <location filename="../src/dir.cpp" line="416"/>
         <source>You have selected an incorrect recovery file.
 The file extension must be .fsa.
 </source>
@@ -812,21 +841,21 @@ Die Dateiendung muss .fsa sein</comment>
 پسوند فایل باید .fsa باشد.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="404"/>
+        <location filename="../src/dir.cpp" line="430"/>
         <source>The partition is encrypted. Please enter the key</source>
         <comment>Die Partition ist verschlüsselt. Bitte geben Sie den Schlüssel ein
 </comment>
         <translation>پارتیشن رمزگذاری شده است. لطفا کلید را وارد کنید</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="421"/>
+        <location filename="../src/dir.cpp" line="447"/>
         <source>You have entered an incorrect password.</source>
         <comment>Sie haben ein falsches Passwort eingegeben. 
 </comment>
         <translation>رمز عبور نادرست وارد کرده اید.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="541"/>
+        <location filename="../src/dir.cpp" line="567"/>
         <source>The backup of the directory was successful.
 </source>
         <comment>Die Sicherung des Verzeichnisses war erfolgreich.
@@ -835,32 +864,32 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="568"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> files, </source>
         <comment> Dateien, </comment>
         <translation> فایل ها,</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
+        <location filename="../src/dir.cpp" line="568"/>
         <source>  directories, </source>
         <comment> Verzeichnisse, </comment>
         <translation> دایرکتوری ها، </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
+        <location filename="../src/dir.cpp" line="568"/>
         <source>  links and </source>
         <comment> Links und </comment>
         <translation> لینک و </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="542"/>
+        <location filename="../src/dir.cpp" line="568"/>
         <source> specials have been backed up.</source>
         <comment> spezielle Daten wurden gesichert.</comment>
         <translation> فروش فوق العاده پشتیبان گرفته شده است.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="547"/>
+        <location filename="../src/dir.cpp" line="573"/>
         <source>The backup of the folder was aborted by the user!
 </source>
         <comment>Die Sicherung des Verzeichnisses wurde vom Benutzer abgebrochen!
@@ -869,20 +898,20 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="561"/>
+        <location filename="../src/dir.cpp" line="587"/>
         <source> Files, </source>
         <comment> Dateien, </comment>
         <translation>فایل ها, </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="562"/>
-        <location filename="../src/dir.cpp" line="618"/>
+        <location filename="../src/dir.cpp" line="588"/>
+        <location filename="../src/dir.cpp" line="644"/>
         <source> directories, and </source>
         <comment> Verzeichnisse und </comment>
         <translation> دایرکتوری ها، و </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="563"/>
+        <location filename="../src/dir.cpp" line="589"/>
         <source> Links were not saved correctly. The backup of the directories was only partially successful.
 </source>
         <comment> Links wurden nicht korrekt gesichert. Die Sicherung der Verzeichnisse war nur teilweise erfolgreich
@@ -891,7 +920,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="599"/>
+        <location filename="../src/dir.cpp" line="625"/>
         <source>The restoring of the directory was successful.
 </source>
         <comment>Die Wiederherstellung des Verzeichnisses war erfolgreich.
@@ -899,25 +928,25 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>بازیابی دایرکتوری با موفقیت انجام شد.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> directories, </source>
         <comment> Verzeichnisse, </comment>
         <translation> دایرکتوری ها، </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> links and </source>
         <comment> Links und </comment>
         <translation> لینک و </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="600"/>
+        <location filename="../src/dir.cpp" line="626"/>
         <source> special data has been restored.</source>
         <comment> spezielle Daten wurden wieder hergestellt.</comment>
         <translation> فروش فوق العاده بازیابی شده است.</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="604"/>
+        <location filename="../src/dir.cpp" line="630"/>
         <source>The restore of the folder was break by user!
 </source>
         <comment>Die Wiederherstellung des Verzeichnisses wurde vom Benutzer abgebrochen!
@@ -926,13 +955,13 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="617"/>
+        <location filename="../src/dir.cpp" line="643"/>
         <source> files,</source>
         <comment> Dateien, </comment>
         <translation> فایل ها,</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="622"/>
+        <location filename="../src/dir.cpp" line="648"/>
         <source>You have entered an incorrect password.
 </source>
         <comment>Sie haben ein falsches Passwort eingegeben.
@@ -941,7 +970,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="629"/>
+        <location filename="../src/dir.cpp" line="655"/>
         <source>You have tried to restore a directory. The selected file can only restore partitions.
 </source>
         <comment>Sie haben versucht ein Verzeichnis wiederherzustellen. Die gewählte Datei kann nur Partitionen wiederherstellen.
@@ -950,27 +979,27 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="632"/>
+        <location filename="../src/dir.cpp" line="658"/>
         <source>Error in fsarchiver. The directory can not be restored!</source>
         <comment>Fehler in fsarchiver. Das Verzeichnis kann nicht wiederhergestellt werden!!
 </comment>
         <translation>خطا در fsarchiver. پوشه را نمی توان بازیابی کرد!</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="636"/>
+        <location filename="../src/dir.cpp" line="662"/>
         <source>Error! The directory was only partially restored.</source>
         <comment>Fehler! Das Verzeichnis wurde nur teilweise wiederhergestellt. 
 </comment>
         <translation>خطا!  بازیابی پوشه تنها تا حدی موفق بود!</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="803"/>
+        <location filename="../src/dir.cpp" line="829"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>بله</translation>
     </message>
     <message>
-        <location filename="../src/dir.cpp" line="804"/>
+        <location filename="../src/dir.cpp" line="830"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>نه</translation>
@@ -979,47 +1008,48 @@ Die Dateiendung muss .fsa sein</comment>
 <context>
     <name>DialogMBR</name>
     <message>
-        <location filename="../src/mbr.cpp" line="53"/>
+        <location filename="../src/mbr.cpp" line="54"/>
         <source>MBR/GPT save</source>
         <comment>MBR/GPT sichern</comment>
         <translation>MBR و GPT ذخیره</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="58"/>
+        <location filename="../src/mbr.cpp" line="59"/>
         <source>MBR/GPT restore</source>
         <comment>MBR/GPT zurückschreiben</comment>
         <translation>بازیابی MBR و GPT</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="161"/>
-        <location filename="../src/mbr.cpp" line="167"/>
-        <location filename="../src/mbr.cpp" line="194"/>
-        <location filename="../src/mbr.cpp" line="196"/>
-        <location filename="../src/mbr.cpp" line="198"/>
-        <location filename="../src/mbr.cpp" line="200"/>
-        <location filename="../src/mbr.cpp" line="220"/>
-        <location filename="../src/mbr.cpp" line="222"/>
-        <location filename="../src/mbr.cpp" line="244"/>
-        <location filename="../src/mbr.cpp" line="246"/>
-        <location filename="../src/mbr.cpp" line="261"/>
-        <location filename="../src/mbr.cpp" line="263"/>
-        <location filename="../src/mbr.cpp" line="271"/>
-        <location filename="../src/mbr.cpp" line="273"/>
+        <location filename="../src/mbr.cpp" line="166"/>
+        <location filename="../src/mbr.cpp" line="172"/>
+        <location filename="../src/mbr.cpp" line="199"/>
+        <location filename="../src/mbr.cpp" line="225"/>
+        <location filename="../src/mbr.cpp" line="227"/>
+        <location filename="../src/mbr.cpp" line="236"/>
+        <location filename="../src/mbr.cpp" line="238"/>
+        <location filename="../src/mbr.cpp" line="258"/>
+        <location filename="../src/mbr.cpp" line="260"/>
+        <location filename="../src/mbr.cpp" line="282"/>
+        <location filename="../src/mbr.cpp" line="284"/>
+        <location filename="../src/mbr.cpp" line="299"/>
         <location filename="../src/mbr.cpp" line="301"/>
-        <location filename="../src/mbr.cpp" line="303"/>
-        <location filename="../src/mbr.cpp" line="334"/>
-        <location filename="../src/mbr.cpp" line="360"/>
-        <location filename="../src/mbr.cpp" line="413"/>
-        <location filename="../src/mbr.cpp" line="419"/>
-        <location filename="../src/mbr.cpp" line="425"/>
-        <location filename="../src/mbr.cpp" line="431"/>
-        <location filename="../src/mbr.cpp" line="464"/>
+        <location filename="../src/mbr.cpp" line="309"/>
+        <location filename="../src/mbr.cpp" line="311"/>
+        <location filename="../src/mbr.cpp" line="339"/>
+        <location filename="../src/mbr.cpp" line="341"/>
+        <location filename="../src/mbr.cpp" line="404"/>
+        <location filename="../src/mbr.cpp" line="430"/>
+        <location filename="../src/mbr.cpp" line="483"/>
+        <location filename="../src/mbr.cpp" line="489"/>
+        <location filename="../src/mbr.cpp" line="495"/>
+        <location filename="../src/mbr.cpp" line="501"/>
+        <location filename="../src/mbr.cpp" line="534"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>توجه داشته باشید</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="162"/>
+        <location filename="../src/mbr.cpp" line="167"/>
         <source>You must select an MBR backup file.
 </source>
         <comment>Sie müssen eine MBR Sicherungsdatei auswählen.
@@ -1028,7 +1058,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="168"/>
+        <location filename="../src/mbr.cpp" line="173"/>
         <source>You must select a GPT backup file.
 </source>
         <comment>Sie müssen eine GPT Sicherungsdatei auswählen.
@@ -1037,7 +1067,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="194"/>
+        <location filename="../src/mbr.cpp" line="225"/>
         <source>The MBR was successfully saved.
 </source>
         <comment>MBR wurde erfolgreich gesichert.
@@ -1045,7 +1075,7 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>MBR با موفقیت ذخیره شد.</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="198"/>
+        <location filename="../src/mbr.cpp" line="236"/>
         <source>GPT was successfully saved.
 </source>
         <comment>GPT wurde erfolgreich gesichert.
@@ -1053,7 +1083,7 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>GPT با موفقیت ذخیره شد.</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="196"/>
+        <location filename="../src/mbr.cpp" line="227"/>
         <source>The MBR was not saved. If the backup path 
 </source>
         <comment>MBR wurde nicht gesichert.
@@ -1062,6 +1092,18 @@ Die Dateiendung muss .fsa sein</comment>
     </message>
     <message>
         <location filename="../src/mbr.cpp" line="200"/>
+       <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >هارددیسک/فلش‌درایو USB</translation>
+    </message>
+    <message>
+        <location filename="../src/mbr.cpp" line="201"/>
+       <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation > در دسترس نیست. باید یک دایرکتوری پشتیبان جدید انتخاب کنید.</translation>
+    </message>
+    <message>
+        <location filename="../src/mbr.cpp" line="238"/>
         <source>GPT was not saved. If the backup path 
 </source>
         <comment>GPT wurde nicht gesichert.
@@ -1069,7 +1111,7 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>GPT ذخیره نشد. اگر مسیر پشتیبان</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="210"/>
+        <location filename="../src/mbr.cpp" line="248"/>
         <source>Caution: Do you really want to write back the GUID partition table?
 </source>
         <comment>Vorsicht: Wollen Sie wirklich die GUID Partitionstabelle zurückschreiben?
@@ -1078,7 +1120,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="220"/>
+        <location filename="../src/mbr.cpp" line="258"/>
         <source>The GUID partition table was successfully restored.
 </source>
         <comment>Die GUID Partitionstabelle wurde erfolgreich wieder hergestellt.
@@ -1087,7 +1129,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="222"/>
+        <location filename="../src/mbr.cpp" line="260"/>
         <source>The GUID partition table was not restored.
 </source>
         <comment>Die GUID Partitionstabelle wurde nicht wieder hergestellt.
@@ -1096,7 +1138,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="234"/>
+        <location filename="../src/mbr.cpp" line="272"/>
         <source>Caution: Do you really want to write the MBR back completely or partially?
 </source>
         <comment>Vorsicht: Wollen Sie wirklich den MBR komplett beziehungsweise teilweise zurückschreiben?
@@ -1105,7 +1147,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="244"/>
+        <location filename="../src/mbr.cpp" line="282"/>
         <source>The bootloader area was successfully restored.
 </source>
         <comment>Der Bootloaderbereich wurde erfolgreich wieder hergestellt.
@@ -1114,7 +1156,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="246"/>
+        <location filename="../src/mbr.cpp" line="284"/>
         <source>The boot loader area was not restored.
 </source>
         <comment>Der Bootloaderbereich wurde nicht wieder hergestellt.
@@ -1123,14 +1165,14 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="261"/>
+        <location filename="../src/mbr.cpp" line="299"/>
         <source>The partition table was successfully restored.</source>
         <comment>Die Partitionstabelle wurde erfolgreich wieder hergestellt.
 </comment>
         <translation>جدول پارتیشن بازگشت موفقیت آمیز است.</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="263"/>
+        <location filename="../src/mbr.cpp" line="301"/>
         <source>The partition table was not restored.
 </source>
         <comment>Die Partitionstabelle wurde nicht wieder hergestellt.
@@ -1139,7 +1181,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="271"/>
+        <location filename="../src/mbr.cpp" line="309"/>
         <source>The MBR was successfully restored.
 </source>
         <comment>Der MBR wurde erfolgreich wieder hergestellt.
@@ -1148,7 +1190,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="273"/>
+        <location filename="../src/mbr.cpp" line="311"/>
         <source>The MBR is not restored.
 </source>
         <comment>Der MBR wurde nicht wieder hergestellt.
@@ -1157,7 +1199,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="284"/>
+        <location filename="../src/mbr.cpp" line="322"/>
         <source>Caution: Do you really want to write back the hidden area?
 </source>
         <comment>Vorsicht: Wollen Sie wirklich den verborgenen Bereich zurückschreiben? 
@@ -1166,7 +1208,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="301"/>
+        <location filename="../src/mbr.cpp" line="339"/>
         <source>The hidden area was successfully restored.
 </source>
         <comment>Der verborgene Bereich wurde erfolgreich wieder hergestellt.
@@ -1175,7 +1217,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="303"/>
+        <location filename="../src/mbr.cpp" line="341"/>
         <source>The hidden area was not restored.
 </source>
         <comment>Der verborgene Bereich wurde nicht wieder hergestellt.
@@ -1184,28 +1226,28 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="334"/>
+        <location filename="../src/mbr.cpp" line="404"/>
         <source>Error. The partition table cannot be read. The partition table cannot be read out. The program is aborted.</source>
         <comment>Fehler. Die Partitionstabelle kann nicht ausgelesen werden. Das Programm wird abgebrochen.
 </comment>
         <translation>خطا. جدول پارتیشن قابل خواندن نیست. جدول پارتیشن قابل خواندن نیست. برنامه لغو می شود.</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="360"/>
+        <location filename="../src/mbr.cpp" line="430"/>
         <source>The end of hidden area of the 1st Partition could not be read. Only 512 bytes are saved.</source>
         <comment>Das Ende des verborgenen Bereiches der 1. Partition konnte nicht ausgelesen werden. Es werden nur 512 Bytes gesichert.
 </comment>
         <translation>پایان منطقه پنهان پارتیشن اول قابل خواندن نیست. تنها 512 بایت ذخیره می شوند.</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="414"/>
+        <location filename="../src/mbr.cpp" line="484"/>
         <source>You must select a directory</source>
         <comment>Sie müssen ein Verzeichnis auswählen
 </comment>
         <translation>شما باید یک دایرکتوری را انتخاب کنید</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="420"/>
+        <location filename="../src/mbr.cpp" line="490"/>
         <source>You have selected a file. You must select a directory.
 </source>
         <comment>Sie haben eine Datei ausgewählt. Sie müssen ein Verzeichnis auswählen
@@ -1214,7 +1256,7 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="426"/>
+        <location filename="../src/mbr.cpp" line="496"/>
         <source>You must choose the MBR/GPT file
 </source>
         <comment>Sie müssen die MBR/GPT Sicherungsdatei auswählen.
@@ -1222,7 +1264,7 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>باید فایل MBR/GPT را انتخاب کنید</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="432"/>
+        <location filename="../src/mbr.cpp" line="502"/>
         <source>You have selected a directory. You must select an MBR/GPT backup file.
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen die MBR/GPT Sicherungsdatei auswählen
@@ -1231,55 +1273,55 @@ Die Dateiendung muss .fsa sein</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="450"/>
+        <location filename="../src/mbr.cpp" line="520"/>
         <source> bytes. Do you want to continue?</source>
         <comment> Byte. Wollen Sie fortfahren?</comment>
         <translation> بایت ها آیا می خواهید ادامه دهید؟</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="441"/>
+        <location filename="../src/mbr.cpp" line="511"/>
         <source>, but the backed up hard drive is </source>
         <comment>,  die gesicherte Festplatte ist aber </comment>
         <translation>، هارد دیسک ذخیره شده است </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="441"/>
+        <location filename="../src/mbr.cpp" line="511"/>
         <source> Do you want to continue?</source>
         <comment> Wollen Sie fortfahren?</comment>
         <translation> مطمئنی?</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="441"/>
+        <location filename="../src/mbr.cpp" line="511"/>
         <source>You may have selected the wrong hard disk. The hard disk to be restored is </source>
         <comment>Sie haben eventuell eine falsche Festplatte ausgewählt. Die wiederherzustellende Festplatte ist </comment>
         <translation>ممکن است هارد دیسک اشتباهی را انتخاب کرده باشید. هارد دیسک مورد بازیابی است</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="449"/>
+        <location filename="../src/mbr.cpp" line="519"/>
         <source>You may have selected an incorrect file. The hidden area to be restored has a size of </source>
         <comment>Sie haben eventuell eine falsche Datei ausgewählt. Der wiederherzustellende verborgene Bereich hat eine Größe von</comment>
         <translation>شما ممکن است فایل اشتباه انتخاب شده. بازیابی فیلد پنهان است تا به اندازه </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="450"/>
+        <location filename="../src/mbr.cpp" line="520"/>
         <source> bytes. The hidden area of the disk </source>
         <comment> Byte. Der verborgene Bereich von der Festplatte </comment>
         <translation>بایت است. منطقه پنهان دیسک</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="450"/>
+        <location filename="../src/mbr.cpp" line="520"/>
         <source> has a size of </source>
         <comment> hat eine Größe von </comment>
         <translation> به اندازه </translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="465"/>
+        <location filename="../src/mbr.cpp" line="535"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>بله</translation>
     </message>
     <message>
-        <location filename="../src/mbr.cpp" line="466"/>
+        <location filename="../src/mbr.cpp" line="536"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>نه</translation>
@@ -1594,17 +1636,17 @@ Die Dateiendung muss .fsa sein</comment>
         <translation>zstd</translation>
     </message>
     <message>
-        <location filename="../src/setting.cpp" line="177"/>
+        <location filename="../src/setting.cpp" line="195"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>توجه داشته باشید</translation>
     </message>
     <message>
-        <location filename="../src/setting.cpp" line="178"/>
+        <location filename="../src/setting.cpp" line="196"/>
         <source>The settings have been saved. If the language setting is changed, the program must be restarted.</source>
         <comment>Die Einstellungen wurden gespeichert. Bei geänderter Spracheinstellung muss das Programm neu gestartet werden.
 </comment>
-        <translation>The settings have been saved. Be restarted, the program modified the language setting.</translation>
+        <translation>تنظیمات ذخیره شدند. اگر تنظیم زبان تغییر کند، برنامه باید مجدداً راه‌اندازی شود.</translation>
     </message>
 </context>
 <context>
@@ -1631,7 +1673,7 @@ Die Dateiendung muss .fsa sein</comment>
         <location filename="../src/ui/filedialog.ui" line="52"/>
         <source>Save partition</source>
         <extracomment>Partition sichern</extracomment>
-        <translation>Back partition</translation>
+        <translation>ذخیرهٔ پارتیشن</translation>
     </message>
     <message>
         <location filename="../src/filedialog.cpp" line="43"/>
@@ -1669,74 +1711,74 @@ Die Dateiendung muss .fsa sein</comment>
 </source>
         <comment>Die Hinweise zur Partition wurden nicht in eine Datei geschrieben.
 </comment>
-        <translation>Instructions for partition were not recorded written to the file.
+        <translation>یادداشت‌های مربوط به پارتیشن در هیچ فایلی نوشته نشدند.
 </translation>
     </message>
 </context>
 <context>
     <name>MWindow</name>
     <message>
-        <location filename="../src/mainWindow.cpp" line="253"/>
+        <location filename="../src/mainWindow.cpp" line="273"/>
         <source>lzo</source>
         <comment>lzo</comment>
         <translation>lzo</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="254"/>
+        <location filename="../src/mainWindow.cpp" line="274"/>
         <source>gzip fast</source>
         <comment>gzip fast</comment>
         <translation>gzip سریع</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="255"/>
+        <location filename="../src/mainWindow.cpp" line="275"/>
         <source>gzip standard</source>
         <comment>gzip standard</comment>
         <translation>gzip استاندارد</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="257"/>
+        <location filename="../src/mainWindow.cpp" line="277"/>
         <source>bzip2 fast</source>
         <comment>bzip2 fast</comment>
         <translation>bzip2 سریع</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="258"/>
+        <location filename="../src/mainWindow.cpp" line="278"/>
         <source>bzip2 good</source>
         <comment> bzip2 good</comment>
         <translation>bzip2 خوب</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="259"/>
+        <location filename="../src/mainWindow.cpp" line="279"/>
         <source>lzma fast</source>
         <comment>lzma fast</comment>
         <translation>lzma سریع</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="260"/>
+        <location filename="../src/mainWindow.cpp" line="280"/>
         <source>lzma medium</source>
         <comment>lzma medium</comment>
         <translation>lzma متوسط</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="261"/>
+        <location filename="../src/mainWindow.cpp" line="281"/>
         <source>lzma best</source>
         <comment>lzma best</comment>
         <translation>lzma بهترین</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="581"/>
+        <location filename="../src/mainWindow.cpp" line="724"/>
         <source>Backup File</source>
         <comment>Sicherungsdatei</comment>
         <translation>فایل پشتیبان</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="582"/>
+        <location filename="../src/mainWindow.cpp" line="725"/>
         <source>Partition restore</source>
         <comment>Partition zurückschreiben</comment>
         <translation>بازیابی پارتیشن</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="596"/>
+        <location filename="../src/mainWindow.cpp" line="747"/>
         <source>Decrypt
 backup. key:</source>
         <comment>Sicherung
@@ -1745,13 +1787,13 @@ entschlüsseln. Schlüssel</comment>
 پشتیبان گیری کلید:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="615"/>
+        <location filename="../src/mainWindow.cpp" line="766"/>
         <source>Backup directory</source>
         <comment>Sicherungsverzeichnis</comment>
         <translation>دایرکتوری پشتیبان:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="629"/>
+        <location filename="../src/mainWindow.cpp" line="782"/>
         <source>Encrypt
 backup. key:</source>
         <comment>Sicherung
@@ -1760,90 +1802,96 @@ verschlüsseln. Schlüssel</comment>
 پشتیبان گیری کلید:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="394"/>
-        <location filename="../src/mainWindow.cpp" line="681"/>
-        <location filename="../src/mainWindow.cpp" line="687"/>
-        <location filename="../src/mainWindow.cpp" line="698"/>
-        <location filename="../src/mainWindow.cpp" line="706"/>
-        <location filename="../src/mainWindow.cpp" line="743"/>
-        <location filename="../src/mainWindow.cpp" line="807"/>
-        <location filename="../src/mainWindow.cpp" line="867"/>
-        <location filename="../src/mainWindow.cpp" line="876"/>
-        <location filename="../src/mainWindow.cpp" line="943"/>
-        <location filename="../src/mainWindow.cpp" line="958"/>
-        <location filename="../src/mainWindow.cpp" line="971"/>
-        <location filename="../src/mainWindow.cpp" line="1172"/>
-        <location filename="../src/mainWindow.cpp" line="1178"/>
-        <location filename="../src/mainWindow.cpp" line="1184"/>
-        <location filename="../src/mainWindow.cpp" line="1196"/>
-        <location filename="../src/mainWindow.cpp" line="1204"/>
-        <location filename="../src/mainWindow.cpp" line="1228"/>
-        <location filename="../src/mainWindow.cpp" line="1238"/>
-        <location filename="../src/mainWindow.cpp" line="1247"/>
-        <location filename="../src/mainWindow.cpp" line="1288"/>
-        <location filename="../src/mainWindow.cpp" line="1317"/>
-        <location filename="../src/mainWindow.cpp" line="1324"/>
-        <location filename="../src/mainWindow.cpp" line="1340"/>
-        <location filename="../src/mainWindow.cpp" line="1379"/>
-        <location filename="../src/mainWindow.cpp" line="1482"/>
-        <location filename="../src/mainWindow.cpp" line="1528"/>
-        <location filename="../src/mainWindow.cpp" line="1542"/>
-        <location filename="../src/mainWindow.cpp" line="1555"/>
-        <location filename="../src/mainWindow.cpp" line="1765"/>
-        <location filename="../src/mainWindow.cpp" line="1801"/>
-        <location filename="../src/mainWindow.cpp" line="1813"/>
-        <location filename="../src/mainWindow.cpp" line="1834"/>
-        <location filename="../src/mainWindow.cpp" line="1841"/>
-        <location filename="../src/mainWindow.cpp" line="1848"/>
-        <location filename="../src/mainWindow.cpp" line="1862"/>
-        <location filename="../src/mainWindow.cpp" line="1883"/>
-        <location filename="../src/mainWindow.cpp" line="1913"/>
-        <location filename="../src/mainWindow.cpp" line="1917"/>
-        <location filename="../src/mainWindow.cpp" line="1922"/>
-        <location filename="../src/mainWindow.cpp" line="1940"/>
-        <location filename="../src/mainWindow.cpp" line="1949"/>
-        <location filename="../src/mainWindow.cpp" line="1960"/>
-        <location filename="../src/mainWindow.cpp" line="1963"/>
-        <location filename="../src/mainWindow.cpp" line="1968"/>
-        <location filename="../src/mainWindow.cpp" line="2560"/>
-        <location filename="../src/mainWindow.cpp" line="2650"/>
-        <location filename="../src/mainWindow.cpp" line="2710"/>
-        <location filename="../src/mainWindow.cpp" line="2717"/>
-        <location filename="../src/mainWindow.cpp" line="2747"/>
-        <location filename="../src/mainWindow.cpp" line="2775"/>
-        <location filename="../src/mainWindow.cpp" line="2876"/>
-        <location filename="../src/mainWindow.cpp" line="2903"/>
+        <location filename="../src/mainWindow.cpp" line="413"/>
+        <location filename="../src/mainWindow.cpp" line="619"/>
+        <location filename="../src/mainWindow.cpp" line="660"/>
+        <location filename="../src/mainWindow.cpp" line="693"/>
+        <location filename="../src/mainWindow.cpp" line="841"/>
+        <location filename="../src/mainWindow.cpp" line="847"/>
+        <location filename="../src/mainWindow.cpp" line="860"/>
+        <location filename="../src/mainWindow.cpp" line="868"/>
+        <location filename="../src/mainWindow.cpp" line="905"/>
+        <location filename="../src/mainWindow.cpp" line="969"/>
+        <location filename="../src/mainWindow.cpp" line="1028"/>
+        <location filename="../src/mainWindow.cpp" line="1037"/>
+        <location filename="../src/mainWindow.cpp" line="1081"/>
+        <location filename="../src/mainWindow.cpp" line="1096"/>
+        <location filename="../src/mainWindow.cpp" line="1108"/>
+        <location filename="../src/mainWindow.cpp" line="1168"/>
+        <location filename="../src/mainWindow.cpp" line="1246"/>
+        <location filename="../src/mainWindow.cpp" line="1413"/>
+        <location filename="../src/mainWindow.cpp" line="1419"/>
+        <location filename="../src/mainWindow.cpp" line="1425"/>
+        <location filename="../src/mainWindow.cpp" line="1437"/>
+        <location filename="../src/mainWindow.cpp" line="1445"/>
+        <location filename="../src/mainWindow.cpp" line="1469"/>
+        <location filename="../src/mainWindow.cpp" line="1479"/>
+        <location filename="../src/mainWindow.cpp" line="1488"/>
+        <location filename="../src/mainWindow.cpp" line="1529"/>
+        <location filename="../src/mainWindow.cpp" line="1558"/>
+        <location filename="../src/mainWindow.cpp" line="1565"/>
+        <location filename="../src/mainWindow.cpp" line="1581"/>
+        <location filename="../src/mainWindow.cpp" line="1620"/>
+        <location filename="../src/mainWindow.cpp" line="1736"/>
+        <location filename="../src/mainWindow.cpp" line="1782"/>
+        <location filename="../src/mainWindow.cpp" line="1796"/>
+        <location filename="../src/mainWindow.cpp" line="1809"/>
+        <location filename="../src/mainWindow.cpp" line="2019"/>
+        <location filename="../src/mainWindow.cpp" line="2055"/>
+        <location filename="../src/mainWindow.cpp" line="2067"/>
+        <location filename="../src/mainWindow.cpp" line="2088"/>
+        <location filename="../src/mainWindow.cpp" line="2095"/>
+        <location filename="../src/mainWindow.cpp" line="2102"/>
+        <location filename="../src/mainWindow.cpp" line="2116"/>
+        <location filename="../src/mainWindow.cpp" line="2137"/>
+        <location filename="../src/mainWindow.cpp" line="2167"/>
+        <location filename="../src/mainWindow.cpp" line="2171"/>
+        <location filename="../src/mainWindow.cpp" line="2176"/>
+        <location filename="../src/mainWindow.cpp" line="2194"/>
+        <location filename="../src/mainWindow.cpp" line="2203"/>
+        <location filename="../src/mainWindow.cpp" line="2214"/>
+        <location filename="../src/mainWindow.cpp" line="2217"/>
+        <location filename="../src/mainWindow.cpp" line="2222"/>
+        <location filename="../src/mainWindow.cpp" line="2761"/>
+        <location filename="../src/mainWindow.cpp" line="2843"/>
+        <location filename="../src/mainWindow.cpp" line="2899"/>
+        <location filename="../src/mainWindow.cpp" line="2941"/>
+        <location filename="../src/mainWindow.cpp" line="2948"/>
+        <location filename="../src/mainWindow.cpp" line="2978"/>
+        <location filename="../src/mainWindow.cpp" line="3009"/>
+        <location filename="../src/mainWindow.cpp" line="3110"/>
+        <location filename="../src/mainWindow.cpp" line="3136"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>توجه داشته باشید</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="256"/>
+        <location filename="../src/mainWindow.cpp" line="276"/>
         <source>qzip best</source>
         <comment>qzip best</comment>
         <translation>qzip بهترین</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="262"/>
+        <location filename="../src/mainWindow.cpp" line="282"/>
         <source>zstd</source>
         <comment>zstd</comment>
         <translation>zstd</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="519"/>
+        <location filename="../src/mainWindow.cpp" line="539"/>
         <source>The file /usr/share/doc/qt-fsarchiver/doc/Readme contains instructions for using the program. Do you still want to see this note? You can change this in the basic settings.</source>
         <comment>In der Datei /usr/share/doc/qt-fsarchiver/doc/Liesmich sind Hinweise zur Nutzung des Programms enthalten. Wollen Sie diesen Hinweis weiterhin sehen? Sie können dies in den Basiseinstellungen ändern.</comment>
-        <translation>In the file /usr/share/doc/qt-fsarchiver/Readme are instructions included on the use of the program. Should this continue to be displayed? You can change this in the basic settings.</translation>
+        <translation>فایل /usr/share/doc/qt-fsarchiver/doc/Readme حاوی دستورالعمل‌های استفاده از برنامه است. آیا هنوز می‌خواهید این یادداشت را ببینید؟ می‌توانید این را در تنظیمات پایه تغییر دهید.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="574"/>
-        <location filename="../src/mainWindow.cpp" line="2825"/>
+        <location filename="../src/mainWindow.cpp" line="717"/>
+        <location filename="../src/mainWindow.cpp" line="3059"/>
         <source>Existing partitions:</source>
         <comment>vorhandene Partitionen</comment>
         <translation>پارتیشن های موجود:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="682"/>
+        <location filename="../src/mainWindow.cpp" line="842"/>
         <source>Please select from the backup directory.
 </source>
         <comment>Bitte wählen Sie das Sicherungsverzeichnis aus.
@@ -1851,15 +1899,15 @@ verschlüsseln. Schlüssel</comment>
         <translation>لطفا از دایرکتوری پشتیبان انتخاب کنید.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="688"/>
+        <location filename="../src/mainWindow.cpp" line="848"/>
         <source>Please select the partition you want to back up.</source>
         <comment>Bitte wählen Sie die zu sichernde Partition aus.
 </comment>
-        <translation>Please select the partition to be</translation>
+        <translation>لطفاً پارتیشنی را که می‌خواهید پشتیبان‌گیری کنید، انتخاب کنید.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="707"/>
-        <location filename="../src/mainWindow.cpp" line="1179"/>
+        <location filename="../src/mainWindow.cpp" line="869"/>
+        <location filename="../src/mainWindow.cpp" line="1420"/>
         <source>Please select the file name of the backup.
 </source>
         <comment>Bitte wählen Sie den Dateinamen der Sicherung aus.
@@ -1867,7 +1915,7 @@ verschlüsseln. Schlüssel</comment>
         <translation>لطفا نام فایل پشتیبان را انتخاب کنید.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="744"/>
+        <location filename="../src/mainWindow.cpp" line="906"/>
         <source>You have selected a file. You must select a directory
 </source>
         <comment>Sie haben eine Datei ausgewählt. Sie müssen ein Verzeichnis auswählen
@@ -1876,38 +1924,38 @@ verschlüsseln. Schlüssel</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="776"/>
-        <location filename="../src/mainWindow.cpp" line="2694"/>
+        <location filename="../src/mainWindow.cpp" line="938"/>
+        <location filename="../src/mainWindow.cpp" line="2925"/>
         <source>The system partition to be backed up is mounted. Do you want to perform a live backup?</source>
         <comment>Die zu sichernde Systempartition ist eingehängt. Wollen Sie eine Live-Sicherung durchführen?</comment>
-        <translation>To back up the system partition is mounted. Do you want to do a live backup?</translation>
+        <translation>پارتیشن سیستمی که باید پشتیبان‌گیری شود، mount شده است. آیا می‌خواهید پشتیبان‌گیری زنده انجام دهید؟</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="784"/>
-        <location filename="../src/mainWindow.cpp" line="2702"/>
+        <location filename="../src/mainWindow.cpp" line="946"/>
+        <location filename="../src/mainWindow.cpp" line="2933"/>
         <source>The home partition to be backed up is mounted. Do you want to perform a live backup?</source>
         <comment>Die zu sichernde Homepartition ist eingehängt. Wollen Sie eine Live-Sicherung durchführen?</comment>
-        <translation>To back up home partition is mounted. Do you want to do a live backup?</translation>
+        <translation>پارتیشن خانگی که باید پشتیبان‌گیری شود، mount شده است. آیا می‌خواهید پشتیبان‌گیری زنده انجام دهید؟</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="808"/>
+        <location filename="../src/mainWindow.cpp" line="970"/>
         <source>The partition</source>
         <comment>Die Partition </comment>
         <translation>پارتیشن</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="808"/>
+        <location filename="../src/mainWindow.cpp" line="970"/>
         <source>cannot be unmounted. The program is aborted.
 </source>
         <comment> kann nicht ausgehängt werden. Das Programm wird abgebrochen
 </comment>
-        <translation>can not be unmounted. The program is terminated
+        <translation> نمی‌توان از دستگاه جدا شد. برنامه متوقف شد.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="699"/>
-        <location filename="../src/mainWindow.cpp" line="877"/>
-        <location filename="../src/mainWindow.cpp" line="1239"/>
+        <location filename="../src/mainWindow.cpp" line="861"/>
+        <location filename="../src/mainWindow.cpp" line="1038"/>
+        <location filename="../src/mainWindow.cpp" line="1480"/>
         <source>The key length must be between 6 and 64 characters
 </source>
         <comment>Die Schlüssellänge muss zwischen 6 und 64 Zeichen sein
@@ -1916,13 +1964,19 @@ verschlüsseln. Schlüssel</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="944"/>
+        <location filename="../src/mainWindow.cpp" line="687"/>
+        <source>MBR was not backed. Do you wish to continue backing up the partition?</source>
+        <comment>GPT wurde nicht gesichert. Wollen Sie die Sicherung der Partition weiterführen?</comment>
+        <translation>MBR پشتیبان‌گیری نشد. آیا می‌خواهید پشتیبان‌گیری از پارتیشن را ادامه دهید؟</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="1082"/>
         <source>The partition file</source>
         <comment>Die Partitionsdatei</comment>
         <translation>فایل پارتیشن </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="944"/>
+        <location filename="../src/mainWindow.cpp" line="1082"/>
         <source> already exists. The backup is not performed
 </source>
         <comment> ist bereits vorhanden. Die Sicherung wird nicht durchgeführt
@@ -1931,8 +1985,8 @@ verschlüsseln. Schlüssel</comment>
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="959"/>
-        <location filename="../src/mainWindow.cpp" line="2877"/>
+        <location filename="../src/mainWindow.cpp" line="1097"/>
+        <location filename="../src/mainWindow.cpp" line="3111"/>
         <source>The backup was aborted by the user
 </source>
         <comment>Die Sicherung wurde vom Benutzer abgebrochen
@@ -1940,30 +1994,30 @@ verschlüsseln. Schlüssel</comment>
         <translation>پشتیبان گیری توسط کاربر لغو شد</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1007"/>
-        <location filename="../src/mainWindow.cpp" line="2918"/>
+        <location filename="../src/mainWindow.cpp" line="1190"/>
+        <location filename="../src/mainWindow.cpp" line="3173"/>
         <source>The backup is performed</source>
         <comment>Die Sicherung wird durchgeführt</comment>
         <translation>پشتیبان گیری انجام می شود</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1173"/>
+        <location filename="../src/mainWindow.cpp" line="1414"/>
         <source>No decryption key was specified.</source>
         <comment>Es wurde kein Schlüssel für die Entschlüsselung angegeben.
 </comment>
         <translation>بود هیچ کلید رمز گشایی مشخص شده است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1185"/>
+        <location filename="../src/mainWindow.cpp" line="1426"/>
         <source>Please select the partition you want to write back.
 </source>
         <comment>Bitte wählen Sie die zurück zu schreibende Partition aus.
 </comment>
-        <translation>Please select from the writing back to partition.
+        <translation>لطفاً پارتیشنی را که می‌خواهید دوباره روی آن بنویسید، انتخاب کنید.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1205"/>
+        <location filename="../src/mainWindow.cpp" line="1446"/>
         <source>You have selected a directory. You must select a file
 </source>
         <comment>Sie haben ein Verzeichnis ausgewählt. Sie müssen eine Datei auswählen
@@ -1971,97 +2025,92 @@ verschlüsseln. Schlüssel</comment>
         <translation>شما یک دایرکتوری انتخاب کرده اید. شما باید یک فایل را انتخاب کنید</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1229"/>
+        <location filename="../src/mainWindow.cpp" line="1470"/>
         <source>The partition is encrypted. Please enter the key</source>
         <comment>Die Partition ist verschlüsselt. Bitte geben Sie den Schlüssel ein
 </comment>
         <translation>پارتیشن رمزگذاری شده است. لطفا کلید را وارد کنید</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1247"/>
+        <location filename="../src/mainWindow.cpp" line="1488"/>
         <source>You have entered an incorrect password.</source>
         <comment>Sie haben ein falsches Passwort eingegeben. 
 </comment>
         <translation>رمز عبور نادرست وارد کرده اید.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1265"/>
+        <location filename="../src/mainWindow.cpp" line="1506"/>
         <source> does not coincide with the saved  </source>
         <comment> stimmt nicht mit der gesicherten </comment>
         <translation> با ذخیره شده منطبق نیست</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1265"/>
-        <location filename="../src/mainWindow.cpp" line="2806"/>
+        <location filename="../src/mainWindow.cpp" line="1506"/>
+        <location filename="../src/mainWindow.cpp" line="3040"/>
         <source>Do you want to continue restore?</source>
         <comment> überein. Wollen Sie trotzdem die Wiederherstellung durchführen?</comment>
         <translation>آیا می خواهید به بازیابی ادامه دهید؟</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1289"/>
-        <location filename="../src/mainWindow.cpp" line="2748"/>
+        <location filename="../src/mainWindow.cpp" line="1530"/>
+        <location filename="../src/mainWindow.cpp" line="2979"/>
         <source>The restore was aborted by the user</source>
         <comment>Das Zurückschreiben wurde vom Benutzer abgebrochen
 </comment>
         <translation>بازیابی توسط کاربر متوقف شد</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1301"/>
+        <location filename="../src/mainWindow.cpp" line="1542"/>
         <source>There is a file with the contents of the partition boot sector. Do you want to restore the PBR?</source>
         <comment>Es ist eine Datei mit dem Inhalt des Partition Boot Sektors vorhanden. Wollen Sie die Wiederherstellung des PBR durchführen?</comment>
-        <translation>There is a file with the contents of the partition boot sector present. Do you want to perform the restoration of the PBR?</translation>
+        <translation>فایلی حاوی محتویات سکتور بوت پارتیشن وجود دارد. آیا می‌خواهید PBR را بازیابی کنید؟</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1318"/>
-        <location filename="../src/mainWindow.cpp" line="2711"/>
+        <location filename="../src/mainWindow.cpp" line="1559"/>
+        <location filename="../src/mainWindow.cpp" line="2942"/>
         <source>The system partition to be recovered is mounted and cannot be written back. Please use a Live-CD.</source>
         <comment>Die wiederherzustellende Systempartition ist eingehängt und kann nicht zurückgeschrieben werden. Benutzen Sie bitte eine Live-CD
 </comment>
-        <translation>Restore the system partition is mounted and can not be written back. Please use a live CD.</translation>
+        <translation>پارتیشن سیستمی که باید بازیابی شود، mount شده و امکان نوشتن مجدد روی آن وجود ندارد. لطفاً از یک Live-CD استفاده کنید.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1325"/>
-        <location filename="../src/mainWindow.cpp" line="2718"/>
+        <location filename="../src/mainWindow.cpp" line="1566"/>
+        <location filename="../src/mainWindow.cpp" line="2949"/>
         <source>The home partition to be restored is mounted and cannot be written back. Please use a live CD.</source>
         <comment>Die wiederherzustellende Homepartition ist eingehängt und kann nicht zurückgeschrieben werden. Benutzen Sie bitte eine Live-CD
 </comment>
-        <translation>Restore the home partition is mounted and can not be written back. Please use a live CD.</translation>
+        <translation>پارتیشن خانگی که قرار است بازیابی شود، mount شده و امکان نوشتن مجدد روی آن وجود ندارد. لطفاً از یک سی‌دی زنده استفاده کنید.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1341"/>
-        <source>The partition </source>
-        <comment>Die Partition </comment>
-        <translation>پارتیشن</translation>
-    </message>
-    <message>
-        <location filename="../src/mainWindow.cpp" line="1380"/>
+        <location filename="../src/mainWindow.cpp" line="1621"/>
         <source>The key length must be between 6 and 64 characters.</source>
         <comment>Die Schlüssellänge muss zwischen 6 und 64 Zeichen sein.
 </comment>
         <translation>طول کلید باید بین 6 تا 64 نویسه</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1407"/>
-        <location filename="../src/mainWindow.cpp" line="2826"/>
+        <location filename="../src/mainWindow.cpp" line="1648"/>
+        <location filename="../src/mainWindow.cpp" line="3060"/>
         <source>The recovery is performed.</source>
         <comment>Die Wiederherstellung wird durchgeführt</comment>
-        <translation>The restoring is performed</translation>
+        <translation>بازیابی انجام شد.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1474"/>
+        <location filename="../src/mainWindow.cpp" line="1728"/>
         <source>qt-fsarchiver</source>
         <translation>qt-fsarchiver</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1475"/>
+        <location filename="../src/mainWindow.cpp" line="1729"/>
         <source>Backup and restore partitions, directory and MBR.
-version 2.8.9-2, August 8, 2026</source>
-<comment>Sichern und Wiederherstellen von Partitionen, Verzeichnissen und MBR  2.8.9-2 8.8 2026</comment>
+version 2.8.9-3, November 30, 2026</source>
+        <comment>Sichern und Wiederherstellen von Partitionen, Verzeichnissen und MBR 
+Version 2.8.9-3, 30. November 2026</comment>
         <translation>پشتیبان گیری و بازیابی پارتیشن ها، دایرکتوری و MBR.
-نسخه 2.8.9-2 2026 اوت 8</translation>
+نسخه 2.8.9-3 2026 نوامبر 30</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2776"/>
+        <location filename="../src/mainWindow.cpp" line="3010"/>
         <source>The file required for the restore is not available:
  </source>
         <comment>Die für die Wiederherstellung erforderliche Datei ist nicht vorhanden:
@@ -2069,7 +2118,7 @@ version 2.8.9-2, August 8, 2026</source>
         <translation> فایل مورد نیاز برای بازیابی در دسترس نیست:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2776"/>
+        <location filename="../src/mainWindow.cpp" line="3010"/>
         <source>
 The write-back is canceled.
  </source>
@@ -2080,25 +2129,25 @@ Das Zurückschreiben  wird abgebrochen.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1483"/>
+        <location filename="../src/mainWindow.cpp" line="1737"/>
         <source>The program must be run with root privileges. The program is terminated.</source>
         <comment>Das Programm muss mit Root-Rechten gestartet werden. Das Programm wird beendet.</comment>
         <translation>برنامه باید با حقوق ریشه اجرا شود. برنامه خاتمه یافته است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1918"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
         <source> specials and the Partition Boot Record have been restored.</source>
         <comment> spezielle Daten und der Partition Boot Sektor wurden wieder hergestellt.</comment>
         <translation> ویژه و رکورد بوت پارتیشن بازیابی شده است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2530"/>
+        <location filename="../src/mainWindow.cpp" line="2732"/>
         <source>Existing list entries</source>
         <comment>vorhandene Listeinträge</comment>
         <translation>ورودی لیست موجود</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2561"/>
+        <location filename="../src/mainWindow.cpp" line="2762"/>
         <source>There is no order available
 </source>
         <comment>Es ist kein Autrag vorhanden
@@ -2106,32 +2155,32 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>سفارشی موجود نیست</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="252"/>
+        <location filename="../src/mainWindow.cpp" line="272"/>
         <source>lz4</source>
         <comment>lz4</comment>
         <translation>lz4</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1197"/>
+        <location filename="../src/mainWindow.cpp" line="1438"/>
         <source>You have selected an incorrect recovery file. The file extension must be .fsa</source>
         <comment>Sie haben eine falsche Wiederherstellungsdatei ausgesucht. Die Dateiendung muss .fsa sein.</comment>
         <translation>شما یک فایل بازیابی نادرست انتخاب کرده اید. پسوند فایل باید fsa. باشد</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1264"/>
+        <location filename="../src/mainWindow.cpp" line="1505"/>
         <source>The partition to be recovered  </source>
         <comment>Die wiederherzustellende Partition </comment>
         <translation>پارتیشنی که باید بازیابی شود</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1341"/>
+        <location filename="../src/mainWindow.cpp" line="1582"/>
         <source> cannot be unmounted. The program is aborted.</source>
         <comment> kann nicht ausgehängt werden. Das Programm wird abgebrochen
 </comment>
         <translation> نمی توان آن را جدا کرد. برنامه لغو می شود.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="395"/>
+        <location filename="../src/mainWindow.cpp" line="414"/>
         <source>Qt-fsarchiver can only be started once. The program must be terminated..
 </source>
         <comment>Qt-fsarchiver kann nur einmal gestartet werden. Das Programm muss beendet werden.
@@ -2139,23 +2188,23 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>Qt-fsarchiver فقط یک بار می تواند راه اندازی شود. برنامه باید خاتمه یابد.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1529"/>
-        <location filename="../src/mainWindow.cpp" line="1544"/>
-        <location filename="../src/mainWindow.cpp" line="1557"/>
+        <location filename="../src/mainWindow.cpp" line="1783"/>
+        <location filename="../src/mainWindow.cpp" line="1798"/>
+        <location filename="../src/mainWindow.cpp" line="1811"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>بله</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1530"/>
-        <location filename="../src/mainWindow.cpp" line="1543"/>
-        <location filename="../src/mainWindow.cpp" line="1556"/>
+        <location filename="../src/mainWindow.cpp" line="1784"/>
+        <location filename="../src/mainWindow.cpp" line="1797"/>
+        <location filename="../src/mainWindow.cpp" line="1810"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>نه</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1766"/>
+        <location filename="../src/mainWindow.cpp" line="2020"/>
         <source>The partition was not backed up successfully. The free space on the hard drive to be backed up was not sufficient or The file is too large. do not use a FAT partition.
 </source>
         <comment>Die Partition wurde nicht erfolgreich gesichert. Der freie Speicherplatz auf der Festplatte auf die gesichert werden sollte war nicht ausreichend oder die Datei ist zu groß. Benutzen Sie keine FAT Partition.
@@ -2163,65 +2212,65 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>پارتیشن با موفقیت پشتیبان گیری نشد. فضای خالی روی هارد دیسک که باید پشتیبان گیری شود کافی نبود یا فایل خیلی بزرگ است. از پارتیشن FAT استفاده نکنید.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1802"/>
-        <location filename="../src/mainWindow.cpp" line="1814"/>
+        <location filename="../src/mainWindow.cpp" line="2056"/>
+        <location filename="../src/mainWindow.cpp" line="2068"/>
         <source>The partition was successfully backed up.
 </source>
         <comment>Die Partition wurde erfolgreich gesichert.
 </comment>
-        <translation>The partition has been backed up successfully.
+        <translation>پارتیشن با موفقیت پشتیبان‌گیری شد.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1803"/>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
-        <location filename="../src/mainWindow.cpp" line="1864"/>
-        <location filename="../src/mainWindow.cpp" line="1866"/>
-        <location filename="../src/mainWindow.cpp" line="1914"/>
-        <location filename="../src/mainWindow.cpp" line="1918"/>
-        <location filename="../src/mainWindow.cpp" line="1942"/>
-        <location filename="../src/mainWindow.cpp" line="1944"/>
-        <location filename="../src/mainWindow.cpp" line="1951"/>
-        <location filename="../src/mainWindow.cpp" line="1954"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
+        <location filename="../src/mainWindow.cpp" line="2069"/>
+        <location filename="../src/mainWindow.cpp" line="2118"/>
+        <location filename="../src/mainWindow.cpp" line="2120"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
+        <location filename="../src/mainWindow.cpp" line="2196"/>
+        <location filename="../src/mainWindow.cpp" line="2198"/>
+        <location filename="../src/mainWindow.cpp" line="2205"/>
+        <location filename="../src/mainWindow.cpp" line="2208"/>
         <source> files, </source>
         <comment> Dateien, </comment>
         <translation> فایل ها,</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1803"/>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
-        <location filename="../src/mainWindow.cpp" line="1864"/>
-        <location filename="../src/mainWindow.cpp" line="1866"/>
-        <location filename="../src/mainWindow.cpp" line="1914"/>
-        <location filename="../src/mainWindow.cpp" line="1918"/>
-        <location filename="../src/mainWindow.cpp" line="1942"/>
-        <location filename="../src/mainWindow.cpp" line="1951"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
+        <location filename="../src/mainWindow.cpp" line="2069"/>
+        <location filename="../src/mainWindow.cpp" line="2118"/>
+        <location filename="../src/mainWindow.cpp" line="2120"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
+        <location filename="../src/mainWindow.cpp" line="2196"/>
+        <location filename="../src/mainWindow.cpp" line="2205"/>
         <source> directories, </source>
         <comment> Verzeichnisse, </comment>
         <translation> دایرکتوری ها، </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1803"/>
-        <location filename="../src/mainWindow.cpp" line="1815"/>
-        <location filename="../src/mainWindow.cpp" line="1864"/>
-        <location filename="../src/mainWindow.cpp" line="1867"/>
-        <location filename="../src/mainWindow.cpp" line="1914"/>
-        <location filename="../src/mainWindow.cpp" line="1942"/>
-        <location filename="../src/mainWindow.cpp" line="1945"/>
-        <location filename="../src/mainWindow.cpp" line="1952"/>
-        <location filename="../src/mainWindow.cpp" line="1955"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
+        <location filename="../src/mainWindow.cpp" line="2069"/>
+        <location filename="../src/mainWindow.cpp" line="2118"/>
+        <location filename="../src/mainWindow.cpp" line="2121"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
+        <location filename="../src/mainWindow.cpp" line="2196"/>
+        <location filename="../src/mainWindow.cpp" line="2199"/>
+        <location filename="../src/mainWindow.cpp" line="2206"/>
+        <location filename="../src/mainWindow.cpp" line="2209"/>
         <source> links and </source>
         <comment> Links und </comment>
         <translation> لینک و </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1816"/>
+        <location filename="../src/mainWindow.cpp" line="2070"/>
         <source> specials and the Partition Boot Record have been backed.</source>
         <comment> spezielle Daten und der Partition Boot Sektor wurden gesichert.</comment>
         <translation> ویژه و پارتیشن بوت رکورد پشتیبانی شده است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1835"/>
+        <location filename="../src/mainWindow.cpp" line="2089"/>
         <source>The backup of the partition was aborted by the user!
 </source>
         <comment>Die Sicherung der Partition  wurde vom Benutzer abgebrochen!
@@ -2229,7 +2278,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>بک آپ پارتیشن توسط کاربر قطع شد!</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1842"/>
+        <location filename="../src/mainWindow.cpp" line="2096"/>
         <source>The partition type is not supported.
 </source>
         <comment>Der Partitionstyp wird nicht unterstützt.
@@ -2237,7 +2286,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation> نوع پارتیشن پشتیبانی نمی شود.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1849"/>
+        <location filename="../src/mainWindow.cpp" line="2103"/>
         <source>The partition type is not supported. Maybe the partition is encrypted?
 </source>
         <comment>Der Partitionstyp wird nicht unterstützt. Vielleicht ist die Partition verschlüsselt?
@@ -2245,7 +2294,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>نوع پارتیشن پشتیبانی نمی شود. شاید پارتیشن رمزگذاری شده باشد؟</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1863"/>
+        <location filename="../src/mainWindow.cpp" line="2117"/>
         <source>The backup of the partition was only partially successful.
 </source>
         <comment>Die Sicherung der Partition war nur teilweise erfolgreich
@@ -2253,27 +2302,87 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>پشتیبان گیری از پارتیشن فقط تا حدی موفقیت آمیز بود.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1803"/>
+        <location filename="../src/mainWindow.cpp" line="2057"/>
         <source> specials have been backed.</source>
         <comment> spezielle Daten wurden gesichert.</comment>
         <translation> ویژه حمایت شده است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="858"/>
-        <location filename="../src/mainWindow.cpp" line="861"/>
+        <location filename="../src/mainWindow.cpp" line="620"/>
+        <location filename="../src/mainWindow.cpp" line="1169"/>
+        <source>The USB hard drive/flash drive  </source>
+        <comment>Die USB Festplatte/Stick </comment>
+        <translation >هارددیسک/فلش‌درایو USB</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="621"/>
+        <location filename="../src/mainWindow.cpp" line="1170"/>
+      <source> is not available. You must select a new backup directory.</source>
+        <comment> ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.</comment>
+        <translation > در دسترس نیست. باید یک دایرکتوری پشتیبان جدید انتخاب کنید.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="646"/>
+        <source>GPT was successfully backed</source>
+        <comment>GPT wurde erfolgreich gesichert</comment>
+        <translation>GPT با موفقیت پشتیبانی شد</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="654"/>
+        <source>GPT was not backed. Do you wish to continue backing up the partition?</source>
+        <comment>GPT wurde nicht gesichert. Wollen Sie die Sicherung der Partition weiterführen?</comment>
+        <translation>GPT پشتیبان‌گیری نشد. آیا می‌خواهید پشتیبان‌گیری از پارتیشن را ادامه دهید؟</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="659"/>
+        <source>GPT was not backed</source>
+        <comment>GPT wurde nicht gesichert</comment>
+        <translation> GPT پشتیبانی نمی‌شد.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="661"/>
+        <source>GPT was not backed. The backup was cancelled by the user
+</source>
+        <comment>GPT wurde nicht gesichert. Die Sicherung wurde durch den Nutzer abgebrochen
+</comment>
+        <translation>GPT پشتیبان‌گیری نشده بود. پشتیبان‌گیری توسط کاربر لغو شد.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="680"/>
+        <source>MBR was successfully backed</source>
+        <comment>GMBR wurde erfolgreich gesichert</comment>
+        <translation>MBR با موفقیت پشتیبانی شد</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="692"/>
+        <source>MBR was not backed</source>
+        <comment>MBR wurde nicht gesichert</comment>
+        <translation>MBR پشتیبانی نمی‌شد.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="694"/>
+        <source>MBR was not backed. The backup was cancelled by the user
+</source>
+        <comment>MBR wurde nicht gesichert. Die Sicherung wurde durch den Nutzer abgebrochen
+</comment>
+        <translation>MBR پشتیبان‌گیری نشده بود. پشتیبان‌گیری توسط کاربر لغو شد.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="1019"/>
+        <location filename="../src/mainWindow.cpp" line="1022"/>
         <source>Enter password again</source>
         <comment>Passwort nochmals eingeben</comment>
         <translation>دوباره رمز عبور را وارد کنید</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="859"/>
-        <location filename="../src/mainWindow.cpp" line="862"/>
+        <location filename="../src/mainWindow.cpp" line="1020"/>
+        <location filename="../src/mainWindow.cpp" line="1023"/>
         <source>Password:</source>
         <comment>Passwort</comment>
         <translation>رمز عبور:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="868"/>
+        <location filename="../src/mainWindow.cpp" line="1029"/>
         <source>The passwords do not match.
 </source>
         <comment>Die Passwörter stimmen nicht überein.
@@ -2281,20 +2390,33 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>رمزهای عبور مطابقت ندارند.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="972"/>
+        <location filename="../src/mainWindow.cpp" line="1109"/>
         <source>There is not enough space on the hard disk for the backup. The backup is canceled.</source>
         <comment>Auf der festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.
 </comment>
         <translation>فضای کافی روی هارد دیسک برای پشتیبان گیری وجود ندارد. پشتیبان گیری لغو شده است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1699"/>
+        <location filename="../src/mainWindow.cpp" line="1247"/>
+        <location filename="../src/mainWindow.cpp" line="1582"/>
+        <source>The partition </source>
+        <comment>Die Partition </comment>
+        <translation>تقسیم‌بندی</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="1248"/>
+        <source> cannot be backed up. To back up this partition, you will need to restart the programme.</source>
+        <comment> kann nicht gesichert werden. Für die Sicherung dieser Partition müssen Sie das Programm neu starten.</comment>
+        <translation>امکان پشتیبان‌گیری از آن وجود ندارد. برای پشتیبان‌گیری از این پارتیشن، باید برنامه را مجدداً راه‌اندازی کنید.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="1953"/>
         <source>Warning: This is a live backup. Do not exit the program. The system could be destroyed. Do you want to quit anyway?</source>
         <comment>Warnung: Das ist eine Live-Sicherung. Beenden Sie nicht das Programm. Das System könnte zerstört werden. Wollen Sie trotzdem beenden?</comment>
         <translation>هشدار: این یک نسخه پشتیبان زنده است. از برنامه خارج نشوید. سیستم ممکن است نابود شود. آیا به هر حال می خواهید ترک کنید؟</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1865"/>
+        <location filename="../src/mainWindow.cpp" line="2119"/>
         <source> specials have been backed.
 </source>
         <comment> spezielle Daten wurden gesichert.
@@ -2302,7 +2424,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation> ویژه حمایت شده است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1868"/>
+        <location filename="../src/mainWindow.cpp" line="2122"/>
         <source> special data was not saved correctly.
 </source>
         <comment> spezielle Daten wurden nicht korrekt gesichert.
@@ -2310,7 +2432,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation> داده های ویژه به درستی ذخیره نشده است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1883"/>
+        <location filename="../src/mainWindow.cpp" line="2137"/>
         <source>The partition to be restored is mounted. It must be unmounted first! 
 </source>
         <comment>Die Partition die wiederhergestellt werden soll, ist eingehängt. Sie muss zunächst ausgehängt werden!
@@ -2318,29 +2440,29 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>پارتیشنی که باید بازیابی شود نصب شده است. ابتدا باید آن را unmount کرد!</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1913"/>
-        <location filename="../src/mainWindow.cpp" line="1917"/>
+        <location filename="../src/mainWindow.cpp" line="2167"/>
+        <location filename="../src/mainWindow.cpp" line="2171"/>
         <source>The partition was successfully restored.
 </source>
         <comment>Die Partition wurde erfolgreich wieder hergestellt.
 </comment>
-        <translation>The partition is successful back.
+        <translation>تقسیم‌بندی با موفقیت بازیابی شد.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1914"/>
+        <location filename="../src/mainWindow.cpp" line="2168"/>
         <source> special data has been restored.</source>
         <comment> spezielle Daten wurden wieder hergestellt.</comment>
         <translation> فروش فوق العاده بازیابی شده است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1918"/>
+        <location filename="../src/mainWindow.cpp" line="2172"/>
         <source> links </source>
         <comment> Links </comment>
         <translation> پیوندها</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1923"/>
+        <location filename="../src/mainWindow.cpp" line="2177"/>
         <source>The restore of the partition was break by user!
 </source>
         <comment>Die Wiederherstellung der Partition  wurde vom Benutzer abgebrochen!
@@ -2348,8 +2470,8 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>بازیابی پارتیشن توسط کاربر شکسته شد!</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1941"/>
-        <location filename="../src/mainWindow.cpp" line="1950"/>
+        <location filename="../src/mainWindow.cpp" line="2195"/>
+        <location filename="../src/mainWindow.cpp" line="2204"/>
         <source>The restore of the partition was only partially successful.
 </source>
         <comment>Die Wiederherstellung der Partition war nur teilweise erfolgreich
@@ -2357,7 +2479,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>بازیابی پارتیشن فقط تا حدی موفقیت آمیز بود.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1943"/>
+        <location filename="../src/mainWindow.cpp" line="2197"/>
         <source> specials has been restored.
 </source>
         <comment> spezielle Daten wurden wiederhergestellt.
@@ -2365,14 +2487,14 @@ Das Zurückschreiben  wird abgebrochen.
         <translation> ویژه بازسازی شده است</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1944"/>
-        <location filename="../src/mainWindow.cpp" line="1954"/>
+        <location filename="../src/mainWindow.cpp" line="2198"/>
+        <location filename="../src/mainWindow.cpp" line="2208"/>
         <source> directories and </source>
         <comment> Verzeichnisse und </comment>
         <translation> دایرکتوری ها و</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1960"/>
+        <location filename="../src/mainWindow.cpp" line="2214"/>
         <source>You have tried restore a partition. The selected file can only restore directories. Please restart the program.
 </source>
         <comment>Sie haben versucht eine Partition wiederherzustellen. Die gewählte Datei kann nur Verzeichnisse wiederherstellen. Bitte starten Sie das Programm neu.
@@ -2380,7 +2502,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>شما سعی کرده اید یک پارتیشن را بازیابی کنید. فایل انتخاب شده فقط می تواند دایرکتوری ها را بازیابی کند. لطفاً برنامه را مجدداً راه اندازی کنید.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1963"/>
+        <location filename="../src/mainWindow.cpp" line="2217"/>
         <source>You have entered an incorrect password.
 </source>
         <comment>Sie haben ein falsches Passwort eingegeben.
@@ -2389,7 +2511,7 @@ Das Zurückschreiben  wird abgebrochen.
 </translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1968"/>
+        <location filename="../src/mainWindow.cpp" line="2222"/>
         <source>The partition to be written back to is too small.
 </source>
         <comment>Die Partition in die zurückgeschrieben wird ist zu klein.
@@ -2397,93 +2519,106 @@ Das Zurückschreiben  wird abgebrochen.
         <translation>پارتیشنی که باید به آن بازنویسی شود بسیار کوچک است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2145"/>
+        <location filename="../src/mainWindow.cpp" line="2381"/>
         <source>Backup file name: </source>
         <comment>Sicherungsdateiname: </comment>
         <translation>نام فایل پشتیبان:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2146"/>
+        <location filename="../src/mainWindow.cpp" line="2382"/>
         <source>Partition  name: </source>
         <comment>Partitionsname: </comment>
         <translation>نام پارتیشن:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2147"/>
+        <location filename="../src/mainWindow.cpp" line="2383"/>
         <source>Partition type: </source>
         <comment>Partitionsart: </comment>
         <translation>نوع پارتیشن:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2148"/>
+        <location filename="../src/mainWindow.cpp" line="2384"/>
         <source>UUID: </source>
         <translation>UUID:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2148"/>
+        <location filename="../src/mainWindow.cpp" line="2384"/>
         <source>Description: </source>
         <comment>Bezeichnung: </comment>
         <translation>توضیحات:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2149"/>
+        <location filename="../src/mainWindow.cpp" line="2385"/>
         <source>Partition size: </source>
         <comment>Partitionsgröße: </comment>
         <translation>اندازه پارتیشن:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2149"/>
-        <location filename="../src/mainWindow.cpp" line="2150"/>
+        <location filename="../src/mainWindow.cpp" line="2385"/>
+        <location filename="../src/mainWindow.cpp" line="2386"/>
         <source>Assignment of the partition: </source>
         <comment>Belegung der Partition: </comment>
         <translation>انتساب پارتیشن:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2150"/>
+        <location filename="../src/mainWindow.cpp" line="2386"/>
         <source>Compression: </source>
         <comment>Kompression: </comment>
         <translation>فشرده سازی:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2151"/>
+        <location filename="../src/mainWindow.cpp" line="2387"/>
         <source>Approximate image file sizes: </source>
         <comment>ungefähre Sicherungsdateigröße: </comment>
         <translation>اندازه های تقریبی فایل تصویر:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2165"/>
+        <location filename="../src/mainWindow.cpp" line="2401"/>
         <source>Path of the backup file: </source>
         <comment>Pfad der Sicherungsdatei: </comment>
         <translation>مسیر فایل پشتیبان:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2805"/>
+        <location filename="../src/mainWindow.cpp" line="2844"/>
+        <source>The partition specified in the command /dev/</source>
+        <comment>Die im Auftrag genannte Partition /dev/</comment>
+        <translation>تقسیم‌بندی مشخص‌شده در فرمان /dev/</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="2844"/>
+        <source> does not exist. The program is aborted.</source>
+        <comment> ist nicht vorhanden. Das Programm wird abgebrochen
+</comment>
+        <translation> وجود ندارد. برنامه متوقف شد.</translation>
+    </message>
+    <message>
+        <location filename="../src/mainWindow.cpp" line="3039"/>
         <source>The UUID of the partition to be restored  </source>
         <comment>Die UUID der wiederherzustellende Partition </comment>
         <translation>UUID پارتیشنی که باید بازیابی شود</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2806"/>
+        <location filename="../src/mainWindow.cpp" line="3040"/>
         <source> does not match the saved UUID  </source>
         <comment> stimmt nicht mit der gesicherten UUID überein</comment>
         <translation>با UUID ذخیره شده مطابقت ندارد</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2904"/>
+        <location filename="../src/mainWindow.cpp" line="3137"/>
         <source>There is not enough space on the hard disk for the backup. The backup is canceled.</source>
         <comment>Auf der Festplatte ist nicht genügend Platz für die Sicherung vorhanden. Die Sicherung wird abgebrochen.
 </comment>
         <translation>فضای کافی روی هارد دیسک برای پشتیبان گیری وجود ندارد. پشتیبان گیری لغو شده است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2169"/>
+        <location filename="../src/mainWindow.cpp" line="2405"/>
         <source>Other notes: </source>
         <comment>weitere Hinweise:</comment>
         <translation>یادداشت های دیگر:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1946"/>
-        <location filename="../src/mainWindow.cpp" line="1956"/>
+        <location filename="../src/mainWindow.cpp" line="2200"/>
+        <location filename="../src/mainWindow.cpp" line="2210"/>
         <source> specials were not properly restored.
 </source>
         <comment> spezielle Daten wurden nicht korrekt wiederhergestellt.
@@ -2491,7 +2626,7 @@ Das Zurückschreiben  wird abgebrochen.
         <translation> موارد ویژه به درستی بازسازی نشدند.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1953"/>
+        <location filename="../src/mainWindow.cpp" line="2207"/>
         <source> special data and the partition boot sector were restored.
 </source>
         <comment> spezielle Daten und der Partition Boot Sektor wurden wieder hergestellt.
@@ -2499,72 +2634,67 @@ Das Zurückschreiben  wird abgebrochen.
         <translation> داده های ویژه و بخش بوت پارتیشن بازیابی شدند.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2152"/>
+        <location filename="../src/mainWindow.cpp" line="2388"/>
         <source>to be protected/secured partition: / (root system directory) </source>
         <comment>zu sichernde / gesicherte Partition: / (Wurzel-Systemverzeichnis) </comment>
         <translation>پارتیشن محافظت شده/ایمن: / (دایرکتوری سیستم ریشه)</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2157"/>
-        <location filename="../src/mainWindow.cpp" line="2163"/>
+        <location filename="../src/mainWindow.cpp" line="2393"/>
+        <location filename="../src/mainWindow.cpp" line="2399"/>
         <source>Operating system: </source>
         <comment>Betriebsystem: </comment>
         <translation>سیستم عامل:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2157"/>
-        <location filename="../src/mainWindow.cpp" line="2163"/>
+        <location filename="../src/mainWindow.cpp" line="2393"/>
+        <location filename="../src/mainWindow.cpp" line="2399"/>
         <source>Kernel: </source>
         <translation>هسته:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2159"/>
+        <location filename="../src/mainWindow.cpp" line="2395"/>
         <source>to be protected/secured partition: /home</source>
         <comment>zu sichernde/gesicherte Partition: /home</comment>
         <translation>برای محافظت / پارتیشن امن: /home</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2166"/>
+        <location filename="../src/mainWindow.cpp" line="2402"/>
         <source>Free space on the hard disk to be backed up to: </source>
         <comment>Freier Speicherplatz auf der Festplatte auf die gesichert wird: </comment>
         <translation>فضای خالی بر روی هارد دیسک برای پشتیبان گیری:</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2185"/>
+        <location filename="../src/mainWindow.cpp" line="2421"/>
         <source> MB</source>
         <translation>مگابایت</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2196"/>
+        <location filename="../src/mainWindow.cpp" line="2432"/>
         <source> TB</source>
         <translation>TB</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2207"/>
+        <location filename="../src/mainWindow.cpp" line="2443"/>
         <source> GB</source>
         <translation>GB</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="2651"/>
+        <location filename="../src/mainWindow.cpp" line="2900"/>
         <source>No USB disk is connected, The program is terminated.</source>
         <comment>Es ist keine USB-Platte angeschlossen, Das Programm wird beendet.
 </comment>
         <translation> هیچ دیسک USB متصل نیست، برنامه خاتمه یافته است.</translation>
     </message>
     <message>
-        <location filename="../src/mainWindow.cpp" line="1701"/>
+        <location filename="../src/mainWindow.cpp" line="1955"/>
         <source>Do you really want to stop backing up or restoring the partition?</source>
         <comment>Wollen Sie wirklich die Sicherung oder Wiederherstellung der Partition beenden?</comment>
-        <translation>Do you really want to break the save or restore from the partition?</translation>
+        <translation>آیا واقعاً می‌خواهید پشتیبان‌گیری یا بازیابی پارتیشن را متوقف کنید؟</translation>
     </message>
 </context>
 <context>
     <name>MainWindow</name>
-    <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="14"/>
-        <source>Save/restore partition </source>
-        <translation>ذخیره/بازیابی پارتیشن</translation>
-    </message>
     <message>
         <location filename="../src/ui/fsarchiverMain.ui" line="31"/>
         <source>Restore partition
@@ -2578,17 +2708,17 @@ with fsarchi&amp;ver</source>
         <translation>پارتیشن های موجود:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="467"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="457"/>
         <source>Backup directory:</source>
         <translation>دایرکتوری پشتیبان:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="172"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="162"/>
         <source>Start the backup of a partition.</source>
         <translation>تهیه نسخه پشتیبان از یک پارتیشن شروع می شود.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="175"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="165"/>
         <source>Save partition</source>
         <translation>پارتیشن حمایت</translation>
     </message>
@@ -2603,39 +2733,34 @@ with fsarchi&amp;ver</source>
         <translation>یک فایل پشتیبان موجود با همین نام بدون تأیید بازنویسی می شود.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="94"/>
-        <source>Split archive , specified size:</source>
-        <translation>تقسیم آرشیو، اندازه مشخص شده:</translation>
-    </message>
-    <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="192"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="182"/>
         <source>Exit</source>
         <translation>خروج</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="182"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="172"/>
         <source>Start restore a partition.</source>
         <translation>شروع بازیابی پارتیشن.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="185"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="175"/>
         <source>Partition restore</source>
         <translation>بازیابی پارتیشن</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="338"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="328"/>
         <source>elapsed time:</source>
         <translation>زمان سپری شده:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="348"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="338"/>
         <source>On the number saved
 Files/directories:</source>
         <translation>روی شماره ذخیره شده
 فایل ها / دایرکتوری ها:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="356"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="346"/>
         <source>already saved 
 files/directories:</source>
         <translation>قبلا ذخیره شده است
@@ -2650,33 +2775,38 @@ with fsarchiver</source>
 با fsarchiver</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="231"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="94"/>
+        <source>Save GPT/MBR</source>
+        <translation>ذخیره GPT/MBR</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/fsarchiverMain.ui" line="221"/>
         <source>.</source>
         <translation>.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="295"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="285"/>
         <source>z</source>
         <translation>z</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="578"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="568"/>
         <source>Se&amp;ttings</source>
         <translation>تنظیمات</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="637"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="627"/>
         <source>&amp;Information qt-fsarchiver</source>
         <translation>اطلاعات qt-fsarchiver</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="714"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="704"/>
         <source>&amp;Clone HD, HD-Image built and restore</source>
         <translation>کلون HD، HD-Image ساخته و بازیابی کنید</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="324"/>
-        <location filename="../src/ui/fsarchiverMain.ui" line="364"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="314"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="354"/>
         <source>seconds</source>
         <translation>در حال حاضر ذخیره</translation>
     </message>
@@ -2686,41 +2816,41 @@ with fsarchiver</source>
         <translation>پارتیشنی را که باید پشتیبان گرفته شود یا پشتیبان گیری شود انتخاب کنید.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="461"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="451"/>
         <source>Directory where the backup file is written or directory where the recovery file is stored.</source>
         <translation>دایرکتوری که در آن فایل پشتیبان نوشته شده است یا دایرکتوری که فایل بازیابی در آن ذخیره شده است.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="250"/>
-        <location filename="../src/ui/fsarchiverMain.ui" line="269"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="240"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="259"/>
         <source>1</source>
         <translation>1</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="162"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="152"/>
         <source>Name the backup file:</source>
         <translation>نام فایل پشتیبان:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="331"/>
-        <location filename="../src/ui/fsarchiverMain.ui" line="399"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="321"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="389"/>
         <source>minutes</source>
         <translation>دقیقه</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="392"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="382"/>
         <source>remaining time:</source>
         <translation>زمان باقی مانده</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="128"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="118"/>
         <source>Number of processors
 cores for to be used fsarchiver:</source>
         <translation>تعداد هسته های پردازنده
 برای استفاده از fsarchiver:</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="143"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="133"/>
         <source>Compression
 setting:</source>
         <translation>فشرده سازی
@@ -2730,6 +2860,11 @@ setting:</source>
         <location filename="../src/ui/fsarchiverMain.ui" line="57"/>
         <source>Notes on the backup</source>
         <translation>یادداشت ها به نسخه پشتیبان</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/fsarchiverMain.ui" line="14"/>
+        <source>Save/restore partition </source>
+        <translation>ذخیره/بازیابی پارتیشن</translation>
     </message>
     <message>
         <location filename="../src/ui/fsarchiverMain.ui" line="67"/>
@@ -2744,108 +2879,103 @@ backup key</source>
 کلید پشتیبان</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="113"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="103"/>
         <source>PBR is the first block of a bootable partition.</source>
         <translation>PBR بلوک اول از هر پارتیشن بوت است.</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="116"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="106"/>
         <source>Save PBR</source>
         <extracomment>PBR sichern</extracomment>
         <translation>ذخیره PBR</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="104"/>
-        <source>GB</source>
-        <translation>GB</translation>
-    </message>
-    <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="308"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="298"/>
         <source>2</source>
         <translation>2</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="560"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="550"/>
         <source>&amp;Actions</source>
         <translation>اقدامات</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="584"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="574"/>
         <source>&amp;Information</source>
         <translation>اطلاعات</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="590"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="580"/>
         <source>&amp;Exit</source>
         <translation>خارج شوید</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="610"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="600"/>
         <source>&amp;Backup partition</source>
         <translation>پارتیشن پشتیبان</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="619"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="609"/>
         <source>&amp;Restore partition</source>
         <translation>بازیابی پارتیشن</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="628"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="618"/>
         <source>&amp;Basic Settings</source>
         <translation>تنظیمات اولیه</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="646"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="636"/>
         <source>Save &amp;MBR/GPT</source>
         <translation>ذخیره MBR/GPT</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="655"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="645"/>
         <source>R&amp;estore MBR/GPT</source>
         <translation>MBR/GPT را بازیابی کنید</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="664"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="654"/>
         <source>Rest&amp;ore directory </source>
         <translation>بازیابی دایرکتوری</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="673"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="663"/>
         <source>Save &amp;directory </source>
         <translation>ذخیره دایرکتوری</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="682"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="672"/>
         <source>&amp;Exit program</source>
         <translation>خروج از برنامه</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="723"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="713"/>
         <source>Order</source>
         <translation>سفارش</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="732"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="722"/>
         <source>Order list edit</source>
         <translation>ویرایش فهرست سفارش</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="199"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="189"/>
         <source>Show hidden directories and files</source>
-        <translation>Restore partition</translation>
+        <translation>نمایش دایرکتوری‌ها و فایل‌های پنهان</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="601"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="591"/>
         <source>Basic Settings</source>
         <translation>تنظیمات اولیه</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="696"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="686"/>
         <source>breakprocess</source>
         <translation>فرآیند شکست</translation>
     </message>
     <message>
-        <location filename="../src/ui/fsarchiverMain.ui" line="705"/>
+        <location filename="../src/ui/fsarchiverMain.ui" line="695"/>
         <source>Clone Drive HD-Image save/restore </source>
         <translation>Clone Drive HD-Image ذخیره/بازیابی</translation>
     </message>
@@ -2853,22 +2983,22 @@ backup key</source>
 <context>
     <name>OrderDialog</name>
     <message>
-        <location filename="../src/order.cpp" line="301"/>
-        <location filename="../src/order.cpp" line="322"/>
-        <location filename="../src/order.cpp" line="376"/>
+        <location filename="../src/order.cpp" line="304"/>
+        <location filename="../src/order.cpp" line="325"/>
+        <location filename="../src/order.cpp" line="379"/>
         <source>Note</source>
         <comment>Hinweis</comment>
         <translation>توجه داشته باشید</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="301"/>
+        <location filename="../src/order.cpp" line="304"/>
         <source>There are no backupfiles to delete.</source>
         <comment>Es sind keine Sicherungdateien zum löschen vorhanden.
 </comment>
         <translation>هیچ فایل پشتیبان برای حذف وجود ندارد</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="304"/>
+        <location filename="../src/order.cpp" line="307"/>
         <source>It will delete 
 </source>
         <comment>Es werden 
@@ -2876,7 +3006,7 @@ backup key</source>
         <translation>حذف می شود</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="304"/>
+        <location filename="../src/order.cpp" line="307"/>
         <source>Do you want to continue?
 </source>
         <comment>Sicherungsdateien gelöscht. Wollen Sie fortfahren?
@@ -2884,7 +3014,7 @@ backup key</source>
         <translation>آیا می خواهید ادامه دهید؟</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="322"/>
+        <location filename="../src/order.cpp" line="325"/>
         <source>The backup files were deleted. 
 </source>
         <comment>Die Sicherungsdateien wurden gelöscht.
@@ -2892,19 +3022,19 @@ backup key</source>
         <translation>فایل های پشتیبان حذف شدند.</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="329"/>
+        <location filename="../src/order.cpp" line="332"/>
         <source>Do you really want to delete all orders?</source>
         <comment>Wollen Sie wirklich alle Aufträge löschen?</comment>
         <translation> آیا واقعاً می خواهید همه سفارشات را حذف کنید؟</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="377"/>
+        <location filename="../src/order.cpp" line="380"/>
         <source>Yes</source>
         <comment>Ja</comment>
         <translation>بله</translation>
     </message>
     <message>
-        <location filename="../src/order.cpp" line="378"/>
+        <location filename="../src/order.cpp" line="381"/>
         <source>No</source>
         <comment>Nein</comment>
         <translation>نه</translation>
@@ -2919,28 +3049,28 @@ backup key</source>
         <translation>کلون دیسک سخت</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="521"/>
+        <location filename="../src/ui/clone_dialog.ui" line="519"/>
         <source>Image of a &amp;hard disk to create</source>
         <extracomment>sdb</extracomment>
         <translation>تصویر یک هارد دیسک برای ایجاد</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="534"/>
+        <location filename="../src/ui/clone_dialog.ui" line="532"/>
         <source>Image of a partition &amp;to create</source>
         <translation>تصویر یک پارتیشن برای ایجاد</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="573"/>
+        <location filename="../src/ui/clone_dialog.ui" line="571"/>
         <source>Notes on the backup</source>
         <translation>یادداشت ها به نسخه پشتیبان</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="587"/>
+        <location filename="../src/ui/clone_dialog.ui" line="585"/>
         <source>p</source>
         <translation>ص</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="613"/>
+        <location filename="../src/ui/clone_dialog.ui" line="611"/>
         <source>Exit</source>
         <extracomment>Abbrechen</extracomment>
         <translation>خروج</translation>
@@ -2952,114 +3082,114 @@ backup key</source>
         <translation>پارتیشن وجود دارد:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="86"/>
+        <location filename="../src/ui/clone_dialog.ui" line="84"/>
         <source>New harddrive:</source>
         <extracomment>MBR Sicherungsverzeichnis:</extracomment>
         <translation>پارتیشن جدید:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="99"/>
-        <location filename="../src/ui/clone_dialog.ui" line="112"/>
-        <location filename="../src/ui/clone_dialog.ui" line="626"/>
-        <location filename="../src/ui/clone_dialog.ui" line="639"/>
-        <location filename="../src/ui/clone_dialog.ui" line="652"/>
+        <location filename="../src/ui/clone_dialog.ui" line="97"/>
+        <location filename="../src/ui/clone_dialog.ui" line="110"/>
+        <location filename="../src/ui/clone_dialog.ui" line="624"/>
+        <location filename="../src/ui/clone_dialog.ui" line="637"/>
+        <location filename="../src/ui/clone_dialog.ui" line="650"/>
         <source>CommandLinkButton</source>
         <translation>CommandLinkButton</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="140"/>
-        <location filename="../src/ui/clone_dialog.ui" line="205"/>
+        <location filename="../src/ui/clone_dialog.ui" line="138"/>
+        <location filename="../src/ui/clone_dialog.ui" line="203"/>
         <source>seconds</source>
         <translation>ثانیه</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="166"/>
-        <location filename="../src/ui/clone_dialog.ui" line="231"/>
+        <location filename="../src/ui/clone_dialog.ui" line="164"/>
+        <location filename="../src/ui/clone_dialog.ui" line="229"/>
         <source>minutes</source>
         <translation>دقیقه</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="192"/>
+        <location filename="../src/ui/clone_dialog.ui" line="190"/>
         <source>elapsed time:</source>
         <translation>زمان سپری شده:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="257"/>
+        <location filename="../src/ui/clone_dialog.ui" line="255"/>
         <source>remaining time:</source>
         <translation>زمان باقی مانده</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="286"/>
+        <location filename="../src/ui/clone_dialog.ui" line="284"/>
         <source>already saved:</source>
         <translation>در حال حاضر ذخیره</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="302"/>
+        <location filename="../src/ui/clone_dialog.ui" line="300"/>
         <source>MB</source>
         <translation>مگابایت</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="315"/>
-        <location filename="../src/ui/clone_dialog.ui" line="341"/>
+        <location filename="../src/ui/clone_dialog.ui" line="313"/>
+        <location filename="../src/ui/clone_dialog.ui" line="339"/>
         <source>hours</source>
         <translation>ساعت</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="367"/>
+        <location filename="../src/ui/clone_dialog.ui" line="365"/>
         <source>Transmission speed:</source>
         <translation>سرعت انتقال</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="393"/>
+        <location filename="../src/ui/clone_dialog.ui" line="391"/>
         <source>MB/sec</source>
         <translation>مگابایت در ثانیه</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="423"/>
-        <location filename="../src/ui/clone_dialog.ui" line="682"/>
+        <location filename="../src/ui/clone_dialog.ui" line="421"/>
+        <location filename="../src/ui/clone_dialog.ui" line="679"/>
         <source>f</source>
         <translation>f</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="436"/>
+        <location filename="../src/ui/clone_dialog.ui" line="434"/>
         <source>Directory in which the image is written</source>
         <translation>دایرکتوری که در آن تصویر نوشته شده است</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="442"/>
+        <location filename="../src/ui/clone_dialog.ui" line="440"/>
         <source>Backup directory:</source>
         <translation>دایرکتوری پشتیبان:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="470"/>
+        <location filename="../src/ui/clone_dialog.ui" line="468"/>
         <source>&amp;Image of a hard disk write back</source>
         <extracomment>sdc</extracomment>
         <translation>تصویر یک هارد دیسک را به عقب بازنویسی کنید</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="483"/>
+        <location filename="../src/ui/clone_dialog.ui" line="481"/>
         <source>&amp;Clone hard disk</source>
         <extracomment>sda</extracomment>
         <translation>کلون کردن هارد دیسک</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="547"/>
+        <location filename="../src/ui/clone_dialog.ui" line="545"/>
         <source>Image of a &amp;partition write back</source>
         <translation>تصویر یک پارتیشن را به عقب بنویسید</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="502"/>
+        <location filename="../src/ui/clone_dialog.ui" line="500"/>
         <source>Planned action:</source>
         <extracomment>vorgesehene Aktion:</extracomment>
         <translation>اقدام پیشنهادی:</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="560"/>
+        <location filename="../src/ui/clone_dialog.ui" line="558"/>
         <source>Use gzip</source>
         <translation>استفاده از gzip</translation>
     </message>
     <message>
-        <location filename="../src/ui/clone_dialog.ui" line="600"/>
+        <location filename="../src/ui/clone_dialog.ui" line="598"/>
         <source>Save/Restore</source>
         <translation>ذخیره/بازیابی</translation>
     </message>
@@ -3189,7 +3319,7 @@ backup key</source>
         <location filename="../src/ui/dir_dialog.ui" line="435"/>
         <source>Writing a backup back to the original path.</source>
         <extracomment>Sicherung an den Ursprungsort zurückschreiben</extracomment>
-        <translation>Backup restore to the Origin</translation>
+        <translation>نوشتن نسخهٔ پشتیبان به مسیر اصلی.</translation>
     </message>
     <message>
         <location filename="../src/ui/dir_dialog.ui" line="459"/>
@@ -3214,13 +3344,13 @@ backup key</source>
         <location filename="../src/ui/mbr_dialog.ui" line="27"/>
         <source>Restore only the bootloader area</source>
         <extracomment>nur den Bootloaderbereich wieder herstellen</extracomment>
-        <translation>Only the boot loader area to restore</translation>
+        <translation>فقط ناحیهٔ بوت‌لودر را بازیابی کنید</translation>
     </message>
     <message>
         <location filename="../src/ui/mbr_dialog.ui" line="32"/>
         <source>Restoring the bootloader area and partition table</source>
         <extracomment>Bootloaderbereich und die Partitionstabelle wieder herstellen</extracomment>
-        <translation>Bootloader area and restore the partition table</translation>
+        <translation>بازیابی ناحیه بوت‌لودر و جدول پارتیشن‌بندی</translation>
     </message>
     <message>
         <location filename="../src/ui/mbr_dialog.ui" line="37"/>
@@ -3232,7 +3362,7 @@ backup key</source>
         <location filename="../src/ui/mbr_dialog.ui" line="42"/>
         <source>Restore hidden area. (Without bootloader and without partition table).</source>
         <extracomment>Verborgenen Bereich  wieder herstellen. (Ohne  Bootloader und ohne Partitionstabelle).</extracomment>
-        <translation>Secretly area to restore. (Without Boot Loader and without partition table).</translation>
+        <translation>بازیابی ناحیه مخفی. (بدون بوت‌لودر و بدون جدول پارتیشن)</translation>
     </message>
     <message>
         <location filename="../src/ui/mbr_dialog.ui" line="61"/>
@@ -3364,15 +3494,14 @@ compression:</source>
         <location filename="../src/ui/setting.ui" line="126"/>
         <source>Activate notes for backup  by default</source>
         <extracomment>Hinweise zur Sicherung * standardmäßig aktivieren</extracomment>
-        <translation>Backup note enable by default</translation>
+        <translation>فعال‌سازی خودکار یادداشت‌ها برای پشتیبان‌گیری به‌صورت پیش‌فرض</translation>
     </message>
     <message>
         <location filename="../src/ui/setting.ui" line="139"/>
         <source>Directories write back
 to the original location by default</source>
         <extracomment>Verzeichnisse * standardmäßig an * den ursprünglichen * Ort zurückschreiben</extracomment>
-        <translation>Directories by default write 
-back to the original location</translation>
+        <translation>فهرست‌ها به‌طور پیش‌فرض به مکان اصلی بازنویسی می‌کنند.</translation>
     </message>
     <message>
         <location filename="../src/ui/setting.ui" line="153"/>
@@ -3381,13 +3510,13 @@ back to the original location</translation>
         <translation>رمزگذاری را به طور پیش فرض فعال کنید</translation>
     </message>
     <message>
-        <location filename="../src/ui/setting.ui" line="166"/>
-        <source>Archive file size divided on DVD</source>
-        <extracomment>Archiv-Datei auf DVD * Größe aufteilen</extracomment>
-        <translation>اندازه فایل آرشیو بر روی DVD تقسیم شده است</translation>
+        <location filename="../src/ui/setting.ui" line="205"/>
+        <source>Save PBR by default</source>
+        <extracomment>PBR standradmäßig sichern</extracomment>
+        <translation>ذخیرهٔ PBR به‌صورت پیش‌فرض</translation>
     </message>
     <message>
-        <location filename="../src/ui/setting.ui" line="313"/>
+        <location filename="../src/ui/setting.ui" line="310"/>
         <source>Select the font size of the 
 graphical user interfaces</source>
         <translation>اندازه فونت را انتخاب کنید
@@ -3400,16 +3529,16 @@ graphical user interfaces</source>
         <translation>تنظیمات را ذخیره کنید</translation>
     </message>
     <message>
+        <location filename="../src/ui/setting.ui" line="166"/>
+        <source>Save GPT/MBR by default</source>
+        <extracomment>Save GPT/MBR by default</extracomment>
+        <translation>ذخیرهٔ GPT/MBR به‌صورت پیش‌فرض</translation>
+    </message>
+    <message>
         <location filename="../src/ui/setting.ui" line="192"/>
         <source>Exit</source>
         <extracomment>Beenden</extracomment>
         <translation>خروج</translation>
-    </message>
-    <message>
-        <location filename="../src/ui/setting.ui" line="205"/>
-        <source>Safe PBR by default</source>
-        <extracomment>PBR standradmäßig sichern</extracomment>
-        <translation>PBR ایمن به طور پیش فرض</translation>
     </message>
     <message>
         <location filename="../src/ui/setting.ui" line="218"/>
@@ -3420,7 +3549,7 @@ graphical user interfaces</source>
     <message>
         <location filename="../src/ui/setting.ui" line="231"/>
         <source>Show hidden directories and files</source>
-        <translation>Restore partition</translation>
+        <translation>Restore partitionنمایش دایرکتوری‌ها و فایل‌های پنهان</translation>
     </message>
     <message>
         <location filename="../src/ui/setting.ui" line="254"/>
@@ -3440,7 +3569,7 @@ The pause length is pre-set to 5*10 msec. If the program does not work properly,
 طول مکث از قبل روی 5*10 میلی ثانیه تنظیم شده است. اگر برنامه به درستی کار نمی کند، می توانید طول مکث را با ضریب 1 تا 20 تحت تاثیر قرار دهید.</translation>
     </message>
     <message>
-        <location filename="../src/ui/setting.ui" line="283"/>
+        <location filename="../src/ui/setting.ui" line="284"/>
         <source>Select time delay factor. You can obtain further information by placing the cursor on this text.</source>
         <translation>فاکتور تاخیر زمانی را انتخاب کنید. با قرار دادن مکان نما روی این متن می توانید اطلاعات بیشتری کسب کنید.</translation>
     </message>

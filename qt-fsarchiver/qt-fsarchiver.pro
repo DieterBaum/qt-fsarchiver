@@ -13,8 +13,8 @@ isEqual(QT_MAJOR_VERSION, 6) { QT += core5compat }
 DEFINES +=  HAVE_CONFIG_H _REENTRANT _FILE_OFFSET_BITS=64 _LARGEFILE64_SOURCE _GNU_SOURCE HAVE_QT5
 INCLUDEPATH += . src /usr/include/ext2fs /usr/include/et /usr/include/e2p /usr/include/blkid /usr/include/uuid 
 isEqual(QT_MAJOR_VERSION, 5) { LIBS += -lQt5Gui -lQt5Core }
-isEqual(QT_MAJOR_VERSION, 6) { LIBS += -lQt6Gui -lQt6Core -lQt6Core5Compat }
-LIBS += -lpthread -lrt -llzma -lext2fs -lcom_err -le2p -lblkid -luuid -lz -llz4 -lbz2 -llzo2 -lgcrypt -lgpg-error -lzstd
+isEqual(QT_MAJOR_VERSION, 6) { LIBS += -lQt6Gui -lQt6Core -lQt6Core5Compat}
+LIBS += -lpthread -lrt -llzma -lext2fs -lcom_err -le2p -lblkid -luuid -lz -llz4 -lbz2 -llzo2 -lgcrypt -lgpg-error -lzstd 
 OBJECTS_DIR = build
 MOC_DIR = build
 UI_DIR = build

@@ -68,11 +68,13 @@ int i = 0;
 int j = 0;
 int found = 0;
 QString order_name;
-        file.open(QIODevice::ReadOnly);
-        QThread::msleep(5 * sleepfaktor);
-        QDataStream stream( &file ); // read the data serialized from the file
-        stream >> auftrag_ ;
-        file.close(); 
+        if(file.open(QIODevice::ReadOnly));
+           {
+           QThread::msleep(5 * sleepfaktor);
+           QDataStream stream( &file ); // read the data serialized from the file
+           stream >> auftrag_ ;
+           file.close(); 
+           }    
         auftrag = auftrag_.split("##");
         size_line = auftrag.size();
         for(i=0; i < size_line - 1; i++) 
@@ -86,11 +88,11 @@ QString order_name;
                     listWidget->addItem ("Save: " + order_name);
                     order_name_[j] = "Save: " + order_name;
                   }  
-               if(order_name != "" && found == -1 )
-                  {
-                    listWidget->addItem ("Restore: " + order_name);
-                    order_name_[j] = "Restore: " + order_name; 
-                   }  
+            //   if(order_name != "" && found == -1 )
+            //      {
+            //        listWidget->addItem ("Restore: " + order_name);
+            //        order_name_[j] = "Restore: " + order_name; 
+            //       }  
                widget_list[j]= order_name;
                widget_list_[j]= attribute;
                i++;
@@ -237,13 +239,14 @@ QString befehl;
                    QString filename = homepath + "/.config/qt5-fsarchiver/zeit.txt";
                    QFile file(filename);
                    QTextStream ds(&file);
-                   file.open(QIODevice::ReadOnly | QIODevice::Text); 
-                   QThread::msleep(5 * sleepfaktor);
-                   dummy = ds.readLine();
-                   file.close();
-                   saved[i][k] = saved[i][k] ;
+                   if(file.open(QIODevice::ReadOnly | QIODevice::Text)); 
+                      {
+                      QThread::msleep(5 * sleepfaktor);
+                      dummy = ds.readLine();
+                      file.close();
+                      }
                    saved_[i][k] = name[j];
-                   array_time[i][k] = dummy.toInt();
+                   array_time [i][k] = dummy.toInt();
                    k ++;
                    }
                    if(name[j] != name[j+1]) 

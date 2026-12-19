@@ -95,7 +95,7 @@ void FileDialog::file_save()
 	QFile file(filename);
         if (!file.open(QIODevice::ReadWrite | QIODevice::Text)) 
            {
-             QMessageBox::about(this,tr("Note", "Hinweis"),
+             QMessageBox::warning(this,tr("Note", "Hinweis"),
               tr("The notes on the partition were not written to a file.\n", "Die Hinweise zur Partition wurden nicht in eine Datei geschrieben.\n"));
             }
         textEdit->toPlainText().toUtf8();

@@ -112,7 +112,6 @@ list_ = argv[1];
    language[37] = "bg_BG";
    language[38] = "sl_SL";
    language[39] = "sq_SQ";
-           
    QSettings setting("qt5-fsarchiver", "qt5-fsarchiver");
    setting.beginGroup("Basiseinstellungen");
    int auswertung = setting.value("Sprache").toInt();

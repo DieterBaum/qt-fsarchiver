@@ -31,6 +31,7 @@ int efiflag;
 QString disk_name[1000];
 QStringList items_disk;
 extern int sleepfaktor;
+QString _Datum_mbr;
 
 DialogMBR::DialogMBR()
 {
@@ -105,7 +106,7 @@ QString disk_;
             size = disk.size();
            if(size >= 5)
              {
-             if(disk[5] == "disk")
+             if(disk[5] == "disk" && disk[3] != "0B")
                {
                disk_name[j] = disk[0]; //Diskname
                j++;
@@ -140,7 +141,10 @@ void DialogMBR::disk_art()
 
 int DialogMBR::mbr()
 {
-QString befehl;
+QString befehl; 
+QString filename; 
+QString dummy; 
+QMessageBox msgBox;
 int i;
 int success = 0;
 int pos = 0;
@@ -157,6 +161,7 @@ QModelIndexList indexes = selModel->selectedIndexes();
     folder_ =  (dirModel->filePath(index));
     pos = folder_.indexOf("_mbr_");
     pos2 = folder_.indexOf("_gpt_");
+    Zeit_auslesen_mbr();
     if (efiflag == 0 && (pos == -1) && (dialog_auswertung == 5)){
           QMessageBox::about(this, tr("Note", "Hinweis"),
       tr("You must select an MBR backup file.\n","Sie müssen eine MBR Sicherungsdatei auswählen.\n"));
@@ -168,38 +173,72 @@ QModelIndexList indexes = selModel->selectedIndexes();
       tr("You must select a GPT backup file.\n","Sie müssen eine GPT Sicherungsdatei auswählen.\n"));
       return 1 ;
       } 
+    if (dialog_auswertung == 4)	
+       {
+       QDir dir1(folder_);
+       pos = folder_.indexOf("media");
+       // USB Festplatte oder USB-Stick
+           if(pos > -1)
+              {
+              befehl = "cp /etc/hosts " +folder_;
+              if(system (befehl.toLatin1().data()))
+                  befehl = "";
+              filename = folder_ + "/hosts";    
+              QFile file(filename);
+              if(!file.exists()) 
+                  {   
+                  QMessageBox::critical(this, tr("Note", "Hinweis"), 
+                  tr("The USB hard drive/flash drive  ", "Die USB Festplatte/Stick ") + folder_ + 
+                  tr(" is not available. You must select a new backup directory.", " ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.")); 
+                  close();
+                  return 0;
+                   }
+               else
+                   { 
+                   //Datei löschen
+                   befehl = "rm " + folder_ + "/hosts 2>/dev/null"; 
+                   if(system (befehl.toLatin1().data()))
+                      befehl = "";
+                   }
+              }  
     if (efiflag == 0){
         success = sektor_auslesen();
-        if (success == 1)
+    if (success == 1)
            return 1;
     } 
     if (efiflag == 1 &&  (dialog_auswertung == 5))
 	     cmb_mbr->setEnabled(false);
     if (efiflag == 0 &&  (dialog_auswertung == 5))
 	     cmb_mbr->setEnabled(true);
-    if (dialog_auswertung == 4)	
-       {
+    
 	i = folder_einlesen();
-        if (i ==0) {
-                QFile file(folder_);
-             
+	if (i ==0) 
+          {  
+             QFile file(folder_);
              if (efiflag == 0)   
                 befehl = ("dd if=/dev/" + partition + " of='" + folder_ + "'/" + Ubuntuversion + "_mbr_" + partition + " bs=" + Sektor_byte + " " + "count=1");
              if (efiflag == 1)
                 befehl = ("sgdisk -b '" + folder_ + "'/" + Ubuntuversion + "_gpt_" + partition + " /dev/" + partition);
              this->setCursor(Qt::WaitCursor); 
-                i = system (befehl.toLatin1().data());
+             i = system (befehl.toLatin1().data());
              this->setCursor(Qt::ArrowCursor);
    		if (i == 0 && efiflag == 0)
       			QMessageBox::about(this,tr("Note", "Hinweis"), tr("The MBR was successfully saved.\n", "MBR wurde erfolgreich gesichert.\n"));
         	if (i != 0 && efiflag == 0)
       			QMessageBox::about(this, tr("Note", "Hinweis"), tr("The MBR was not saved. If the backup path \n", "MBR wurde nicht gesichert.\n"));
-                if (i == 0 && efiflag == 1)
-      			QMessageBox::about(this,tr("Note", "Hinweis"), tr("GPT was successfully saved.\n", "GPT wurde erfolgreich gesichert.\n"));
-        	if (i != 0 && efiflag == 1)
-      			QMessageBox::about(this, tr("Note", "Hinweis"), tr("GPT was not saved. If the backup path \n", "GPT wurde nicht gesichert.\n"));
-      		
-                }
+           filename = folder_ + "/_gpt_" + partition;
+           QFile f(filename);		
+           QFileInfo resourceInfo(filename);
+           dummy = resourceInfo.lastModified().toString("yyyy-MM-dd");
+           qint64 fileSize = f.size();
+           if (efiflag == 1)
+              {
+              if  (dummy == _Datum_mbr && fileSize == 17920)
+                  QMessageBox::about(this,tr("Note", "Hinweis"), tr("GPT was successfully saved.\n", "GPT wurde erfolgreich gesichert.\n"));
+	      else
+	           QMessageBox::warning(this, tr("Note", "Hinweis"), tr("GPT was not saved. If the backup path \n", "GPT wurde nicht gesichert.\n"));
+              }
+        }
        }
 
  if (dialog_auswertung == 5 && efiflag == 1)
@@ -253,7 +292,7 @@ QModelIndexList indexes = selModel->selectedIndexes();
                    befehl = ("dd if=" + homepath + "/.mbr.txt of=/dev/" + partition + " bs=1 seek=446 count=66");
                    i = i + system (befehl.toLatin1().data());  	
                    //Datei löschen
-                   befehl = "rm " + homepath + "/.mbr.txt";
+                   befehl = "rm " + homepath + "/.mbr.txt 2>/dev/null";
                    if(system (befehl.toLatin1().data()))
                       befehl = "";
                    this->setCursor(Qt::ArrowCursor);    
@@ -294,7 +333,7 @@ QModelIndexList indexes = selModel->selectedIndexes();
                    befehl = ("dd if=" + homepath + "/.mbr.txt of=/dev/" + partition + " bs=1 seek=512 count=" + Sektor_byte_1);
                    i = i + system (befehl.toLatin1().data());  	
                    //Datei löschen
-                   befehl = "rm " + homepath + "/.mbr.txt";
+                   befehl = "rm " + homepath + "/.mbr.txt 2>/dev/null";
                    i = system (befehl.toLatin1().data());
                    this->setCursor(Qt::ArrowCursor);       
       	        if (i == 0) 
@@ -305,6 +344,38 @@ QModelIndexList indexes = selModel->selectedIndexes();
     }
     return 0;
 }
+
+void DialogMBR::Zeit_auslesen_mbr(){
+    int Tag;
+    int Monat;
+    int Jahr;
+    int zahl;
+    QString Datum_akt;
+    QString _Datum_Tag;
+    QString _Datum_Monat;
+    time_t Zeitstempel;
+    tm *nun;
+    Zeitstempel = time(0);
+    nun = localtime(&Zeitstempel);
+    Tag = nun->tm_mday;
+    Monat = nun->tm_mon+1;
+    Jahr = nun->tm_year+1900;
+    _Datum_mbr = "";
+    _Datum_Tag = Datum_akt.setNum(Tag);
+    _Datum_Monat = Datum_akt.setNum(Monat);
+    zahl = _Datum_Tag.size();
+    if(zahl  == 1)
+       _Datum_Tag = _Datum_mbr + "0" + Datum_akt.setNum(Tag);
+    zahl = _Datum_Monat.size();   
+    if(zahl  == 1)
+      _Datum_Monat = _Datum_mbr + "0" + Datum_akt.setNum(Monat); 
+     //Deutsche Variante 
+     // _Datum = _Datum_Tag + "-" + _Datum_Monat + "-" + Datum_akt.setNum(Jahr); 
+    
+    //Englische Variante
+    _Datum_mbr = Datum_akt.setNum(Jahr) + "-" + _Datum_Monat + "-" + _Datum_Tag; 
+}
+
 
 int  DialogMBR::sektor_auslesen() {
 QString Dateiname;
@@ -332,6 +403,7 @@ QString hidden_size_;
         size_ = info.size();  //Wenn Dateigröße = 0 ist verhindert diese Abfrage einen Abstaurz
         if (size_ == 0){
            QMessageBox::about(this, tr("Note", "Hinweis"), tr("Error. The partition table cannot be read. The partition table cannot be read out. The program is aborted.", "Fehler. Die Partitionstabelle kann nicht ausgelesen werden. Das Programm wird abgebrochen.\n")); 
+           close();
            return 1;
         }
         //Datei auslesen
@@ -407,11 +479,12 @@ int DialogMBR::folder_einlesen() {
    if (dialog_auswertung == 5)
 	Festplatte = folder_.right(3);
    QFileInfo info(folder_); 
-   size_ = info.size(); 
+   size_ = info.size();
    if (folder_ == "" && (dialog_auswertung == 4))
       {
        QMessageBox::about(this, tr("Note", "Hinweis"),
       tr("You must select a directory", "Sie müssen ein Verzeichnis auswählen\n"));
+      close();
       return 1 ;
       }
    if (info.isFile() && (dialog_auswertung == 4))

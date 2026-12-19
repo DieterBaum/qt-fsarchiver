@@ -281,14 +281,41 @@ int DialogClone::do_image_partition()  //Image einer Partition erstellen
 {
 QString befehl;
 QString attribute;
+QString filename;
 int ret = 0;
 int zip = 0;
 int row = 0;
 int found = 0;
 int result = 0;
+int pos = 0;
 Qt::CheckState state1;
 Qt::CheckState state;
 chk_Beschreibung->setEnabled(true);
+ QDir dir1(folder_clone);
+ pos = folder_clone.indexOf("media");
+ // USB Festplatte oder USB-Stick
+ if(pos > -1)
+    {
+    befehl = "cp /etc/hosts " + folder_clone;
+    if(system (befehl.toLatin1().data()))
+        befehl = "";
+    filename = folder_clone + "/hosts";    
+    QFile file(filename);
+    if(!file.exists()) 
+          {   
+           QMessageBox::critical(this, tr("Note", "Hinweis"), 
+           tr("The USB hard drive/flash drive  ", "Die USB Festplatte/Stick ") + folder_clone + 
+           tr(" is not available. You must select a new backup directory.", " ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.")); 
+           return 0;
+           }
+    else
+           { 
+           //Datei löschen
+           befehl = "rm " + folder_clone + "/hosts 2>/dev/null"; 
+           if(system (befehl.toLatin1().data()))
+               befehl = "";
+           }
+     } 
 _Datum_clone = Zeit_auslesen_clone();
       lbl_save->setText (tr("already saved", "bereits gesichert"));
       state = chk_zip->checkState();
@@ -366,12 +393,12 @@ _Datum_clone = Zeit_auslesen_clone();
                 this->setCursor(Qt::WaitCursor);
 		if (state == Qt::Checked)
 		   {
-		   read_write_hd();
+		   read_write_hd();  //gezipt
 		   startThread1(1);
                    }
                 else 
                    {
-                   startThread1(0);
+                   startThread1(0); //ungezipt
                    if (error == "1")
                        {
                        QMessageBox::warning(this, tr("Note", "Hinweis"), tr("The backup of the hard disk image was not successful.", "Das Sichern des Abbildes der Festplatte war nicht erfolgreich.\n"));
@@ -556,10 +583,12 @@ int DialogClone::do_image()  //Image einer Festplatte erzeugen
 {
 _Datum_clone = Zeit_auslesen_clone();
 QString befehl;
+QString filename;
 int row;
 int ret = 0;
 int found = 0;
 int result = 0;
+int pos = 0;
 QString partition_exist;
 QString attribute;
 QString dummy;
@@ -567,6 +596,31 @@ QString disk_size;
 QString partition_exist_size;
 Qt::CheckState state;
 chk_Beschreibung->setEnabled(false);
+ QDir dir1(folder_clone);
+ pos = folder_clone.indexOf("media");
+ // USB Festplatte oder USB-Stick
+ if(pos > -1)
+    {
+    befehl = "cp /etc/hosts " + folder_clone;
+    if(system (befehl.toLatin1().data()))
+        befehl = "";
+    filename = folder_clone + "/hosts";    
+    QFile file(filename);
+    if(!file.exists()) 
+          {   
+           QMessageBox::critical(this, tr("Note", "Hinweis"), 
+           tr("The USB hard drive/flash drive  ", "Die USB Festplatte/Stick ") + folder_clone + 
+           tr(" is not available. You must select a new backup directory.", " ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.")); 
+           return 0;
+           }
+    else
+           { 
+           //Datei löschen
+           befehl = "rm " + folder_clone + "/hosts 2>/dev/null"; 
+           if(system (befehl.toLatin1().data()))
+               befehl = "";
+           }
+     } 
 do_image_partition_ = 1;
       lbl_save->setText (tr("already saved", "bereits gesichert"));
       state = chk_zip->checkState();

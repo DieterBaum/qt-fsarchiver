@@ -38,7 +38,7 @@ Bei Debian müssen Sie anstatt sudo make install dies eingeben: su -l, make inst
 
 Installation des Programms aus den DEB-Paketen:
 Ein Doppelklick auf die DEB-Datei installiert in der Regel das Programm.
-Eventuell müssen Sie im Terminal mit root-Rechten dieses Kommando eingeben: sudo apt install qt-fsarchiver-2.8.7-0.deb, wobei die Versionsnummer angepasst werden muss.
+Eventuell müssen Sie im Terminal mit root-Rechten dieses Kommando eingeben: sudo apt install qt-fsarchiver-2.8.9-3.deb, wobei die Versionsnummer angepasst werden muss.
 
 Installation des Programms aus einem Launchpad:
 Bei Ubuntu und Mint erreichen sie die Installation mit diesen Befehlen:
@@ -66,7 +66,7 @@ Nach der Installation von qt-fsarchiver muss das System einmal neu gestartet wer
 
 Über den Menüpunkt "Aktionen" oder über die Werkzeugleiste können folgende Aktionen ausgewählt werden: "Partitionen sichern/zurückschreiben", "Partitionen sichern/zurückschreiben über ein Netzwerk", "MBR/GPT sichern/zurückschreiben", "Verzeichnisse sichern/zurückschreiben" und "Festplatten klonen, Festplattenimage erzeuegen/zurxckspielen". Zusätzlich kann über den Menüpunkt "Einstellungen" Basiseinstellungen wie Anzahl der Prozessorkerne oder Kompressionsstärke und Weiteres eingestellt werden.
 Das Programm erkennt automatisch ob der Master Boot Record oder eine GUID Partitionstabelle gesichert werden muss.
-Bei der Sicherungen von Partitionen kann gewählt werden, ob der Partition Boot Sektor (PBR) mit gesichert werden soll. Bei Verwendung von Grub ist dieser Punkt normalerweise uninteressant, da Grub den PBR nur über chainloader erreicht, der beim Starten von Linux System nicht verwendet wird.
+Bei der Sicherungen von Partitionen kann gewählt werden, ob GPT und MBR  mit gesichert werden soll. Es kann auch gewählt, ob der Partition Boot Sektor (PBR), GPT und MBR  mit gesichert werden soll. Bei Verwendung von Grub ist dieser Punkt normalerweise uninteressant, da Grub den PBR nur über chainloader erreicht, der beim Starten von Linux System nicht verwendet wird.
 
 Die Sicherung läuft immer nach dem selben Schema ab: Man wählt den Namen für die Sicherung, das Programm ergänzt den Namen automatisch mit einem Datumstempel, dann werden die zu sichernde Partition oder das zu sichernde Verzeichnis und das Verzeichnis ausgewählt, in dem die Sicherung gespeichert werden soll. Dann den Button "Partition sichern" betätigen und die Sicherung beginnt.
 USB-Partitionen sind unter /media/user/ oder unter run/media/user gemountet.

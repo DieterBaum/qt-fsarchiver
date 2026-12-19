@@ -210,9 +210,10 @@ int zip = cmb_zip->currentIndex();
 }
 
 int DialogDIR::folder_dir_path_einlesen() {
+QString befehl = "";
+QString filename;
 int pos = 0;
-QString Befehl = "";
-int zip ;
+int zip = 0;
 QString compress = "";
 QString keyText = "";
 Qt::CheckState state1;
@@ -232,7 +233,6 @@ QString text;
             folder_path.replace(found, 1, "+"); 
           }
         QFileInfo info(folder_path); 
-        
         keyText = lineKey->text();
         state = chk_overwrite->checkState();
         state1 = chk_key->checkState();
@@ -347,6 +347,31 @@ QString text;
 // qDebug() << "indizierung befehle"<< indizierung + 2 << parameter[0] << parameter[1] << parameter[2] << parameter[3] << parameter[4] << parameter[5] << parameter[6] << parameter[7];       
             indicator_reset();
             werte_reset();
+            QDir dir1(folder_dir);
+                pos = folder_dir.indexOf("media");
+                // USB Festplatte oder USB-Stick
+                if(pos > -1)
+                   {
+                   befehl = "cp /etc/hosts " + folder_dir;
+                   if(system (befehl.toLatin1().data()))
+                     befehl = "";
+                   filename = folder_dir + "/hosts";    
+                   QFile file(filename);
+                   if(!file.exists()) 
+                         {   
+                         QMessageBox::critical(this, tr("Note", "Hinweis"), 
+                         tr("The USB hard drive/flash drive  ", "Die USB Festplatte/Stick ") + folder_dir + 
+                         tr(" is not available. You must select a new backup directory.", " ist nicht vorhanden. Sie müssen das Sicherungsverzeichnis neu auswählen.")); 
+                         return 0;
+                         }
+                    else
+                         { 
+                         //Datei löschen
+                         befehl = "rm " + folder_dir + "/hosts 2>/dev/null"; 
+                         if(system (befehl.toLatin1().data()))
+                             befehl = "";
+                         }
+                    }        
             bt_save->setEnabled(false);
             bt_end->setEnabled(false);
             flag_View_dir = 1;
